@@ -13,17 +13,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
+      - name: List all files
+        run: find . -type f | sort
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
       - name: Install dependencies
         run: pip install requests beautifulsoup4 icalendar
-
       - name: Generate ICS
         run: python scripts/build_ics.py
-
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
