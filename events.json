@@ -1,0 +1,544 @@
+{
+ "events": [
+  {
+   "id": "Y9YjcDKG",
+   "name": "German Bundesliga 2025/26",
+   "start": "2025-09-27",
+   "end": "2026-04-26",
+   "location": "Germany",
+   "url": "https://lichess.org/broadcast/german-bundesliga-202526/Y9YjcDKG",
+   "description": "Players: Anand, Keymer, Bluebaum, van Foreest, Mamedyarov, Maghsoodloo, Fedoseev, Erdogmus\nFormat: 16-team round-robin\nTime control: 90 min / 40 moves + 30 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/german-bundesliga-202526/Y9YjcDKG\nOfficial site: https://www.schachbundesliga.de/ansetzungen/2025/BL\nStandings: https://ergebnisdienst.schachbund.de/bedh.php?liga=bl"
+  },
+  {
+   "id": "VGXtuWXw",
+   "name": "2025 London Chess Classic | Elite",
+   "start": "2025-11-26",
+   "end": "2025-12-05",
+   "location": "The Emirates Stadium, London, England",
+   "url": "https://lichess.org/broadcast/2025-london-chess-classic-elite/VGXtuWXw",
+   "description": "Players: Firouzja, Abdusattorov, Eljanov, Shankland\nFormat: 10-player round-robin\nTime control: 90 minutes / 40 moves + 30 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/2025-london-chess-classic-elite/VGXtuWXw\nOfficial site: https://www.londonchessclassic.com/\nStandings: https://s3.chess-results.com/tnr1302060.aspx?lan=1"
+  },
+  {
+   "id": "g90CzNCv",
+   "name": "IV President Cup Uzbekistan 2025 | Masters",
+   "start": "2025-12-04",
+   "end": "2025-12-12",
+   "location": "Tashkent, Uzbekistan",
+   "url": "https://lichess.org/broadcast/iv-president-cup-uzbekistan-2025-masters/g90CzNCv",
+   "description": "Players: Nihal, Sargsyan, Grischuk, Svane, Vokhidov\nFormat: 10-player Round-Robin\nTime control: 90 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/iv-president-cup-uzbekistan-2025-masters/g90CzNCv\nStandings: https://s2.chess-results.com/tnr1275027.aspx"
+  },
+  {
+   "id": "5klRTh7G",
+   "name": "Magistral Szmetan-Giardelli | Magistral Szmetan-Giardelli",
+   "start": "2025-12-08",
+   "end": "2025-12-16",
+   "location": "CABA, Argentina",
+   "url": "https://lichess.org/broadcast/magistral-szmetan-giardelli-magistral-szmetan-giardelli/5klRTh7G",
+   "description": "Players: Tari, Cheparinov, Shirov, Oro, Flores, Granda\nFormat: 10-player round-robin\nTime control: 90 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/magistral-szmetan-giardelli-magistral-szmetan-giardelli/5klRTh7G\nStandings: https://s2.chess-results.com/tnr1209897.aspx?art=1"
+  },
+  {
+   "id": "x8LL6Jv5",
+   "name": "Freestyle Chess Grand Slam Finals 2025 | Knockout",
+   "start": "2025-12-09",
+   "end": "2025-12-11",
+   "location": "Cape Town, South Africa",
+   "url": "https://lichess.org/broadcast/freestyle-chess-grand-slam-finals-2025-knockout/x8LL6Jv5",
+   "description": "Players: Carlsen, Caruana, Keymer, Erigaisi, Aronian, Sindarov, Niemann, Maghsoodloo\nWatch live on Lichess: https://lichess.org/broadcast/freestyle-chess-grand-slam-finals-2025-knockout/x8LL6Jv5"
+  },
+  {
+   "id": "tUuNuHh2",
+   "name": "Shenzhen Nanshan Masters 2025",
+   "start": "2025-12-12",
+   "end": "2025-12-15",
+   "location": "Shenzhen, China",
+   "url": "https://lichess.org/broadcast/shenzhen-nanshan-masters-2025/tUuNuHh2",
+   "description": "Players: Ding Liren, Wang Hao, Lu Shanglei, Jiang Haochen\nFormat: 12-player Knockout\nTime control: 15 min + 10 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/shenzhen-nanshan-masters-2025/tUuNuHh2\nStandings: https://chess-results.com/tnr1313317.aspx"
+  },
+  {
+   "id": "oTcSVsAm",
+   "name": "Global Chess League 2025 | Final",
+   "start": "2025-12-23",
+   "end": "2025-12-23",
+   "location": "Mumbai, India",
+   "url": "https://lichess.org/broadcast/global-chess-league-2025-final/oTcSVsAm",
+   "description": "Time control: 20 min, +2 sec / move after move 40\nWatch live on Lichess: https://lichess.org/broadcast/global-chess-league-2025-final/oTcSVsAm\nOfficial site: https://globalchessleague.com/"
+  },
+  {
+   "id": "YqSZq8XJ",
+   "name": "FIDE World Rapid & Blitz Championships 2025 | Blitz Open Knockout",
+   "start": "2025-12-30",
+   "end": "2025-12-30",
+   "location": "Doha, Qatar",
+   "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2025-blitz-open-knockout/YqSZq8XJ",
+   "description": "Format: 4-player knockout\nTime control: 3 min + 2 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2025-blitz-open-knockout/YqSZq8XJ\nOfficial site: https://worldrapidandblitz2025.fide.com/"
+  },
+  {
+   "id": "Tpp32mlK",
+   "name": "Tata Steel India Rapid & Blitz 2026 | Blitz Men",
+   "start": "2026-01-10",
+   "end": "2026-01-11",
+   "location": "Kolkata, India",
+   "url": "https://lichess.org/broadcast/tata-steel-india-rapid-blitz-2026-blitz-men/Tpp32mlK",
+   "description": "Players: Arjun, Wei Yi, Anand, So, Praggnanandhaa, Nihal, Niemann, Vidit, Aravindh, Murzin\nFormat: 10-player double round-robin\nTime control: 3 min + 2 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/tata-steel-india-rapid-blitz-2026-blitz-men/Tpp32mlK\nOfficial site: https://tatasteelchess.in/"
+  },
+  {
+   "id": "3COxSfdj",
+   "name": "Tata Steel Chess 2026 | Masters",
+   "start": "2026-01-17",
+   "end": "2026-02-01",
+   "location": "Wijk aan Zee, the Netherlands",
+   "url": "https://lichess.org/broadcast/tata-steel-chess-2026-masters/3COxSfdj",
+   "description": "Players: Gukesh, Keymer, Giri, Arjun, Praggnanandhaa, Abdusattorov, Niemann, Sindarov\nFormat: 14-player round-robin\nTime control: 120 min / 40 moves + 30 min + 30 sec / move from move 41\nWatch live on Lichess: https://lichess.org/broadcast/tata-steel-chess-2026-masters/3COxSfdj\nOfficial site: https://tatasteelchess.com/en/masters/latest\nStandings: https://tatasteelchess.com/en/masters/standings"
+  },
+  {
+   "id": "mWEaMJtD",
+   "name": "Chess.com Speed Chess Championship 2025 | Finals",
+   "start": "2026-02-08",
+   "end": "2026-02-08",
+   "location": "London, United Kingdom",
+   "url": "https://lichess.org/broadcast/chesscom-speed-chess-championship-2025-finals/mWEaMJtD",
+   "description": "Players: Carlsen, Nakamura, Firouzja, Lazavik\nFormat: 4-player Knockout\nTime control: 5+1 | 3+1 | 1+1\nWatch live on Lichess: https://lichess.org/broadcast/chesscom-speed-chess-championship-2025-finals/mWEaMJtD"
+  },
+  {
+   "id": "uewg0GKW",
+   "name": "FIDE Freestyle Chess World Championship 2026 | Finals",
+   "start": "2026-02-15",
+   "end": "2026-02-15",
+   "location": "Weissenhaus, Germany",
+   "url": "https://lichess.org/broadcast/fide-freestyle-chess-world-championship-2026-finals/uewg0GKW",
+   "description": "Format: Knockout\nTime control: 25 min + 10 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/fide-freestyle-chess-world-championship-2026-finals/uewg0GKW\nOfficial site: https://www.freestyle-chess.com/2026-germany-weissenhaus/"
+  },
+  {
+   "id": "6UkdBX8x",
+   "name": "2026 Saint Louis Masters",
+   "start": "2026-02-25",
+   "end": "2026-03-01",
+   "location": "St. Louis, Missouri, USA",
+   "url": "https://lichess.org/broadcast/2026-saint-louis-masters/6UkdBX8x",
+   "description": "Players: Caruana, Oparin, Pranav V, Chopra, Mishra, Durarbayli\nFormat: 9-round Swiss\nTime control: 90 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/2026-saint-louis-masters/6UkdBX8x\nOfficial site: https://saintlouischessclub.org/event/2026-saint-louis-masters/\nStandings: https://s2.chess-results.com/tnr1363435.aspx?art=1&turdet=YES&SNode=S0"
+  },
+  {
+   "id": "6u6ftFhp",
+   "name": "Prague International Chess Festival 2026 | Masters",
+   "start": "2026-02-25",
+   "end": "2026-03-06",
+   "location": "Prague, Czech Republic",
+   "url": "https://lichess.org/broadcast/prague-international-chess-festival-2026-masters/6u6ftFhp",
+   "description": "Players: Keymer, Gukesh, Abdusattorov, Niemann, Maghsoodloo, Van Foreest, Aravindh\nFormat: 10-player round-robin\nTime control: 90 min / 40 moves + 30 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/prague-international-chess-festival-2026-masters/6u6ftFhp\nOfficial site: https://praguechessfestival.com/es/2026\nStandings: https://s1.chess-results.com/tnr1333212.aspx?art=1"
+  },
+  {
+   "id": "hX6pwe1V",
+   "name": "Hikaru Nakamura - Awonder Liang Training Match",
+   "start": "2026-03-13",
+   "end": "2026-03-15",
+   "location": "Saint Louis, USA",
+   "url": "https://lichess.org/broadcast/hikaru-nakamura-awonder-liang-training-match/hX6pwe1V",
+   "description": "Watch live on Lichess: https://lichess.org/broadcast/hikaru-nakamura-awonder-liang-training-match/hX6pwe1V"
+  },
+  {
+   "id": "n2SqDcWh",
+   "name": "Reykjavik Open 2026",
+   "start": "2026-03-25",
+   "end": "2026-03-31",
+   "location": "Reykjavik, Iceland",
+   "url": "https://lichess.org/broadcast/reykjavik-open-2026/n2SqDcWh",
+   "description": "Players: Tabatabaei, Deac, Tari, Ivanchuk, Lagarde\nFormat: 9-round Swiss\nTime control: 90 min + 15 min after move 40 + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/reykjavik-open-2026/n2SqDcWh\nOfficial site: http://www.reykjavikopen.com/\nStandings: https://s3.chess-results.com/tnr1230467.aspx"
+  },
+  {
+   "id": "BLA70Vds",
+   "name": "FIDE Candidates 2026: Open",
+   "start": "2026-03-29",
+   "end": "2026-04-15",
+   "location": "Pegeia, Cyprus",
+   "url": "https://lichess.org/broadcast/fide-candidates-2026-open/BLA70Vds",
+   "description": "Players: Nakamura, Caruana, Wei, Giri, Sindarov, Praggnanandhaa, Esipenko, Bluebaum\nFormat: 8-player double round-robin\nTime control: 120 min / 40 moves + 30 min, + 30 sec / move from move 41\nWatch live on Lichess: https://lichess.org/broadcast/fide-candidates-2026-open/BLA70Vds\nOfficial site: https://candidates2026.fide.com/\nStandings: https://candidates2026.fide.com/crosstable#open"
+  },
+  {
+   "id": "nwMnev3M",
+   "name": "Queens' Online Chess Festival 2026 | Finals",
+   "start": "2026-03-29",
+   "end": "2026-03-29",
+   "location": "lichess.org",
+   "url": "https://lichess.org/broadcast/queens-online-chess-festival-2026-finals/nwMnev3M",
+   "description": "Players: Cori T, Velmurugan, Jain, Aliaga Fernandez\nFormat: 8-player round-robin\nTime control: 5 min + 5 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/queens-online-chess-festival-2026-finals/nwMnev3M\nOfficial site: https://wom.fide.com/queens-online-chess-festival-returns-in-march-2026/\nStandings: https://s3.chess-results.com/tnr1380346.aspx?lan=1&art=1"
+  },
+  {
+   "id": "JWIgkNkS",
+   "name": "European Individual Chess Championship 2026 | Boards 1-66",
+   "start": "2026-04-07",
+   "end": "2026-04-19",
+   "location": "Katowice",
+   "url": "https://lichess.org/broadcast/european-individual-chess-championship-2026-boards-1-66/JWIgkNkS",
+   "description": "Players: Kovalenko, Anton Guijarro, Deac, Suleymanli\nFormat: 11-round Swiss\nTime control: 90 min / 40 moves + 30 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/european-individual-chess-championship-2026-boards-1-66/JWIgkNkS\nOfficial site: https://eicc2026.eu/\nStandings: https://www.chessmanager.com/tournaments/5496516483219456"
+  },
+  {
+   "id": "1X75mYa7",
+   "name": "TePe Sigeman & Co Chess Tournament 2026",
+   "start": "2026-05-01",
+   "end": "2026-05-07",
+   "location": "Malmö, Sweden",
+   "url": "https://lichess.org/broadcast/tepe-sigeman-co-chess-tournament-2026/1X75mYa7",
+   "description": "Players: Carlsen, Abdusattorov, Arjun, Van Foreest, Erdogmus, Grandelius, Woodward, Zhu\nFormat: 8-player round-robin\nTime control: 90 min / 40 moves + 30 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/tepe-sigeman-co-chess-tournament-2026/1X75mYa7\nOfficial site: https://www.tepesigemanchess.com/\nStandings: https://www.tepesigemanchess.com/crosstable-2026/"
+  },
+  {
+   "id": "h0hmYKlG",
+   "name": "FIDE World University Team Chess Championship 2026 | Swiss Qualifier 1",
+   "start": "2026-05-02",
+   "end": "2026-05-02",
+   "location": "lichess.org",
+   "url": "https://lichess.org/broadcast/fide-world-university-team-chess-championship-2026-swiss-qualifier-1/h0hmYKlG",
+   "description": "Players: Liang, Chopra, Bharath, Dudin, Sonis\nFormat: 7-round Swiss for teams\nTime control: 10 min + 5 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/fide-world-university-team-chess-championship-2026-swiss-qualifier-1/h0hmYKlG\nOfficial site: https://worlduniversities2026.fide.com/\nStandings: https://worlduniversities2026.fide.com/online-swiss-qualifiers"
+  },
+  {
+   "id": "G3eiCPRh",
+   "name": "Sardinia World Chess Festival 2026 | Open A",
+   "start": "2026-05-03",
+   "end": "2026-05-10",
+   "location": "Sardegna, Italy",
+   "url": "https://lichess.org/broadcast/sardinia-world-chess-festival-2026-open-a/G3eiCPRh",
+   "description": "Players: Nepomniachtchi, Maghsoodloo, Saric, Karthikeyan\nFormat: 9-round Swiss\nTime control: 90' + 30\"/move\nWatch live on Lichess: https://lichess.org/broadcast/sardinia-world-chess-festival-2026-open-a/G3eiCPRh\nOfficial site: https://sardinia-worldchess.it/\nStandings: https://vesus.org/tournament/oteyH9IU?selectedTab=tournament.standing"
+  },
+  {
+   "id": "aOIR4BIM",
+   "name": "GCT: Super Rapid & Blitz Poland 2026 | Blitz",
+   "start": "2026-05-08",
+   "end": "2026-05-09",
+   "location": "Warsaw, Poland",
+   "url": "https://lichess.org/broadcast/gct-super-rapid-blitz-poland-2026-blitz/aOIR4BIM",
+   "description": "Players: Gukesh, Sindarov, Caruana, Duda\nFormat: 10-player double round-robin\nTime control: 5 min + 2 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/gct-super-rapid-blitz-poland-2026-blitz/aOIR4BIM\nOfficial site: https://grandchesstour.org/tours/2026/tournaments/2026-super-rapid-blitz-poland/\nStandings: https://grandchesstour.org/tours/2026/tournaments/2026-super-rapid-blitz-poland/results/"
+  },
+  {
+   "id": "p3ctK4xS",
+   "name": "GCT: Super Chess Classic Romania 2026",
+   "start": "2026-05-14",
+   "end": "2026-05-23",
+   "location": "București, Romania",
+   "url": "https://lichess.org/broadcast/gct-super-chess-classic-romania-2026/p3ctK4xS",
+   "description": "Players: Caruana, Sindarov, Giri, Keymer, Firouzja, So\nFormat: 10-player round-robin\nTime control: 90 min / 40 moves + 30 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/gct-super-chess-classic-romania-2026/p3ctK4xS\nOfficial site: https://grandchesstour.org/tours/2026/tournaments/2026-super-chess-classic-romania/\nStandings: https://grandchesstour.org/tours/2026/tournaments/2026-super-chess-classic-romania/results/"
+  },
+  {
+   "id": "YtFiZTIT",
+   "name": "FIDE World University Team Chess Championship 2026 KO Q1|Manila - Texas Tech",
+   "start": "2026-05-17",
+   "end": "2026-05-17",
+   "location": "lichess.org",
+   "url": "https://lichess.org/broadcast/fide-world-university-team-chess-championship-2026-ko-q1manila-texas-tech/YtFiZTIT",
+   "description": "Time control: 10 min + 5 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/fide-world-university-team-chess-championship-2026-ko-q1manila-texas-tech/YtFiZTIT\nOfficial site: https://worlduniversities2026.fide.com/\nStandings: https://worlduniversities2026.fide.com/online-knockout-pairing"
+  },
+  {
+   "id": "nIKOwEuE",
+   "name": "FIDE World University Team Chess Championship 2026 KO Q2|St. Louis - San Marcos",
+   "start": "2026-05-17",
+   "end": "2026-05-17",
+   "location": "lichess.org",
+   "url": "https://lichess.org/broadcast/fide-world-university-team-chess-championship-2026-ko-q2st-louis-san-marcos/nIKOwEuE",
+   "description": "Time control: 10 min + 5 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/fide-world-university-team-chess-championship-2026-ko-q2st-louis-san-marcos/nIKOwEuE\nOfficial site: https://worlduniversities2026.fide.com/\nStandings: https://worlduniversities2026.fide.com/online-knockout-pairing"
+  },
+  {
+   "id": "YK8WhTv2",
+   "name": "25th European Women's Chess Championship 2026",
+   "start": "2026-05-25",
+   "end": "2026-06-05",
+   "location": "Batumi, Georgia",
+   "url": "https://lichess.org/broadcast/25th-european-womens-chess-championship-2026/YK8WhTv2",
+   "description": "Players: Tsolakidou, Osmak, Fataliyeva, Javakhishvili\nFormat: 11-round Swiss\nTime control: 90 min / 40 moves + 30 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/25th-european-womens-chess-championship-2026/YK8WhTv2\nOfficial site: https://ewcc2026.com/\nStandings: https://s2.chess-results.com/tnr1368962.aspx?art=1"
+  },
+  {
+   "id": "kDQUxYbE",
+   "name": "Norway Chess 2026 | Open",
+   "start": "2026-05-25",
+   "end": "2026-06-05",
+   "location": "Oslo, Norway",
+   "url": "https://lichess.org/broadcast/norway-chess-2026-open/kDQUxYbE",
+   "description": "Players: Carlsen, Keymer, Firouzja, Praggnanandhaa, Gukesh, So\nFormat: 6-player double round-robin\nTime control: 120 min + 10 sec / move from move 41\nWatch live on Lichess: https://lichess.org/broadcast/norway-chess-2026-open/kDQUxYbE\nOfficial site: https://norwaychess.no/\nStandings: https://stats.norwaychess.no/2026/standings"
+  },
+  {
+   "id": "ZyJ9pks5",
+   "name": "Asian Individual Chess Championship 2026 | Open",
+   "start": "2026-05-29",
+   "end": "2026-06-06",
+   "location": "Ulaanbaatar, Mongolia",
+   "url": "https://lichess.org/broadcast/asian-individual-chess-championship-2026-open/ZyJ9pks5",
+   "description": "Players: Yu, Grebnev, Aditya, Xu\nFormat: 9-round Swiss\nTime control: 90mins/40moves + 30mins, 30secs increment all moves.\nWatch live on Lichess: https://lichess.org/broadcast/asian-individual-chess-championship-2026-open/ZyJ9pks5\nStandings: https://chess-results.com/tnr1399377.aspx"
+  },
+  {
+   "id": "RvHHnubf",
+   "name": "Hans Niemann vs Ian Nepomniachtchi",
+   "start": "2026-05-29",
+   "end": "2026-06-01",
+   "location": "Belgrade, Serbia",
+   "url": "https://lichess.org/broadcast/hans-niemann-vs-ian-nepomniachtchi/RvHHnubf",
+   "description": "Format: 8-game Match\nTime control: 60 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/hans-niemann-vs-ian-nepomniachtchi/RvHHnubf"
+  },
+  {
+   "id": "QMIw7MZw",
+   "name": "3rd UzChess Cup 2026 | Masters",
+   "start": "2026-06-07",
+   "end": "2026-06-15",
+   "location": "Tashkent, Uzbekistan",
+   "url": "https://lichess.org/broadcast/3rd-uzchess-cup-2026-masters/QMIw7MZw",
+   "description": "Players: Abdusattorov, Arjun, Niemann, Nepomniachtchi\nFormat: 10-player round-robin\nTime control: 90 min / 40 moves + 30 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/3rd-uzchess-cup-2026-masters/QMIw7MZw\nOfficial site: https://uzchesscup.uz/en/2026"
+  },
+  {
+   "id": "7GVRT2WP",
+   "name": "WR Women's Chess Tour 2026 Asia | Blitz",
+   "start": "2026-06-07",
+   "end": "2026-06-07",
+   "location": "Tokyo, Japan",
+   "url": "https://lichess.org/broadcast/wr-womens-chess-tour-2026-asia-blitz/7GVRT2WP",
+   "description": "Players: Lagno, Vaishali, Kosteniuk, Nurman, A Sargsyan\nFormat: 8-player Knockout\nTime control: 3 min + 2 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/wr-womens-chess-tour-2026-asia-blitz/7GVRT2WP"
+  },
+  {
+   "id": "nMXkKPv9",
+   "name": "Championnat de France des Clubs 2026 | Poule Haute",
+   "start": "2026-06-11",
+   "end": "2026-06-14",
+   "location": "Chartres, France",
+   "url": "https://lichess.org/broadcast/championnat-de-france-des-clubs-2026-poule-haute/nMXkKPv9",
+   "description": "Format: 4-Team Round Robin\nTime control: 90 min / 40 moves + 30 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/championnat-de-france-des-clubs-2026-poule-haute/nMXkKPv9\nOfficial site: https://chartres2026.ffechecs.org/"
+  },
+  {
+   "id": "AbN0a0LQ",
+   "name": "FIDE World Team Rapid & Blitz Chess Championships 2026 | Blitz | Knockout",
+   "start": "2026-06-20",
+   "end": "2026-06-21",
+   "location": "Hong Kong",
+   "url": "https://lichess.org/broadcast/fide-world-team-rapid-blitz-chess-championships-2026-blitz-knockout/AbN0a0LQ",
+   "description": "Format: 16-team Knockout\nTime control: 3 min + 2 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/fide-world-team-rapid-blitz-chess-championships-2026-blitz-knockout/AbN0a0LQ\nOfficial site: https://worldrapidblitzteams2026.fide.com/\nStandings: https://s3.chess-results.com/tnr1442227.aspx?art=0"
+  },
+  {
+   "id": "TgUDRrvC",
+   "name": "GCT: Super Rapid & Blitz Croatia 2026 | Blitz",
+   "start": "2026-07-04",
+   "end": "2026-07-05",
+   "location": "Zagreb, Croatia",
+   "url": "https://lichess.org/broadcast/gct-super-rapid-blitz-croatia-2026-blitz/TgUDRrvC",
+   "description": "Players: Gukesh, Abdusattorov, Keymer, Firouzja, Giri\nFormat: 10-player double round-robin\nTime control: 5 min + 2 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/gct-super-rapid-blitz-croatia-2026-blitz/TgUDRrvC\nOfficial site: https://grandchesstour.org/tours/2026/tournaments/2026-super-rapid-blitz-croatia/\nStandings: https://grandchesstour.org/tours/2026/tournaments/2026-super-rapid-blitz-croatia/results/"
+  },
+  {
+   "id": "Ie8HdTMN",
+   "name": "2026 Naroditsky Memorial Rapid & Blitz | Blitz Final",
+   "start": "2026-07-05",
+   "end": "2026-07-05",
+   "location": "Charlotte, North Carolina, United States",
+   "url": "https://lichess.org/broadcast/2026-naroditsky-memorial-rapid-blitz-blitz-final/Ie8HdTMN",
+   "description": "Format: 10-player round-robin\nTime control: 3 min + 2 sec\nWatch live on Lichess: https://lichess.org/broadcast/2026-naroditsky-memorial-rapid-blitz-blitz-final/Ie8HdTMN\nOfficial site: https://app.charlottechesscenter.org/events/naroditsky-final/instances/134"
+  },
+  {
+   "id": "41LetKY0",
+   "name": "Chennai Grand Masters 2026",
+   "start": "2026-07-16",
+   "end": "2026-07-22",
+   "location": "Chennai, India",
+   "url": "https://lichess.org/broadcast/chennai-grand-masters-2026/41LetKY0",
+   "description": "Players: Abdusattorov, Arjun, Firouzja, Niemann, Gukesh, Nihal, Andreikin, Pranesh\nFormat: 8-player round-robin\nTime control: 90 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/chennai-grand-masters-2026/41LetKY0\nOfficial site: https://chennaigrandmasters.com/"
+  },
+  {
+   "id": "q8orlij4",
+   "name": "German Chess Championship 2026 | Masters Men",
+   "start": "2026-07-17",
+   "end": "2026-07-25",
+   "location": "Dresden, Germany",
+   "url": "https://lichess.org/broadcast/german-chess-championship-2026-masters-men/q8orlij4",
+   "description": "Players: Donchenko, Kollars, Svane, Wagner\nFormat: 10-player round-robin\nTime control: 90min/40moves+30min/end+30sec increment per move starting from move 1\nWatch live on Lichess: https://lichess.org/broadcast/german-chess-championship-2026-masters-men/q8orlij4\nOfficial site: https://www.schachgipfel.de/\nStandings: https://s3.chess-results.com/tnr1447809.aspx?art=1"
+  },
+  {
+   "id": "2X7ZNbmv",
+   "name": "USA vs Uzbekistan - WR Chess Rapid & Blitz Miami 2026",
+   "start": "2026-07-27",
+   "end": "2026-07-28",
+   "location": "Miami, USA",
+   "url": "https://lichess.org/broadcast/usa-vs-uzbekistan-wr-chess-rapid-blitz-miami-2026/2X7ZNbmv",
+   "description": "Players: Caruana, Nakamura, Sindarov, Abdusattorov\nFormat: Scheveningen Team Match\nTime control: Rapid: 15+10 | Blitz: 3+2\nWatch live on Lichess: https://lichess.org/broadcast/usa-vs-uzbekistan-wr-chess-rapid-blitz-miami-2026/2X7ZNbmv\nOfficial site: https://wr-chess.com/events/usa-vs-uzbekistan-wr-chess-match-2026"
+  },
+  {
+   "id": "d63PvEma",
+   "name": "GCT: Saint Louis Rapid & Blitz 2026 | Blitz",
+   "start": "2026-08-05",
+   "end": "2026-08-06",
+   "location": "St. Louis, Missouri, United States",
+   "url": "https://lichess.org/broadcast/gct-saint-louis-rapid-blitz-2026-blitz/d63PvEma",
+   "description": "Players: Caruana, Sindarov, Keymer, So, Giri, Praggnanandhaa, Van Foreest, Dominguez, Aronian, Liang\nFormat: 10-player round-robin\nTime control: 5 min + 2 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/gct-saint-louis-rapid-blitz-2026-blitz/d63PvEma\nOfficial site: https://grandchesstour.org/tours/2026/tournaments/2026-saint-louis-rapid-blitz/\nStandings: https://grandchesstour.org/tours/2026/tournaments/2026-saint-louis-rapid-blitz/results/"
+  },
+  {
+   "id": "CcCNQm0Y",
+   "name": "FIDE World University Team Chess Championship 2026 (Finals) | Playoffs",
+   "start": "2026-08-07",
+   "end": "2026-08-09",
+   "location": "Almaty, Kazakhstan",
+   "url": "https://lichess.org/broadcast/fide-world-university-team-chess-championship-2026-finals-playoffs/CcCNQm0Y",
+   "description": "Time control: 45 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/fide-world-university-team-chess-championship-2026-finals-playoffs/CcCNQm0Y\nOfficial site: https://worlduniversities2026.fide.com/\nStandings: https://s2.chess-results.com/tnr1470969.aspx"
+  },
+  {
+   "id": "Xkh8XaIP",
+   "name": "2026 Cairns Cup",
+   "start": "2026-08-10",
+   "end": "2026-08-19",
+   "location": "St. Louis, Missouri, United States",
+   "url": "https://lichess.org/broadcast/2026-cairns-cup/Xkh8XaIP",
+   "description": "Players: Yip, Humpy, Tan, Muzychuk, Assaubayeva, Divya, Kosteniuk, Tsolakidou, Vaishali, Lee\nFormat: 10-player round-robin\nTime control: 90 min / 40 moves + 30 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/2026-cairns-cup/Xkh8XaIP\nOfficial site: https://saintlouischessclub.org/event/2026-cairns-cup/"
+  },
+  {
+   "id": "2sMqschv",
+   "name": "GCT: Sinquefield Cup 2026",
+   "start": "2026-08-10",
+   "end": "2026-08-19",
+   "location": "St. Louis, Missouri, United States",
+   "url": "https://lichess.org/broadcast/gct-sinquefield-cup-2026/2sMqschv",
+   "description": "Players: Caruana, Sindarov, Keymer, So, Giri, Praggnanandhaa, Vachier-Lagrave, Dominguez, Aronian, Sevian\nFormat: 10-player round-robin\nTime control: 90 min / 40 moves + 30 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/gct-sinquefield-cup-2026/2sMqschv\nOfficial site: https://grandchesstour.org/tours/2026/tournaments/2026-sinquefield-cup/\nStandings: https://grandchesstour.org/tours/2026/tournaments/2026-sinquefield-cup/results/"
+  },
+  {
+   "id": "UodVgLup",
+   "name": "Esports World Cup 2026 | Playoffs",
+   "start": "2026-08-14",
+   "end": "2026-08-15",
+   "location": "Paris, France",
+   "url": "https://lichess.org/broadcast/esports-world-cup-2026-playoffs/UodVgLup",
+   "description": "Players: Carlsen, Nakamura, Abdusattorov, Arjun, Firouzja, Niemann, Nihal, Lazavik\nFormat: 8-player Knockout\nTime control: 10 min, no increment\nWatch live on Lichess: https://lichess.org/broadcast/esports-world-cup-2026-playoffs/UodVgLup\nOfficial site: https://esportsworldcup.com/en/competitions/2026/chess"
+  },
+  {
+   "id": "e5GlrSdz",
+   "name": "2026 Grand Chess Tour Finals | Finals",
+   "start": "2026-08-25",
+   "end": "2026-08-27",
+   "location": "Saint Louis, USA",
+   "url": "https://lichess.org/broadcast/2026-grand-chess-tour-finals-finals/e5GlrSdz",
+   "description": "Players: Caruana, Praggnanandhaa, Keymer, So\nFormat: 4-player Knockout\nWatch live on Lichess: https://lichess.org/broadcast/2026-grand-chess-tour-finals-finals/e5GlrSdz\nOfficial site: https://grandchesstour.org/tours/2026/tournaments/gct-finals-2026/"
+  },
+  {
+   "id": "52y9ysJF",
+   "name": "WR Women's Chess Tour 2026 Europe | Blitz",
+   "start": "2026-08-26",
+   "end": "2026-08-26",
+   "location": "Saint-Tropez, France",
+   "url": "https://lichess.org/broadcast/wr-womens-chess-tour-2026-europe-blitz/52y9ysJF",
+   "description": "Players: Assaubayeva, Humpy, M. Muzychuk, Batsiashvili, Pähtz, A. Muzychuk, Roebers, Daulytė-Cornette\nFormat: Blitz knockout\nTime control: 3 min + 2 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/wr-womens-chess-tour-2026-europe-blitz/52y9ysJF\nOfficial site: https://wr-chess.com/events/wr-womens-chess-tour-2026-saint-tropez\nStandings: https://chess-results.com/tnr1469417.aspx?art=1"
+  },
+  {
+   "id": "Yuvc8mPR",
+   "name": "2026 Clutch Chess: The Legends",
+   "start": "2026-09-11",
+   "end": "2026-09-13",
+   "location": "St. Louis, Missouri, United States",
+   "url": "https://lichess.org/broadcast/2026-clutch-chess-the-legends/Yuvc8mPR",
+   "description": "Players: Garry Kasparov, Veselin Topalov\nFormat: 2-player Chess960 Match\nTime control: Rapid 25 min + 10 sec / move | Blitz 5 min + 3 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/2026-clutch-chess-the-legends/Yuvc8mPR\nOfficial site: https://saintlouischessclub.org/event/2026-clutch-chess-the-legends/"
+  },
+  {
+   "id": "lT4455F9",
+   "name": "3rd FIDE Chess Olympiad for People with Disabilities 2026",
+   "start": "2026-09-11",
+   "end": "2026-09-17",
+   "location": "Samarkand, Uzbekistan",
+   "url": "https://lichess.org/broadcast/3rd-fide-chess-olympiad-for-people-with-disabilities-2026/lT4455F9",
+   "description": "Format: 7-round Swiss for Teams\nTime control: 90 min / 40 moves + 30 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/3rd-fide-chess-olympiad-for-people-with-disabilities-2026/lT4455F9\nOfficial site: https://dis-olympiad2026.fide.com/\nStandings: https://s3.chess-results.com/tnr1470206.aspx"
+  },
+  {
+   "id": "uacsaXZb",
+   "name": "Tech Mahindra Global Chess League 2026 | Finals",
+   "start": "2026-09-13",
+   "end": "2026-09-13",
+   "location": "Bengaluru, India",
+   "url": "https://lichess.org/broadcast/tech-mahindra-global-chess-league-2026-finals/uacsaXZb",
+   "description": "Format: Best-of-two match\nTime control: 20 min + 2 sec / move starting from move 41\nWatch live on Lichess: https://lichess.org/broadcast/tech-mahindra-global-chess-league-2026-finals/uacsaXZb\nOfficial site: https://globalchessleague.com/"
+  },
+  {
+   "id": "n1pPI5Q0",
+   "name": "46th FIDE Chess Olympiad Samarkand 2026 | Open | Matches 1-12",
+   "start": "2026-09-16",
+   "end": "2026-09-27",
+   "location": "Samarkand, Uzbekistan",
+   "url": "https://lichess.org/broadcast/46th-fide-chess-olympiad-samarkand-2026-open-matches-1-12/n1pPI5Q0",
+   "description": "Players: Caruana, Sindarov, So, Keymer, Abdusattorov, Praggnanandhaa\nFormat: 11-round swiss for teams\nTime control: 90 min / 40 moves + 30 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/46th-fide-chess-olympiad-samarkand-2026-open-matches-1-12/n1pPI5Q0\nOfficial site: https://chessolympiad2026.fide.com/\nStandings: https://s1.chess-results.com/tnr1469895.aspx"
+  },
+  {
+   "id": "Bkg9PAup",
+   "name": "U.S. Chess Championships 2026 | Open",
+   "start": "2026-10-09",
+   "end": "2026-10-22",
+   "location": "Saint Louis, USA",
+   "url": "https://lichess.org/broadcast/us-chess-championships-2026-open/Bkg9PAup",
+   "description": "Players: Caruana, So, Aronian, Niemann\nFormat: 12-player Round Robin\nTime control: 90 min / 40 moves + 30 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/us-chess-championships-2026-open/Bkg9PAup\nOfficial site: https://saintlouischessclub.org/event/2026-us-chess-championships/"
+  },
+  {
+   "id": "cR0xn6Sw",
+   "name": "41st European Chess Club Cup 2026 | Open",
+   "start": "2026-10-17",
+   "end": "2026-10-23",
+   "location": "Budva, Montenegro",
+   "url": "https://lichess.org/broadcast/41st-european-chess-club-cup-2026-open/cR0xn6Sw",
+   "description": "Players: Abdusattorov, Wei, Giri, Arjun, Erdogmus\nFormat: 7-round Swiss for teams\nTime control: 90 min / 40 moves + 30 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/41st-european-chess-club-cup-2026-open/cR0xn6Sw\nOfficial site: https://eccc26.me/\nStandings: https://s1.chess-results.com/tnr1475190.aspx"
+  },
+  {
+   "id": "o6sVDB4M",
+   "name": "2026 Clutch Chess: Champions Showdown",
+   "start": "2026-10-27",
+   "end": "2026-10-29",
+   "location": "St. Louis, Missouri, United States",
+   "url": "https://lichess.org/broadcast/2026-clutch-chess-champions-showdown/o6sVDB4M",
+   "description": "Players: Caruana, Nakamura, Praggnanandhaa, Sindarov\nFormat: 4-player triple double round-robin\nTime control: 10 min + 5 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/2026-clutch-chess-champions-showdown/o6sVDB4M\nOfficial site: https://saintlouischessclub.org/event/2026-clutch-chess-champions-showdown/"
+  },
+  {
+   "id": "6PTzCQFL",
+   "name": "Total Chess World Championship Tour Pilot 2026 | Finals",
+   "start": "2026-11-19",
+   "end": "2026-11-20",
+   "location": "Budapest, Hungary",
+   "url": "https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-finals/6PTzCQFL",
+   "description": "Players: Carlsen, Caruana, Abdusattorov, So, Praggnanandhaa, Keymer, Firouzja, Giri\nFormat: 6x 4-player Knockout\nWatch live on Lichess: https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-finals/6PTzCQFL\nOfficial site: https://www.totalchess.com/tournaments/budapest-2026"
+  },
+  {
+   "id": "qfkdt8mn",
+   "name": "FIDE World Chess Championship 2026",
+   "start": "2026-11-24",
+   "end": "2026-12-11",
+   "location": "Geneva, Switzerland",
+   "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/qfkdt8mn",
+   "description": "Players: Gukesh Dommaraju vs Javokhir Sindarov\nFormat: Match\nTime control: 120 min / 40 moves + 30 min / rest + 30 sec / move starting 41\nWatch live on Lichess: https://lichess.org/broadcast/fide-world-chess-championship-2026/qfkdt8mn\nOfficial site: https://worldchampionship.fide.com/"
+  },
+  {
+   "id": "IckNcjqS",
+   "name": "Ladder Legends by Lichess | GM Peng vs GM Salgado López",
+   "start": "2026-11-25",
+   "end": "2026-11-25",
+   "location": "lichess.org",
+   "url": "https://lichess.org/broadcast/ladder-legends-by-lichess-gm-peng-vs-gm-salgado-lopez/IckNcjqS",
+   "description": "Players: GM Peng vs. GM Salgado López\nTime control: 45 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/ladder-legends-by-lichess-gm-peng-vs-gm-salgado-lopez/IckNcjqS"
+  },
+  {
+   "id": "1V1OT8Fs",
+   "name": "London Chess Classic 2026: Super Rapidplay",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "location": "London",
+   "url": "https://lichess.org/broadcast/london-chess-classic-2026-super-rapidplay/1V1OT8Fs",
+   "description": "Players: Carlsen, Giri, Abdusattorov\nFormat: 10 player Round-Robin\nTime control: 40 moves in 90 min f.b. 30 minutes with 30 seconds added per move\nWatch live on Lichess: https://lichess.org/broadcast/london-chess-classic-2026-super-rapidplay/1V1OT8Fs\nOfficial site: https://www.londonchessclassic.com/\nStandings: https://s1.chess-results.com/tnr1549251.aspx?lan=1&art=1"
+  },
+  {
+   "id": "QXj3HEWi",
+   "name": "Prague International Chess Festival 2027 | Challengers",
+   "start": "2027-02-16",
+   "end": "2027-02-25",
+   "location": "Prague, Czechia",
+   "url": "https://lichess.org/broadcast/prague-international-chess-festival-2027-challengers/QXj3HEWi",
+   "description": "Format: 10-player round-robin\nTime control: 90 min / 40 moves + 30 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/prague-international-chess-festival-2027-challengers/QXj3HEWi\nOfficial site: https://praguechessfestival.com/en/2027"
+  },
+  {
+   "id": "DOH73W7G",
+   "name": "Prague International Chess Festival 2027 | Futures",
+   "start": "2027-02-16",
+   "end": "2027-02-25",
+   "location": "Prague, Czechia",
+   "url": "https://lichess.org/broadcast/prague-international-chess-festival-2027-futures/DOH73W7G",
+   "description": "Format: 10-player round-robin\nTime control: 90 min / 40 moves + 30 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/prague-international-chess-festival-2027-futures/DOH73W7G\nOfficial site: https://praguechessfestival.com/en/2027"
+  },
+  {
+   "id": "1VcAFMbQ",
+   "name": "Prague International Chess Festival 2027 | Masters",
+   "start": "2027-02-16",
+   "end": "2027-02-25",
+   "location": "Prague, Czechia",
+   "url": "https://lichess.org/broadcast/prague-international-chess-festival-2027-masters/1VcAFMbQ",
+   "description": "Format: 10-player round-robin\nTime control: 90 min / 40 moves + 30 min + 30 sec / move\nWatch live on Lichess: https://lichess.org/broadcast/prague-international-chess-festival-2027-masters/1VcAFMbQ\nOfficial site: https://praguechessfestival.com/en/2027"
+  }
+ ]
+}
