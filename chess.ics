@@ -9,26 +9,6 @@ X-WR-CALDESC:Major chess events from Lichess broadcasts. Updated every few
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
-UID:chess-33422b593b6b9858@chess-ics
-DTSTAMP:20261205T000000Z
-DTSTART;VALUE=DATE:20251126
-DTEND;VALUE=DATE:20251206
-SUMMARY:♟ 2025 London Chess Classic
-TRANSP:TRANSPARENT
-LOCATION:The Emirates Stadium\, London\, England
-DESCRIPTION:Sections: Elite\n\nStandings – player (Elo): points/games\n1.
-  GM Abdusattorov\, Nodirbek (2750): 7½/9\n2. GM Firouzja\, Alireza (2762)
- : 5½/9\n3. GM Vitiugov\, Nikita (2657): 5/9\n4. GM McShane\, Luke J (2615
- ): 4½/9\n5. GM Adams\, Michael (2635): 4½/9\n6. GM Theodorou\, Nikolas (
- 2656): 4/9\n7. GM Eljanov\, Pavel (2656): 4/9\n8. GM Maroroa Jones\, Gawai
- n C B (2655): 3½/9\n…and 2 more\n\nScore updated Dec 4\, 9:01 PM PST\n\
- nFormat: 10-player round-robin\nTime control: 90 minutes / 40 moves + 30 m
- in + 30 sec / move\nOfficial site: https://www.londonchessclassic.com/\n\n
- Watch Elite live on Lichess: https://lichess.org/broadcast/2025-london-che
- ss-classic-elite/VGXtuWXw
-URL:https://lichess.org/broadcast/2025-london-chess-classic-elite/VGXtuWXw
-END:VEVENT
-BEGIN:VEVENT
 UID:chess-33422b593b6b9858-20251126@chess-ics
 DTSTAMP:20261205T000000Z
 DTSTART:20251126T160000Z
@@ -200,25 +180,6 @@ URL:https://lichess.org/broadcast/2025-london-chess-classic-elite/round-9/8
  4wUGxVs
 END:VEVENT
 BEGIN:VEVENT
-UID:chess-5f19222d282763a9@chess-ics
-DTSTAMP:20261205T000000Z
-DTSTART;VALUE=DATE:20251230
-DTEND;VALUE=DATE:20251231
-SUMMARY:♟ FIDE World Rapid & Blitz Championships 2025
-TRANSP:TRANSPARENT
-LOCATION:Doha\, Qatar
-DESCRIPTION:Sections: Blitz Open Knockout\n\nStandings – player (Elo): po
- ints/games\n1. GM Carlsen\, Magnus (2881): 0/8\n2. GM Abdusattorov\, Nodir
- bek (2768): 0/7\n3. GM Caruana\, Fabiano (2751): 0/4\n4. GM Erigaisi Arjun
-  (2749): 0/3\n\nScore updated Dec 4\, 9:01 PM PST\n\nFormat: 4-player knoc
- kout\nTime control: 3 min + 2 sec / move\nOfficial site: https://worldrapi
- dandblitz2025.fide.com/\n\nWatch Blitz Open Knockout live on Lichess: http
- s://lichess.org/broadcast/fide-world-rapid-blitz-championships-2025-blitz-
- open-knockout/YqSZq8XJ
-URL:https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2025
- -blitz-open-knockout/YqSZq8XJ
-END:VEVENT
-BEGIN:VEVENT
 UID:chess-5f19222d282763a9-20251230@chess-ics
 DTSTAMP:20261205T000000Z
 DTSTART:20251230T143200Z
@@ -239,26 +200,6 @@ DESCRIPTION:Watch Semifinals | Game 1 live: https://lichess.org/broadcast/f
  Score updated Dec 4\, 9:01 PM PST
 URL:https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2025
  -blitz-open-knockout/semi-finals-game-1/QFQMUova
-END:VEVENT
-BEGIN:VEVENT
-UID:chess-a426ab728b526600@chess-ics
-DTSTAMP:20261205T000000Z
-DTSTART;VALUE=DATE:20260117
-DTEND;VALUE=DATE:20260202
-SUMMARY:♟ Tata Steel Chess 2026
-TRANSP:TRANSPARENT
-LOCATION:Wijk aan Zee\, the Netherlands
-DESCRIPTION:Sections: Masters\n\nStandings – player (Elo): points/games\n
- 1. GM Abdusattorov\, Nodirbek (2751): 9/13\n2. GM Sindarov\, Javokhir (272
- 6): 8½/13\n3. GM Keymer\, Vincent (2776): 7½/13\n4. GM Niemann\, Hans Mo
- ke (2725): 7½/13\n5. GM Van Foreest\, Jorden (2703): 7½/13\n6. GM Blueba
- um\, Matthias (2679): 7/13\n7. GM Erdogmus\, Yagiz Kaan (2658): 7/13\n8. G
- M Giri\, Anish (2760): 6½/13\n…and 6 more\n\nScore updated Dec 4\, 9:01
-  PM PST\n\nFormat: 14-player round-robin\nTime control: 120 min / 40 moves
-  + 30 min + 30 sec / move from move 41\nOfficial site: https://tatasteelch
- ess.com/en/masters/latest\n\nWatch Masters live on Lichess: https://liches
- s.org/broadcast/tata-steel-chess-2026-masters/3COxSfdj
-URL:https://lichess.org/broadcast/tata-steel-chess-2026-masters/3COxSfdj
 END:VEVENT
 BEGIN:VEVENT
 UID:chess-a426ab728b526600-20260117@chess-ics
@@ -508,25 +449,6 @@ URL:https://lichess.org/broadcast/tata-steel-chess-2026-masters/round-13/yu
  Tondoz
 END:VEVENT
 BEGIN:VEVENT
-UID:chess-ef0151c6106f5bf9@chess-ics
-DTSTAMP:20261205T000000Z
-DTSTART;VALUE=DATE:20260203
-DTEND;VALUE=DATE:20260401
-SUMMARY:♟ 2026 South Australian Championships + Candidates
-TRANSP:TRANSPARENT
-LOCATION:Adelaide\, South Australia\, Australia
-DESCRIPTION:Standings – player (Elo): points/games\n1. FM Jordan\, Willia
- m (2035): 7/8\n2. Min\, Ren (Alex) (2004): 6½/8\n3. Su\, Weng Yang Joel (
- 1778): 6/10\n4. Retnaraja\, Ethan (1919): 5½/8\n5. Bayliss\, James (1801)
- : 5/8\n6. Pobke\, Joshua: 3½/5\n7. Charters\, Jamie D (1933): 3/5\n8. Alm
- utawa\, Ayman (1894): 3/7\n…and 17 more\n\nScore updated Dec 4\, 9:01 PM
-  PST\n\nFormat: 9 Round\nTime control: 75 min + 30 sec\nOfficial site: htt
- ps://sachess.org.au/\n\nWatch live on Lichess: https://lichess.org/broadca
- st/2026-south-australian-championships-candidates/vMFyBoZQ
-URL:https://lichess.org/broadcast/2026-south-australian-championships-candi
- dates/vMFyBoZQ
-END:VEVENT
-BEGIN:VEVENT
 UID:chess-ef0151c6106f5bf9-20260203@chess-ics
 DTSTAMP:20261205T000000Z
 DTSTART:20260203T083000Z
@@ -635,24 +557,6 @@ URL:https://lichess.org/broadcast/2026-south-australian-championships-candi
  dates/round-6/YSiA159O
 END:VEVENT
 BEGIN:VEVENT
-UID:chess-ab132fb5187498bc@chess-ics
-DTSTAMP:20261205T000000Z
-DTSTART;VALUE=DATE:20260313
-DTEND;VALUE=DATE:20260404
-SUMMARY:♟ King Of The Hill World Championship Finals
-TRANSP:TRANSPARENT
-LOCATION:lichess.org
-DESCRIPTION:Standings – player (Elo): points/games\n1. FM AnIndianChesspl
- ayer (2509): 10/17\n2. IM To\, Nhat Minh (2320): 6/10\n3. Elnegritoojoclar
- o (2328): 6/9\n4. IM pressive (2394): 3/9\n5. Bear_Puh (2267): 1/7\n\nScor
- e updated Dec 4\, 9:01 PM PST\n\nFormat: 4-player round-robin then BO20 fi
- nal\nTime control: 3+2\nOfficial site: https://lichess.org/\n\nWatch live 
- on Lichess: https://lichess.org/broadcast/king-of-the-hill-world-champions
- hip-finals/yiK3X2Uh
-URL:https://lichess.org/broadcast/king-of-the-hill-world-championship-final
- s/yiK3X2Uh
-END:VEVENT
-BEGIN:VEVENT
 UID:chess-ab132fb5187498bc-20260313@chess-ics
 DTSTAMP:20261205T000000Z
 DTSTART:20260313T170000Z
@@ -723,25 +627,6 @@ DESCRIPTION:Watch Semifinals - Pressive vs Elnegritoojoclaro live: https://
  \n5. Bear_Puh (2267): 1/7\n\nScore updated Dec 4\, 9:01 PM PST
 URL:https://lichess.org/broadcast/king-of-the-hill-world-championship-final
  s/semifinals-pressive-vs-elnegritoojoclaro/2xQ0496M
-END:VEVENT
-BEGIN:VEVENT
-UID:chess-f8812debb171d434@chess-ics
-DTSTAMP:20261205T000000Z
-DTSTART;VALUE=DATE:20260329
-DTEND;VALUE=DATE:20260416
-SUMMARY:♟ FIDE Candidates 2026
-TRANSP:TRANSPARENT
-LOCATION:Pegeia\, Cyprus
-DESCRIPTION:Sections: Open\n\nStandings – player (Elo): points/games\n1. 
- GM Sindarov\, Javokhir (2745): 10/14\n2. GM Giri\, Anish (2753): 8½/14\n3
- . GM Caruana\, Fabiano (2795): 7½/14\n4. GM Wei\, Yi (2754): 7/14\n5. GM 
- Nakamura\, Hikaru (2810): 6½/14\n6. GM Bluebaum\, Matthias (2698): 6/14\n
- 7. GM Praggnanandhaa R (2741): 6/14\n8. GM Esipenko\, Andrey (2698): 4½/1
- 4\n\nScore updated Dec 4\, 9:01 PM PST\n\nFormat: 8-player double round-ro
- bin\nTime control: 120 min / 40 moves + 30 min\, + 30 sec / move from move
-  41\nOfficial site: https://candidates2026.fide.com/\n\nWatch Open live on
-  Lichess: https://lichess.org/broadcast/fide-candidates-2026-open/BLA70Vds
-URL:https://lichess.org/broadcast/fide-candidates-2026-open/BLA70Vds
 END:VEVENT
 BEGIN:VEVENT
 UID:chess-f8812debb171d434-20260329@chess-ics
@@ -1050,24 +935,6 @@ URL:https://lichess.org/broadcast/fide-candidates-2026-open/round-14/oBkeHn
  pi
 END:VEVENT
 BEGIN:VEVENT
-UID:chess-e5e4d6495f93bac2@chess-ics
-DTSTAMP:20261205T000000Z
-DTSTART;VALUE=DATE:20260525
-DTEND;VALUE=DATE:20260606
-SUMMARY:♟ Norway Chess 2026
-TRANSP:TRANSPARENT
-LOCATION:Oslo\, Norway
-DESCRIPTION:Sections: Open\n\nStandings – player (Elo): points/games\n1. 
- GM Praggnanandhaa R (2733): 18/12\n2. GM So\, Wesley (2754): 17/18\n3. GM 
- Firouzja\, Alireza (2759): 15½/15\n4. GM Carlsen\, Magnus (2840): 13/13\n
- 5. GM Keymer\, Vincent (2759): 11/18\n6. GM Gukesh D (2732): 8/14\n\nScore
-  updated Dec 4\, 9:01 PM PST\n\nFormat: 6-player double round-robin\nTime 
- control: 120 min + 10 sec / move from move 41\nOfficial site: https://norw
- aychess.no/\n\nWatch Open live on Lichess: https://lichess.org/broadcast/n
- orway-chess-2026-open/kDQUxYbE
-URL:https://lichess.org/broadcast/norway-chess-2026-open/kDQUxYbE
-END:VEVENT
-BEGIN:VEVENT
 UID:chess-e5e4d6495f93bac2-20260525@chess-ics
 DTSTAMP:20261205T000000Z
 DTSTART:20260525T150000Z
@@ -1237,27 +1104,6 @@ DESCRIPTION:Watch Round 10 live: https://lichess.org/broadcast/norway-chess
 URL:https://lichess.org/broadcast/norway-chess-2026-open/round-10/RC8befOC
 END:VEVENT
 BEGIN:VEVENT
-UID:chess-fcd71fd617227716@chess-ics
-DTSTAMP:20261205T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260622
-SUMMARY:♟ FIDE World Team Rapid & Blitz Chess Championships 2026
-TRANSP:TRANSPARENT
-LOCATION:Hong Kong
-DESCRIPTION:Sections: Blitz | Knockout\n\nStandings – player (Elo): point
- s/games\n1. GM Lu\, Shanglei (2688): 8/10\n2. GM Goryachkina\, Aleksandra 
- (2424): 8/10\n3. GM Yu\, Yangyi (2707): 7½/10\n4. GM Sarana\, Alexey (268
- 5): 7½/9\n5. GM Abdusattorov\, Nodirbek (2785): 7/10\n6. GM Murzin\, Volo
- dar (2662): 7/10\n7. GM Carlsen\, Magnus (2869): 6½/11\n8. GM Nihal Sarin
-  (2723): 6½/9\n…and 99 more\n\nScore updated Dec 4\, 9:01 PM PST\n\nFor
- mat: 16-team Knockout\nTime control: 3 min + 2 sec / move\nOfficial site: 
- https://worldrapidblitzteams2026.fide.com/\n\nWatch Blitz | Knockout live 
- on Lichess: https://lichess.org/broadcast/fide-world-team-rapid-blitz-ches
- s-championships-2026-blitz-knockout/AbN0a0LQ
-URL:https://lichess.org/broadcast/fide-world-team-rapid-blitz-chess-champio
- nships-2026-blitz-knockout/AbN0a0LQ
-END:VEVENT
-BEGIN:VEVENT
 UID:chess-fcd71fd617227716-20260620@chess-ics
 DTSTAMP:20261205T000000Z
 DTSTART:20260620T110200Z
@@ -1303,26 +1149,6 @@ DESCRIPTION:Watch Quarterfinals | Game 1 live: https://lichess.org/broadcas
  d Dec 4\, 9:01 PM PST
 URL:https://lichess.org/broadcast/fide-world-team-rapid-blitz-chess-champio
  nships-2026-blitz-knockout/quarter-finals-game-1/bbrp88lo
-END:VEVENT
-BEGIN:VEVENT
-UID:chess-87b2b609e31a3cdc@chess-ics
-DTSTAMP:20261205T000000Z
-DTSTART;VALUE=DATE:20260810
-DTEND;VALUE=DATE:20260820
-SUMMARY:♟ GCT: Sinquefield Cup 2026
-TRANSP:TRANSPARENT
-LOCATION:St. Louis\, Missouri\, United States
-DESCRIPTION:Standings – player (Elo): points/games\n1. GM So\, Wesley (27
- 65): 7½/12\n2. GM Praggnanandhaa R (2750): 6½/12\n3. GM Sindarov\, Javok
- hir (2777): 5/9\n4. GM Keymer\, Vincent (2767): 5/9\n5. GM Caruana\, Fabia
- no (2792): 4½/9\n6. GM Aronian\, Levon (2721): 4½/9\n7. GM Vachier-Lagra
- ve\, Maxime (2713): 4½/9\n8. GM Sevian\, Samuel (2701): 4½/9\n…and 2 m
- ore\n\nScore updated Dec 4\, 9:01 PM PST\n\nFormat: 10-player round-robin\
- nTime control: 90 min / 40 moves + 30 min + 30 sec / move\nOfficial site: 
- https://grandchesstour.org/tours/2026/tournaments/2026-sinquefield-cup/\n\
- nWatch live on Lichess: https://lichess.org/broadcast/gct-sinquefield-cup-
- 2026/2sMqschv
-URL:https://lichess.org/broadcast/gct-sinquefield-cup-2026/2sMqschv
 END:VEVENT
 BEGIN:VEVENT
 UID:chess-87b2b609e31a3cdc-20260810@chess-ics
@@ -1482,27 +1308,6 @@ DESCRIPTION:Watch Round 9 live: https://lichess.org/broadcast/gct-sinquefie
 URL:https://lichess.org/broadcast/gct-sinquefield-cup-2026/round-9/QwsCiTIm
 END:VEVENT
 BEGIN:VEVENT
-UID:chess-d44c4954ed5a72f3@chess-ics
-DTSTAMP:20261205T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261121
-SUMMARY:♟ Total Chess World Championship Tour Pilot 2026
-TRANSP:TRANSPARENT
-LOCATION:Budapest\, Hungary
-DESCRIPTION:Sections: Finals\n\nStandings – player (Elo): points/games\n1
- . GM Abdusattorov\, Nodirbek (2819): 36/14\n2. GM Hong\, Andrew (2537): 28
- /14\n3. GM Praggnanandhaa R (2712): 27/14\n4. GM Martirosyan\, Haik M. (26
- 86): 25½/14\n5. GM Artemiev\, Vladislav (2712): 24½/15\n6. GM Keymer\, V
- incent (2628): 24½/14\n7. GM Niemann\, Hans Moke (2711): 23½/15\n8. GM S
- o\, Wesley (2745): 22½/15\n…and 16 more\n\nScore updated Dec 4\, 9:01 P
- M PST\n\nFormat: 6x 4-player Knockout\nOfficial site: https://www.totalche
- ss.com/tournaments/budapest-2026\n\nWatch Finals live on Lichess: https://
- lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-final
- s/6PTzCQFL
-URL:https://lichess.org/broadcast/total-chess-world-championship-tour-pilot
- -2026-finals/6PTzCQFL
-END:VEVENT
-BEGIN:VEVENT
 UID:chess-d44c4954ed5a72f3-20261119@chess-ics
 DTSTAMP:20261205T000000Z
 DTSTART:20261119T140000Z
@@ -1549,23 +1354,6 @@ DESCRIPTION:Watch Game 8 | Blitz live: https://lichess.org/broadcast/total-
  d Dec 4\, 9:01 PM PST
 URL:https://lichess.org/broadcast/total-chess-world-championship-tour-pilot
  -2026-finals/game-8-blitz/lsUlgJ9k
-END:VEVENT
-BEGIN:VEVENT
-UID:chess-37ee2ff9654f8ced@chess-ics
-DTSTAMP:20261205T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261212
-SUMMARY:♟ FIDE World Chess Championship 2026
-TRANSP:TRANSPARENT
-LOCATION:Geneva\, Switzerland
-DESCRIPTION:Score after 9 games:\nGM Sindarov\, Javokhir (2782) 5½ – 3½
-  GM Gukesh D (2710)\n\nScore updated Dec 4\, 9:01 PM PST\n\nFormat: Match\
- nTime control: 120 min / 40 moves + 30 min / rest + 30 sec / move starting
-  41\nOfficial site: https://worldchampionship.fide.com/\n\nWatch live on L
- ichess: https://lichess.org/broadcast/fide-world-chess-championship-2026/q
- fkdt8mn
-URL:https://lichess.org/broadcast/fide-world-chess-championship-2026/qfkdt8
- mn
 END:VEVENT
 BEGIN:VEVENT
 UID:chess-37ee2ff9654f8ced-20261124@chess-ics
