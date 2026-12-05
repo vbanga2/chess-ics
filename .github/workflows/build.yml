@@ -1,31 +1,44 @@
-name: Build chess ICS
+name: Build chess calendar
 
 on:
   schedule:
-    - cron: "0 6 * * *"
-  workflow_dispatch: {}
+    - cron: "17 13 * * *"   # every day at 13:17 UTC (early morning in California)
+  workflow_dispatch:         # adds the "Run workflow" button
 
 permissions:
   contents: write
 
+concurrency:
+  group: chess-calendar
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - name: List all files
-        run: find . -type f | sort
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Install dependencies
-        run: pip install requests beautifulsoup4 icalendar
-      - name: Generate ICS
-        run: python scripts/build_ics.py
-      - name: Commit
+      - name: Get the repository files
+        uses: actions/checkout@v4
+
+      - name: Build the calendar
+        run: |
+          if [ ! -f build_ics.py ]; then
+            echo "::error::Can't find build_ics.py in the top folder of the repository."
+            echo "These are all the files GitHub can see:"
+            find . -path ./.git -prune -o -type f -print | sort
+            exit 1
+          fi
+          python3 build_ics.py
+
+      - name: Save the calendar to the repository
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add chess.ics
-          git diff --staged --quiet || git commit -m "Update chess.ics"
-          git push   
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add chess.ics events.json
+          if git diff --staged --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "Update chess calendar"
+            git pull --rebase
+            git push
+          fi
