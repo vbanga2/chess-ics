@@ -25,6 +25,7 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
 try:
@@ -52,6 +53,10 @@ INCLUDE = {
 # True = also include women's events and sections
 # (Women's World Championship, Women's Candidates, women's rapid & blitz, and so on).
 INCLUDE_WOMENS_EVENTS = True
+
+# Add the World Championship and Candidates as soon as FIDE announces their dates
+# (months ahead), before Lichess sets up live coverage.
+EARLY_ANNOUNCEMENTS = True
 
 # One all-day entry spanning the whole event (with standings in the notes).
 SHOW_EVENT_BANNERS = True
@@ -152,11 +157,11 @@ def settings_fingerprint():
 
 # --------------------------------------------------------------- download
 
-def fetch(url, accept="application/json"):
+def fetch(url, accept="application/json", attempts=4):
     """Download a URL. Returns the text, or None if the page doesn't exist (404).
     Retries on temporary problems, and raises FetchError if it keeps failing."""
     last_problem = ""
-    for attempt in range(1, 5):
+    for attempt in range(1, attempts + 1):
         req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": accept})
         try:
             with urllib.request.urlopen(req, timeout=30) as resp:
@@ -174,7 +179,9 @@ def fetch(url, accept="application/json"):
         except (OSError, ValueError) as e:  # network trouble, timeouts, bad response
             last_problem = str(e)
             wait = 15 * attempt
-        if attempt < 4:
+        if attempts < 4:
+            wait = min(wait, 5)  # quick extra sources: don't hold up the run
+        if attempt < attempts:
             print("  temporary problem (%s), retrying in %ss..." % (last_problem, wait))
             time.sleep(wait)
     raise FetchError("gave up on %s (%s)" % (url, last_problem))
@@ -533,10 +540,254 @@ def build_entries(sections):
                 "url": rounds[0]["url"] or main["url"],
                 "description": "\n".join(lines),
             })
-    return entries, len(clusters)
+    info = [{"label": wanted(c["group"]), "start": c["start"], "end": c["end"]} for c in clusters]
+    return entries, info
+
+
+# --------------------------------------------------------------- early announcements
+# FIDE announces World Championship and Candidates dates months ahead in its news posts.
+# We read FIDE's news feed (fide.com is a WordPress site with a standard JSON feed) and,
+# as a backup, the Wikipedia article for the event, and pull out the announced dates.
+
+FIDE_NEWS = os.environ.get("FIDE_NEWS", "https://www.fide.com/wp-json/wp/v2/posts")
+WIKI_SUMMARY = os.environ.get("WIKI_SUMMARY", "https://en.wikipedia.org/api/rest_v1/page/summary")
+ANNOUNCE_REFRESH_HOURS = 20
+
+ANNOUNCED = {
+    "World Championship": {
+        "key": "wcc", "search": "World Championship Match {year}",
+        "wiki": "World Chess Championship {year}", "title": "World Chess Championship {year}",
+        "me": r"championship|match|title",
+        "other": r"candidates",
+    },
+    "Candidates Tournament": {
+        "key": "candidates", "search": "Candidates {year}",
+        "wiki": "Candidates Tournament {year}", "title": "FIDE Candidates Tournament {year}",
+        "me": r"candidates",
+        "other": r"championship match|title match|world (chess )?championship (match )?20\d\d",
+    },
+}
+
+_MON = (r"\b(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|"
+        r"sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\b\.?")
+_D = r"(?<!\d)(\d{1,2})(?:st|nd|rd|th)?(?!\d)"
+_Y = r"(?:,?\s*(\d{4}))?"
+_SEP = r"\s*,?\s*(?:-|–|—|to|until|till|through|and)\s*"
+DATE_RANGES = [
+    ("DMDM", re.compile(_D + r"\s+" + _MON + _Y + _SEP + _D + r"\s+" + _MON + _Y, re.I)),
+    ("MDMD", re.compile(_MON + r"\s+" + _D + _Y + _SEP + _MON + r"\s+" + _D + _Y, re.I)),
+    ("DDM", re.compile(_D + _SEP + _D + r"\s+" + _MON + _Y, re.I)),
+    ("MDD", re.compile(_MON + r"\s+" + _D + _SEP + _D + _Y, re.I)),
+]
+_MONTHS = {m: i for i, m in enumerate(
+    ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+_PLACE = re.compile(r"\bin ((?:the )?[A-Z][\w'’.-]*(?:[ -][A-Z][\w'’.-]*)*"
+                    r"(?:, (?:the )?[A-Z][\w'’.-]*(?:[ -][A-Z][\w'’.-]*)*){0,2})")
+_NOT_PLACE = re.compile(r"championship|cycle|tournament|match|candidates|chess|history|round|game|"
+                        r"^(?:the )?(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)", re.I)
+
+
+def plain_text(html_text):
+    import html
+    text = re.sub(r"<[^>]+>", " ", html_text or "")
+    return re.sub(r"\s+", " ", html.unescape(text)).strip()
+
+
+def _month(name):
+    return _MONTHS.get(name[:3].lower())
+
+
+def find_date_ranges(text, event_year):
+    """All plausible (start, end, position) date ranges in a piece of text, in reading order."""
+    found = []
+    for kind, rx in DATE_RANGES:
+        for m in rx.finditer(text):
+            g = m.groups()
+            if kind == "DMDM":
+                d1, m1, y1, d2, m2, y2 = g
+            elif kind == "MDMD":
+                m1, d1, y1, m2, d2, y2 = g
+            elif kind == "DDM":
+                d1, d2, m1, y2 = g
+                m2, y1 = m1, None
+            else:  # MDD
+                m1, d1, d2, y2 = g
+                m2, y1 = m1, None
+            mo1, mo2 = _month(m1), _month(m2)
+            if not mo1 or not mo2:
+                continue
+            if y2 and not y1:
+                y1 = int(y2) - (1 if mo1 > mo2 else 0)
+            elif y1 and not y2:
+                y2 = int(y1) + (1 if mo2 < mo1 else 0)
+            elif not y1 and not y2:
+                y1 = event_year
+                y2 = y1 + (1 if mo2 < mo1 else 0)
+            try:
+                start = dt.date(int(y1), mo1, int(d1))
+                end = dt.date(int(y2), mo2, int(d2))
+            except ValueError:
+                continue
+            if 3 <= (end - start).days <= 45 and abs(start.year - event_year) <= 1:
+                found.append((m.start(), -(m.end() - m.start()), start, end))
+    found.sort()
+    return [(s, e, pos) for pos, _, s, e in found]
+
+
+def find_place(sentence):
+    for m in _PLACE.finditer(sentence):
+        place = m.group(1).rstrip(".")
+        if not _NOT_PLACE.search(place):
+            return place
+    return ""
+
+
+def dates_for(label, text, event_year):
+    """Pick the announced date range for this event out of an article's text."""
+    spec = ANNOUNCED[label]
+    sentences = re.split(r"(?<=[.!?])\s+", text)
+    fallback = None
+    for s in sentences:
+        low = s.lower()
+        if re.search(spec["other"], low):
+            continue  # this sentence is about the other event
+        ranges = find_date_ranges(s, event_year)
+        if not ranges:
+            continue
+        hit = (ranges[0][0], ranges[0][1], find_place(s))
+        if re.search(spec["me"], low):
+            return hit
+        if fallback is None:
+            fallback = hit
+    return fallback
+
+
+def announcement_from_fide(label, year):
+    spec = ANNOUNCED[label]
+    url = "%s?%s" % (FIDE_NEWS, urllib.parse.urlencode({
+        "search": spec["search"].format(year=year), "per_page": 20, "orderby": "date",
+        "order": "desc", "_fields": "date,link,title,content"}))
+    text = fetch(url, attempts=2)
+    posts = json.loads(text) if text else []
+    for post in posts if isinstance(posts, list) else []:
+        try:
+            title = plain_text(post["title"]["rendered"])
+            body = plain_text(post["content"]["rendered"])
+        except (KeyError, TypeError):
+            continue
+        if str(year) not in title or wanted(title) != label or re.search(WOMENS_WORDS, title.lower()):
+            continue
+        hit = dates_for(label, body, year)
+        if hit:
+            return {"start": hit[0], "end": hit[1], "location": hit[2],
+                    "source": "FIDE", "source_url": str(post.get("link") or "")}
+    return None
+
+
+def announcement_from_wikipedia(label, year):
+    spec = ANNOUNCED[label]
+    page = spec["wiki"].format(year=year)
+    text = fetch("%s/%s" % (WIKI_SUMMARY, urllib.parse.quote(page.replace(" ", "_"))), attempts=2)
+    data = json.loads(text) if text else {}
+    if not isinstance(data, dict) or data.get("type") != "standard":
+        return None
+    if str(data.get("title", "")).replace("_", " ").lower() != page.lower():
+        return None  # redirected to a different article
+    hit = dates_for(label, plain_text(data.get("extract") or ""), year)
+    if not hit:
+        return None
+    link = ((data.get("content_urls") or {}).get("desktop") or {}).get("page") or \
+        "https://en.wikipedia.org/wiki/" + page.replace(" ", "_")
+    return {"start": hit[0], "end": hit[1], "location": hit[2], "source": "Wikipedia", "source_url": link}
+
+
+def collect_announcements(today, now, previous):
+    """Returns {key: announcement}. Reuses saved results if checked recently or if sources fail."""
+    if not EARLY_ANNOUNCEMENTS:
+        return {}
+    labels = [l for l in ANNOUNCED if INCLUDE.get(l)]
+    if previous.get("_checked_at") and checked_recently({"checked_at": previous["_checked_at"]}, now,
+                                                       ANNOUNCE_REFRESH_HOURS):
+        return {k: v for k, v in previous.items() if k != "_checked_at" and v.get("label") in labels}
+
+    print("Checking FIDE for announced World Championship / Candidates dates...")
+    result = {"_checked_at": now.isoformat()}
+    broken = set()  # a source that fails once is skipped for the rest of this run
+    for label in labels:
+        for year in range(today.year, today.year + 3):
+            key = "%s-%d" % (ANNOUNCED[label]["key"], year)
+            found = None
+            for source in (announcement_from_fide, announcement_from_wikipedia):
+                if source in broken:
+                    continue
+                try:
+                    found = source(label, year)
+                except (FetchError, ValueError, TypeError) as e:
+                    broken.add(source)
+                    name = "FIDE news feed" if source is announcement_from_fide else "Wikipedia"
+                    reason = re.sub(r"(gave up on |for )https?://\S+\s*", "", str(e)).strip(" ()")
+                    print("  %s unavailable this run (%s)" % (name, reason or "no response"))
+                time.sleep(1)
+                if found:
+                    break
+            if found:
+                found.update({"label": label, "year": year,
+                              "title": ANNOUNCED[label]["title"].format(year=year),
+                              "start": found["start"].isoformat(), "end": found["end"].isoformat()})
+                result[key] = found
+            elif key in previous:
+                result[key] = previous[key]  # keep what we found before
+    return result
+
+
+def announcement_entries(announcements, clusters):
+    """Calendar entries for announced events that Lichess doesn't cover yet."""
+    entries = []
+    for key, a in sorted(announcements.items()):
+        if key.startswith("_"):
+            continue
+        start, end = dt.date.fromisoformat(a["start"]), dt.date.fromisoformat(a["end"])
+        covered = any(
+            c["label"] == a["label"]
+            and start <= dt.date.fromisoformat(c["end"]) + dt.timedelta(days=10)
+            and end >= dt.date.fromisoformat(c["start"]) - dt.timedelta(days=10)
+            for c in clusters)
+        if covered:
+            continue  # Lichess has it now, with the full schedule and scores
+        who = "FIDE" if a["source"] == "FIDE" else "Wikipedia (based on FIDE's announcement)"
+        lines = [
+            "Dates announced %s: %s %d – %s %d, %d." % (
+                "by FIDE" if a["source"] == "FIDE" else "via " + who,
+                start.strftime("%b"), start.day, end.strftime("%b"), end.day, end.year),
+            "The game-by-game schedule, score and Elos are added automatically once live "
+            "coverage is set up, usually a few days before the start.",
+        ]
+        if a.get("source_url"):
+            lines.append("Source: " + a["source_url"])
+        entries.append({
+            "uid": "chess-announced-%s@chess-ics" % key,
+            "all_day": True,
+            "start": a["start"],
+            "end": a["end"],
+            "title": "%s (announced)" % a["title"],
+            "location": a.get("location") or "",
+            "url": a.get("source_url") or "",
+            "description": "\n".join(lines),
+        })
+    return entries
 
 
 # --------------------------------------------------------------- history
+
+def load_previous_announcements():
+    try:
+        with open(STATE_PATH, encoding="utf-8") as f:
+            data = json.load(f)
+        ann = data.get("announcements") or {}
+        return ann if isinstance(ann, dict) else {}
+    except (OSError, ValueError, TypeError, AttributeError):
+        return {}
+
 
 def load_previous():
     try:
@@ -688,20 +939,29 @@ def main():
         if old.get("end", "") < today.isoformat() or failed:
             sections[tid] = old
 
-    entries, n_events = build_entries(list(sections.values()))
+    entries, clusters = build_entries(list(sections.values()))
+    n_events = len(clusters)
+    announcements = collect_announcements(today, now, load_previous_announcements())
+    early = announcement_entries(announcements, clusters)
+    entries += early
     ordered = sorted(sections.values(), key=lambda s: (s["start"], s["group"], s["section"]))
     with open(STATE_PATH, "w", encoding="utf-8") as f:
-        json.dump({"filter": settings_fingerprint(), "sections": ordered}, f, ensure_ascii=False, indent=1)
+        json.dump({"filter": settings_fingerprint(), "sections": ordered, "announcements": announcements},
+                  f, ensure_ascii=False, indent=1)
         f.write("\n")
     with open(ICS_PATH, "w", encoding="utf-8", newline="") as f:
         f.write(build_ics(entries, today))
 
     print("Wrote chess.ics: %d events, %d calendar entries%s." % (
         n_events, len(entries), (", %d detail problems" % detail_problems) if detail_problems else ""))
-    for e in sorted((e for e in entries if e["all_day"]), key=lambda e: e["start"]):
+    for e in sorted((e for e in entries if e["all_day"] and e not in early), key=lambda e: e["start"]):
         flag = "   " if e["end"] < today.isoformat() else " * "
         print("%s%s to %s  %s" % (flag, e["start"], e["end"], e["title"]))
     print("(* = current or upcoming)")
+    if early:
+        print("Announced dates, waiting for live coverage on Lichess:")
+        for e in sorted(early, key=lambda e: e["start"]):
+            print("   %s to %s  %s" % (e["start"], e["end"], e["title"]))
     upcoming_games = sorted((e for e in entries if not e["all_day"] and e["end"] >= now), key=lambda e: e["start"])
     if upcoming_games:
         print("Next playing days:")
