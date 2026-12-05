@@ -4,7 +4,11 @@ Major Chess Events  ->  chess.ics
 
 Builds a calendar of the chess events you picked below, using Lichess's free,
 public broadcast data (the same events listed at lichess.org/broadcast/calendar).
-GitHub runs this every day.
+GitHub runs this every few hours.
+
+For each event you get:
+  - one all-day entry covering the whole event, with the current score/standings and Elos
+  - one entry per playing day ("Game 9", "Round 5"...) at the time play starts
 
 It writes two files to the top folder of the repository:
   chess.ics    the calendar your calendar app subscribes to
@@ -49,6 +53,14 @@ INCLUDE = {
 # (Women's World Championship, Women's Candidates, women's rapid & blitz, and so on).
 INCLUDE_WOMENS_EVENTS = True
 
+# One all-day entry spanning the whole event (with standings in the notes).
+SHOW_EVENT_BANNERS = True
+# One entry per playing day, e.g. "Game 9", at the time play starts.
+SHOW_GAME_DAYS = True
+
+# Your time zone, used for the "Score updated" time in the notes.
+MY_TIME_ZONE = "America/Los_Angeles"
+
 # Text added to the start of every event title. Use "" for none.
 TITLE_PREFIX = "♟ "  # chess pawn symbol
 
@@ -78,11 +90,16 @@ ALWAYS_SKIP = (
 )
 WOMENS_WORDS = r"women|woman|\bladies\b|female|\bgirls?\b"
 
+DATA_VERSION = 3     # bump when events.json changes shape
 MONTHS_BACK = 12     # how far back to look for recent events
 MONTHS_AHEAD = 15    # how far ahead to look (Lichess allows up to the end of next year)
+REFRESH_DAYS = 3     # keep refreshing an event's details until this many days after it ends
 TIERS = "best,high,normal"  # all official Lichess broadcasts; the name filter does the choosing
+STANDINGS_SHOWN = 8  # players listed per section (5 when an event has several sections)
+GAME_HOURS = {"standard": 5.0, "rapid": 1.25, "blitz": 0.5}  # rough length of one round
 
 API = os.environ.get("LICHESS_API", "https://lichess.org/api")
+SITE = API[: -len("/api")] if API.endswith("/api") else API
 HERE = os.path.dirname(os.path.abspath(__file__))
 ICS_PATH = os.path.join(HERE, "chess.ics")
 STATE_PATH = os.path.join(HERE, "events.json")
@@ -94,6 +111,19 @@ UTC = dt.timezone.utc
 
 class FetchError(Exception):
     pass
+
+
+def zone(name):
+    if name and ZoneInfo is not None:
+        try:
+            return ZoneInfo(name)
+        except Exception:
+            pass
+    return UTC
+
+
+def from_ms(ms, tz=UTC):
+    return dt.datetime.fromtimestamp(ms / 1000, tz)
 
 
 # --------------------------------------------------------------- filter
@@ -116,7 +146,7 @@ def wanted(name):
 
 def settings_fingerprint():
     """Changes whenever the event choices change, so old history gets rebuilt."""
-    blob = json.dumps([INCLUDE, INCLUDE_WOMENS_EVENTS, RULES, ALWAYS_SKIP], sort_keys=True)
+    blob = json.dumps([DATA_VERSION, INCLUDE, INCLUDE_WOMENS_EVENTS, RULES, ALWAYS_SKIP], sort_keys=True)
     return hashlib.sha1(blob.encode()).hexdigest()[:12]
 
 
@@ -169,9 +199,21 @@ def group_name(item, tour_name):
     return tour_name
 
 
+def guess_pace(info, name):
+    tc = info.get("fideTC") or info.get("fideTc")
+    if tc in GAME_HOURS:
+        return tc
+    text = (name + " " + str(info.get("tc") or "")).lower()
+    if "blitz" in text:
+        return "blitz"
+    if "rapid" in text:
+        return "rapid"
+    return "standard"
+
+
 def to_section(item):
     """Turn one Lichess broadcast into a 'section' record, or None if we don't want it."""
-    tour = (item or {}).get("tour") if isinstance(item, dict) else None
+    tour = item.get("tour") if isinstance(item, dict) else None
     if not isinstance(tour, dict):
         return None
     name = str(tour.get("name") or "").strip()
@@ -183,35 +225,70 @@ def to_section(item):
         return None
 
     info = tour.get("info") or {}
-    tz = UTC
-    if info.get("timeZone") and ZoneInfo is not None:
-        try:
-            tz = ZoneInfo(info["timeZone"])
-        except Exception:
-            tz = UTC
-    start = dt.datetime.fromtimestamp(dates[0] / 1000, tz).date()
-    end = max(start, dt.datetime.fromtimestamp(dates[-1] / 1000, tz).date())
+    tz = zone(info.get("timeZone"))
+    start = from_ms(dates[0], tz).date()
+    end = max(start, from_ms(dates[-1], tz).date())
 
     details = []
-    for label, key in (("Players", "players"), ("Format", "format"), ("Time control", "tc")):
+    for label, key in (("Format", "format"), ("Time control", "tc")):
         if info.get(key):
             details.append("%s: %s" % (label, info[key]))
     if info.get("website"):
         details.append("Official site: %s" % info["website"])
-    if info.get("standings"):
-        details.append("Standings: %s" % info["standings"])
 
-    short = name[len(group):].lstrip(" |:-–") if name != group else ""
+    section = name[len(group):].lstrip(" |:-–") if name != group else ""
     return {
         "tour_id": str(tour["id"]),
         "group": group,
-        "section": short,
+        "section": section,
+        "women": bool(re.search(WOMENS_WORDS, section.lower())),
         "tier": tour["tier"],
-        "start": start,
-        "end": end,
+        "start": start.isoformat(),
+        "end": end.isoformat(),
+        "tz": info.get("timeZone") or "UTC",
+        "pace": guess_pace(info, name),
         "location": str(info.get("location") or ""),
         "url": str(tour.get("url") or ""),
         "details": details,
+    }
+
+
+def fetch_details(sec, now):
+    """Get the round schedule and the player list (Elo, score) for one section."""
+    text = fetch("%s/broadcast/%s" % (API, sec["tour_id"]))
+    data = json.loads(text) if text else {}
+    rounds = []
+    for r in data.get("rounds") or []:
+        if isinstance(r, dict) and isinstance(r.get("startsAt"), int) and r.get("name"):
+            rounds.append({"name": str(r["name"]).strip(), "starts_at": r["startsAt"], "url": str(r.get("url") or "")})
+    rounds.sort(key=lambda r: r["starts_at"])
+    time.sleep(7)  # Lichess allows about 10 of these lookups a minute without an account
+
+    text = fetch("%s/broadcast/%s/players" % (SITE, sec["tour_id"]))
+    raw = json.loads(text) if text else []
+    players = []
+    for p in raw if isinstance(raw, list) else []:
+        if isinstance(p, dict) and p.get("name"):
+            players.append({
+                "name": str(p["name"]).strip(),
+                "title": str(p.get("title") or ""),
+                "rating": p.get("rating") if isinstance(p.get("rating"), int) else None,
+                "score": p.get("score") if isinstance(p.get("score"), (int, float)) else None,
+                "played": p.get("played") if isinstance(p.get("played"), int) else 0,
+                "rank": p.get("rank") if isinstance(p.get("rank"), int) else None,
+            })
+    any_played = any(p["played"] for p in players)
+    if any_played:
+        players.sort(key=lambda p: (p["rank"] or 9999, -(p["score"] or 0), -(p["rating"] or 0)))
+    else:
+        players.sort(key=lambda p: -(p["rating"] or 0))
+    return {
+        "rounds": rounds,
+        "players": players[:12],
+        "player_count": len(players),
+        "any_played": any_played,
+        "as_of": now.isoformat(),
+        "checked_at": now.isoformat(),
     }
 
 
@@ -257,47 +334,206 @@ def collect_from_lichess(today):
     return sections, raw, ok, failed
 
 
-def combine(sections):
-    """Merge the sections of one event (Masters + Challengers, Open + Women...) into one entry."""
+# --------------------------------------------------------------- notes text
+
+def points(x):
+    if x is None:
+        return "0"
+    whole = int(x)
+    if abs(x - whole - 0.5) < 1e-9:
+        return ("%d" % whole if whole else "") + "½"
+    return "%d" % x if x == whole else "%g" % x
+
+
+def player_name(p, with_title=True):
+    name = p["name"]
+    if with_title and p.get("title"):
+        name = "%s %s" % (p["title"], name)
+    return name
+
+
+def elo(p):
+    return " (%s)" % p["rating"] if p.get("rating") else ""
+
+
+def section_standings(sec, limit):
+    players = sec.get("players") or []
+    if not players:
+        return []
+    lines = []
+    if sec.get("player_count") == 2 and len(players) == 2:
+        a, b = players
+        if sec.get("any_played"):
+            games = max(a["played"], b["played"])
+            lines.append("Score after %d game%s:" % (games, "" if games == 1 else "s"))
+            lines.append("%s%s %s – %s %s%s" % (
+                player_name(a), elo(a), points(a["score"]), points(b["score"]), player_name(b), elo(b)))
+        else:
+            lines.append("Match (Elo): %s%s vs %s%s" % (player_name(a), elo(a), player_name(b), elo(b)))
+        return lines
+    if sec.get("any_played"):
+        lines.append("Standings – player (Elo): points/games")
+        for i, p in enumerate(players[:limit], 1):
+            lines.append("%d. %s%s: %s/%d" % (p["rank"] or i, player_name(p), elo(p), points(p["score"]), p["played"]))
+    else:
+        lines.append("Top players by Elo:")
+        for p in players[:limit]:
+            lines.append("- %s%s" % (player_name(p), elo(p)))
+    extra = (sec.get("player_count") or len(players)) - min(limit, len(players))
+    if extra > 0:
+        lines.append("…and %d more" % extra)
+    return lines
+
+
+def standings_block(parts):
+    """Score/standings text for an event (all its sections)."""
+    with_players = [p for p in parts if p.get("players")]
+    if len(with_players) > 4:  # big multi-part events: just the two most recent parts
+        recent = sorted(with_players, key=lambda p: p["start"], reverse=True)[:2]
+        with_players = [p for p in with_players if p in recent]
+    multi = len(with_players) > 1
+    limit = 5 if multi else STANDINGS_SHOWN
+    lines = []
+    for p in with_players:
+        block = section_standings(p, limit)
+        if not block:
+            continue
+        if multi and p["section"]:
+            block[0] = "%s – %s" % (p["section"], block[0])
+        if lines:
+            lines.append("")
+        lines += block
+    if lines and any(p.get("any_played") for p in with_players):
+        newest = max(p.get("as_of") or "" for p in with_players)
+        try:
+            stamp = dt.datetime.fromisoformat(newest).astimezone(zone(MY_TIME_ZONE))
+            lines.append("")
+            lines.append("Score updated %s %d, %s" % (
+                stamp.strftime("%b"), stamp.day, stamp.strftime("%I:%M %p %Z").lstrip("0")))
+        except ValueError:
+            pass
+    return lines
+
+
+def round_label(names):
+    if len(names) == 1:
+        return names[0]
+    matches = [re.fullmatch(r"(round|game)\s+(\d+)", n.strip(), re.I) for n in names]
+    if all(matches) and len({m.group(1).lower() for m in matches}) == 1:
+        nums = sorted(int(m.group(2)) for m in matches)
+        word = matches[0].group(1).capitalize() + "s"
+        if nums == list(range(nums[0], nums[0] + len(nums))):
+            return "%s %d–%d" % (word, nums[0], nums[-1])
+        return "%s %s" % (word, ", ".join(str(n) for n in nums))
+    if len(names) <= 3:
+        return ", ".join(names)
+    return "%s – %s" % (names[0], names[-1])
+
+
+# --------------------------------------------------------------- build entries
+
+def event_id(group, start_year):
+    return hashlib.sha1(("%s|%d" % (group.lower(), start_year)).encode()).hexdigest()[:16]
+
+
+def build_entries(sections):
+    """Turn sections into calendar entries: one banner per event + one entry per playing day."""
     clusters = []
     for sec in sorted(sections, key=lambda s: (s["group"].lower(), s["start"])):
         last = clusters[-1] if clusters else None
+        sec_start = dt.date.fromisoformat(sec["start"])
         if (last and last["group"].lower() == sec["group"].lower()
-                and sec["start"] <= last["end"] + dt.timedelta(days=30)):
+                and sec_start <= dt.date.fromisoformat(last["end"]) + dt.timedelta(days=30)):
             last["parts"].append(sec)
             last["end"] = max(last["end"], sec["end"])
         else:
             clusters.append({"group": sec["group"], "start": sec["start"], "end": sec["end"], "parts": [sec]})
 
-    events, used_ids = [], set()
+    entries, used = [], set()
     for c in clusters:
-        parts = sorted(c["parts"], key=lambda s: (-s["tier"], s["start"], s["section"]))
+        parts = sorted(c["parts"], key=lambda s: (s["women"], -s["tier"], s["start"], s["section"]))
         main = parts[0]
-        base = hashlib.sha1(("%s|%d" % (c["group"].lower(), c["start"].year)).encode()).hexdigest()[:16]
+        multi = len(parts) > 1
+        base = event_id(c["group"], dt.date.fromisoformat(c["start"]).year)
         ev_id, n = base, 2
-        while ev_id in used_ids:
+        while ev_id in used:
             ev_id, n = "%s-%d" % (base, n), n + 1
-        used_ids.add(ev_id)
+        used.add(ev_id)
+        location = next((p["location"] for p in parts if p["location"]), "")
+        standings = standings_block(parts)
 
-        lines = []
-        names = [p["section"] for p in parts if p["section"]]
-        if names:
-            lines.append("Sections: " + ", ".join(names))
-        lines += main["details"]
-        for p in parts:
-            if p["url"]:
+        if SHOW_EVENT_BANNERS:
+            lines = []
+            names = [p["section"] for p in parts if p["section"]]
+            if names:
+                lines.append("Sections: " + ", ".join(names))
+            if standings:
+                if lines:
+                    lines.append("")
+                lines += standings
+            if main["details"]:
+                lines.append("")
+                lines += main["details"]
+            links = [p for p in parts if p["url"]]
+            if links:
+                lines.append("")
+            for p in links:
                 label = ("Watch %s live" % p["section"]) if p["section"] else "Watch live"
                 lines.append("%s on Lichess: %s" % (label, p["url"]))
-        events.append({
-            "id": ev_id,
-            "name": c["group"],
-            "start": c["start"].isoformat(),
-            "end": c["end"].isoformat(),
-            "location": next((p["location"] for p in parts if p["location"]), ""),
-            "url": main["url"],
-            "description": "\n".join(lines),
-        })
-    return {e["id"]: e for e in events}
+            entries.append({
+                "uid": "chess-%s@chess-ics" % ev_id,
+                "all_day": True,
+                "start": c["start"],
+                "end": c["end"],
+                "title": c["group"],
+                "location": location,
+                "url": main["url"],
+                "description": "\n".join(lines),
+            })
+
+        if not SHOW_GAME_DAYS:
+            continue
+        # Collect every round, by local calendar day of the event.
+        by_day = {}
+        for rank, p in enumerate(parts):
+            tz = zone(p.get("tz"))
+            for r in p.get("rounds") or []:
+                day = from_ms(r["starts_at"], tz).date()
+                by_day.setdefault(day, {}).setdefault(rank, []).append(r)
+        for day in sorted(by_day):
+            ranks = sorted(by_day[day])
+            p = parts[ranks[0]]  # the most important section playing that day
+            rounds = sorted(by_day[day][ranks[0]], key=lambda r: r["starts_at"])
+            label = round_label([r["name"] for r in rounds])
+            if multi and p["section"]:
+                label = "%s, %s" % (p["section"], label)
+            start = from_ms(rounds[0]["starts_at"])
+            end = from_ms(rounds[-1]["starts_at"]) + dt.timedelta(hours=GAME_HOURS.get(p["pace"], 4))
+            lines = []
+            for r in rounds[:3]:
+                if r["url"]:
+                    lines.append("Watch %s live: %s" % (r["name"], r["url"]))
+            also = []
+            for other in ranks[1:]:
+                q = parts[other]
+                names = [r["name"] for r in sorted(by_day[day][other], key=lambda r: r["starts_at"])]
+                also.append("%s %s" % (q["section"] or q["group"], round_label(names)))
+            if also:
+                lines.append("Also today: " + "; ".join(also))
+            if standings:
+                lines.append("")
+                lines += standings
+            entries.append({
+                "uid": "chess-%s-%s@chess-ics" % (ev_id, day.strftime("%Y%m%d")),
+                "all_day": False,
+                "start": start,
+                "end": end,
+                "title": "%s: %s" % (c["group"], label),
+                "location": location,
+                "url": rounds[0]["url"] or main["url"],
+                "description": "\n".join(lines),
+            })
+    return entries, len(clusters)
 
 
 # --------------------------------------------------------------- history
@@ -308,7 +544,7 @@ def load_previous():
             data = json.load(f)
         if data.get("filter") != settings_fingerprint():
             return {}  # event choices changed (or old format): start fresh
-        return {ev["id"]: ev for ev in data.get("events", []) if "id" in ev}
+        return {s["tour_id"]: s for s in data.get("sections", []) if "tour_id" in s}
     except (OSError, ValueError, KeyError, TypeError, AttributeError):
         return {}
 
@@ -341,8 +577,8 @@ def ics_fold(line):
     return "\r\n ".join(pieces)
 
 
-def build_ics(events, now):
-    stamp = now.strftime("%Y%m%dT%H%M%SZ")
+def build_ics(entries, today):
+    stamp = today.strftime("%Y%m%dT000000Z")
     lines = [
         "BEGIN:VCALENDAR",
         "VERSION:2.0",
@@ -351,30 +587,37 @@ def build_ics(events, now):
         "METHOD:PUBLISH",
         "X-WR-CALNAME:" + ics_escape(CALENDAR_NAME),
         "X-WR-CALDESC:" + ics_escape(
-            "Major chess events from Lichess broadcasts. Updated daily. "
-            "Last update: " + now.strftime("%Y-%m-%d %H:%M UTC")
+            "Major chess events from Lichess broadcasts. Updated every few hours. "
+            "Last checked: " + today.isoformat()
         ),
-        "REFRESH-INTERVAL;VALUE=DURATION:PT12H",
-        "X-PUBLISHED-TTL:PT12H",
+        "REFRESH-INTERVAL;VALUE=DURATION:PT3H",
+        "X-PUBLISHED-TTL:PT3H",
     ]
-    for ev in events:
-        start = dt.date.fromisoformat(ev["start"])
-        end_exclusive = dt.date.fromisoformat(ev["end"]) + dt.timedelta(days=1)
-        lines += [
-            "BEGIN:VEVENT",
-            "UID:chess-%s@chess-ics" % ev["id"],
-            "DTSTAMP:" + stamp,
-            "DTSTART;VALUE=DATE:" + start.strftime("%Y%m%d"),
-            "DTEND;VALUE=DATE:" + end_exclusive.strftime("%Y%m%d"),
-            "SUMMARY:" + ics_escape(TITLE_PREFIX + ev["name"]),
-            "TRANSP:TRANSPARENT",  # don't show you as busy
-        ]
-        if ev.get("location"):
-            lines.append("LOCATION:" + ics_escape(ev["location"]))
-        if ev.get("description"):
-            lines.append("DESCRIPTION:" + ics_escape(ev["description"]))
-        if ev.get("url"):
-            lines.append("URL:" + ev["url"])
+
+    def sort_key(e):
+        s = e["start"]
+        return (s if isinstance(s, str) else s.date().isoformat(), 0 if e["all_day"] else 1, e["title"])
+
+    for e in sorted(entries, key=sort_key):
+        lines += ["BEGIN:VEVENT", "UID:" + e["uid"], "DTSTAMP:" + stamp]
+        if e["all_day"]:
+            end_exclusive = dt.date.fromisoformat(e["end"]) + dt.timedelta(days=1)
+            lines += [
+                "DTSTART;VALUE=DATE:" + dt.date.fromisoformat(e["start"]).strftime("%Y%m%d"),
+                "DTEND;VALUE=DATE:" + end_exclusive.strftime("%Y%m%d"),
+            ]
+        else:
+            lines += [
+                "DTSTART:" + e["start"].astimezone(UTC).strftime("%Y%m%dT%H%M%SZ"),
+                "DTEND:" + e["end"].astimezone(UTC).strftime("%Y%m%dT%H%M%SZ"),
+            ]
+        lines += ["SUMMARY:" + ics_escape(TITLE_PREFIX + e["title"]), "TRANSP:TRANSPARENT"]
+        if e.get("location"):
+            lines.append("LOCATION:" + ics_escape(e["location"]))
+        if e.get("description"):
+            lines.append("DESCRIPTION:" + ics_escape(e["description"]))
+        if e.get("url"):
+            lines.append("URL:" + e["url"])
         lines.append("END:VEVENT")
     lines.append("END:VCALENDAR")
     return "\r\n".join(ics_fold(l) for l in lines) + "\r\n"
@@ -382,17 +625,26 @@ def build_ics(events, now):
 
 # --------------------------------------------------------------- main
 
+DETAIL_KEYS = ("rounds", "players", "player_count", "any_played", "as_of", "checked_at")
+
+
+def checked_recently(old, now, hours):
+    try:
+        return now - dt.datetime.fromisoformat(old["checked_at"]) < dt.timedelta(hours=hours)
+    except (KeyError, TypeError, ValueError):
+        return False
+
+
 def main():
     now = dt.datetime.now(UTC).replace(microsecond=0)
     today = now.date()
 
-    sections, raw, ok, failed = collect_from_lichess(today)
-    fetched = combine(sections.values())
-    print("Lichess listed %d broadcasts; %d match your events (%d requests worked, %d failed)."
-          % (raw, len(fetched), ok, failed))
+    stubs, raw, ok, failed = collect_from_lichess(today)
+    print("Lichess listed %d broadcasts; %d sections match your events (%d requests worked, %d failed)."
+          % (raw, len(stubs), ok, failed))
 
     # Safety check: never replace a working calendar with an empty or broken one.
-    if ok == 0 or raw == 0 or not fetched:
+    if ok == 0 or raw == 0 or not stubs:
         print(
             "ERROR: Couldn't get your events from Lichess, so the calendar was left unchanged.\n"
             "If this happens once, ignore it. If it happens every day for a week, "
@@ -401,32 +653,60 @@ def main():
         )
         sys.exit(1)
 
-    # Keep events we saw before but didn't see today:
-    #  - past events always stay (so your calendar keeps its history)
-    #  - future ones stay only if some request failed today (otherwise they were cancelled or moved)
-    merged = dict(fetched)
-    for ev_id, ev in load_previous().items():
-        if ev_id in merged:
-            continue
-        try:
-            is_past = dt.date.fromisoformat(ev["end"]) < today
-        except (KeyError, ValueError, TypeError):
-            continue
-        if is_past or failed:
-            merged[ev_id] = ev
+    previous = load_previous()
+    refresh_from = (today - dt.timedelta(days=REFRESH_DAYS)).isoformat()
+    far_future = (today + dt.timedelta(days=21)).isoformat()
+    sections, detail_problems = {}, 0
+    print("Getting schedules, scores and Elos...")
+    for tid, sec in stubs.items():
+        old = previous.get(tid) or {}
+        finished = sec["end"] < refresh_from
+        distant = sec["start"] > far_future and checked_recently(old, now, 20)
+        if "rounds" in old and (finished or distant):
+            # finished long ago, or still weeks away and checked today: reuse saved details
+            sec.update({k: old.get(k) for k in DETAIL_KEYS})
+        else:
+            try:
+                details = fetch_details(sec, now)
+                same = all(old.get(k) == details[k] for k in ("rounds", "players", "player_count"))
+                if same and old.get("as_of"):
+                    details["as_of"] = old["as_of"]  # nothing changed: keep the old "updated" time
+                sec.update(details)
+            except (FetchError, ValueError, TypeError) as e:
+                detail_problems += 1
+                print("  problem getting details for %s: %s" % (sec["group"], e))
+                sec.update({k: old.get(k) for k in DETAIL_KEYS if k in old})
+            time.sleep(1)
+        sections[tid] = sec
 
-    events = sorted(merged.values(), key=lambda e: (e["start"], e["name"]))
+    # Keep sections we saw before but didn't see today:
+    #  - past ones always stay (so your calendar keeps its history)
+    #  - future ones stay only if some request failed today (otherwise they were cancelled or moved)
+    for tid, old in previous.items():
+        if tid in sections:
+            continue
+        if old.get("end", "") < today.isoformat() or failed:
+            sections[tid] = old
+
+    entries, n_events = build_entries(list(sections.values()))
+    ordered = sorted(sections.values(), key=lambda s: (s["start"], s["group"], s["section"]))
     with open(STATE_PATH, "w", encoding="utf-8") as f:
-        json.dump({"filter": settings_fingerprint(), "events": events}, f, ensure_ascii=False, indent=1)
+        json.dump({"filter": settings_fingerprint(), "sections": ordered}, f, ensure_ascii=False, indent=1)
         f.write("\n")
     with open(ICS_PATH, "w", encoding="utf-8", newline="") as f:
-        f.write(build_ics(events, now))
+        f.write(build_ics(entries, today))
 
-    print("Wrote chess.ics with %d events:" % len(events))
-    for e in events:
+    print("Wrote chess.ics: %d events, %d calendar entries%s." % (
+        n_events, len(entries), (", %d detail problems" % detail_problems) if detail_problems else ""))
+    for e in sorted((e for e in entries if e["all_day"]), key=lambda e: e["start"]):
         flag = "   " if e["end"] < today.isoformat() else " * "
-        print("%s%s to %s  %s" % (flag, e["start"], e["end"], e["name"]))
+        print("%s%s to %s  %s" % (flag, e["start"], e["end"], e["title"]))
     print("(* = current or upcoming)")
+    upcoming_games = sorted((e for e in entries if not e["all_day"] and e["end"] >= now), key=lambda e: e["start"])
+    if upcoming_games:
+        print("Next playing days:")
+        for e in upcoming_games[:10]:
+            print("  %s  %s" % (e["start"].astimezone(zone(MY_TIME_ZONE)).strftime("%a %b %d %I:%M %p %Z"), e["title"]))
 
 
 if __name__ == "__main__":
