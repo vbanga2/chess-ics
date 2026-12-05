@@ -1,104 +1,1694 @@
 {
- "filter": "e63c7ff30112",
- "events": [
+ "filter": "8b3cc0ed48b4",
+ "sections": [
   {
-   "id": "33422b593b6b9858",
-   "name": "2025 London Chess Classic",
+   "tour_id": "VGXtuWXw",
+   "group": "2025 London Chess Classic",
+   "section": "Elite",
+   "women": false,
+   "tier": 5,
    "start": "2025-11-26",
    "end": "2025-12-05",
+   "tz": "Europe/London",
+   "pace": "standard",
    "location": "The Emirates Stadium, London, England",
    "url": "https://lichess.org/broadcast/2025-london-chess-classic-elite/VGXtuWXw",
-   "description": "Sections: Elite\nPlayers: Firouzja, Abdusattorov, Eljanov, Shankland\nFormat: 10-player round-robin\nTime control: 90 minutes / 40 moves + 30 min + 30 sec / move\nOfficial site: https://www.londonchessclassic.com/\nStandings: https://s3.chess-results.com/tnr1302060.aspx?lan=1\nWatch Elite live on Lichess: https://lichess.org/broadcast/2025-london-chess-classic-elite/VGXtuWXw"
+   "details": [
+    "Format: 10-player round-robin",
+    "Time control: 90 minutes / 40 moves + 30 min + 30 sec / move",
+    "Official site: https://www.londonchessclassic.com/"
+   ],
+   "rounds": [
+    {
+     "name": "Round 1",
+     "starts_at": 1764172800000,
+     "url": "https://lichess.org/broadcast/2025-london-chess-classic-elite/round-1/fTpRor8s"
+    },
+    {
+     "name": "Round 2",
+     "starts_at": 1764259200000,
+     "url": "https://lichess.org/broadcast/2025-london-chess-classic-elite/round-2/P238Jvvf"
+    },
+    {
+     "name": "Round 3",
+     "starts_at": 1764345600000,
+     "url": "https://lichess.org/broadcast/2025-london-chess-classic-elite/round-3/bkoHkjUB"
+    },
+    {
+     "name": "Round 4",
+     "starts_at": 1764432000000,
+     "url": "https://lichess.org/broadcast/2025-london-chess-classic-elite/round-4/DatmVeIr"
+    },
+    {
+     "name": "Round 5",
+     "starts_at": 1764518400000,
+     "url": "https://lichess.org/broadcast/2025-london-chess-classic-elite/round-5/7kCKEwyV"
+    },
+    {
+     "name": "Round 6",
+     "starts_at": 1764604800000,
+     "url": "https://lichess.org/broadcast/2025-london-chess-classic-elite/round-6/h1MTEH1T"
+    },
+    {
+     "name": "Round 7",
+     "starts_at": 1764691200000,
+     "url": "https://lichess.org/broadcast/2025-london-chess-classic-elite/round-7/dQz0ag3T"
+    },
+    {
+     "name": "Round 8",
+     "starts_at": 1764864000000,
+     "url": "https://lichess.org/broadcast/2025-london-chess-classic-elite/round-8/ruJBb5QT"
+    },
+    {
+     "name": "Round 9",
+     "starts_at": 1764950400000,
+     "url": "https://lichess.org/broadcast/2025-london-chess-classic-elite/round-9/84wUGxVs"
+    }
+   ],
+   "players": [
+    {
+     "name": "Abdusattorov, Nodirbek",
+     "title": "GM",
+     "rating": 2750,
+     "score": 7.5,
+     "played": 9,
+     "rank": 1
+    },
+    {
+     "name": "Firouzja, Alireza",
+     "title": "GM",
+     "rating": 2762,
+     "score": 5.5,
+     "played": 9,
+     "rank": 2
+    },
+    {
+     "name": "Vitiugov, Nikita",
+     "title": "GM",
+     "rating": 2657,
+     "score": 5,
+     "played": 9,
+     "rank": 3
+    },
+    {
+     "name": "McShane, Luke J",
+     "title": "GM",
+     "rating": 2615,
+     "score": 4.5,
+     "played": 9,
+     "rank": 4
+    },
+    {
+     "name": "Adams, Michael",
+     "title": "GM",
+     "rating": 2635,
+     "score": 4.5,
+     "played": 9,
+     "rank": 5
+    },
+    {
+     "name": "Theodorou, Nikolas",
+     "title": "GM",
+     "rating": 2656,
+     "score": 4,
+     "played": 9,
+     "rank": 6
+    },
+    {
+     "name": "Eljanov, Pavel",
+     "title": "GM",
+     "rating": 2656,
+     "score": 4,
+     "played": 9,
+     "rank": 7
+    },
+    {
+     "name": "Maroroa Jones, Gawain C B",
+     "title": "GM",
+     "rating": 2655,
+     "score": 3.5,
+     "played": 9,
+     "rank": 8
+    },
+    {
+     "name": "Mishra, Abhimanyu",
+     "title": "GM",
+     "rating": 2642,
+     "score": 3.5,
+     "played": 9,
+     "rank": 9
+    },
+    {
+     "name": "Shankland, Sam",
+     "title": "GM",
+     "rating": 2649,
+     "score": 3,
+     "played": 9,
+     "rank": 10
+    }
+   ],
+   "player_count": 10,
+   "any_played": true,
+   "as_of": "2026-12-05T05:01:52+00:00",
+   "checked_at": "2026-12-05T05:01:52+00:00"
   },
   {
-   "id": "5f19222d282763a9",
-   "name": "FIDE World Rapid & Blitz Championships 2025",
+   "tour_id": "YqSZq8XJ",
+   "group": "FIDE World Rapid & Blitz Championships 2025",
+   "section": "Blitz Open Knockout",
+   "women": false,
+   "tier": 5,
    "start": "2025-12-30",
    "end": "2025-12-30",
+   "tz": "Asia/Qatar",
+   "pace": "blitz",
    "location": "Doha, Qatar",
    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2025-blitz-open-knockout/YqSZq8XJ",
-   "description": "Sections: Blitz Open Knockout\nFormat: 4-player knockout\nTime control: 3 min + 2 sec / move\nOfficial site: https://worldrapidandblitz2025.fide.com/\nWatch Blitz Open Knockout live on Lichess: https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2025-blitz-open-knockout/YqSZq8XJ"
+   "details": [
+    "Format: 4-player knockout",
+    "Time control: 3 min + 2 sec / move",
+    "Official site: https://worldrapidandblitz2025.fide.com/"
+   ],
+   "rounds": [
+    {
+     "name": "Semifinals | Game 1",
+     "starts_at": 1767105120000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2025-blitz-open-knockout/semi-finals-game-1/QFQMUova"
+    },
+    {
+     "name": "Semifinals | Game 2",
+     "starts_at": 1767106779494,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2025-blitz-open-knockout/semi-finals-game-2/s9kAeQhX"
+    },
+    {
+     "name": "Semifinals | Game 3",
+     "starts_at": 1767109195658,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2025-blitz-open-knockout/semi-finals-game-3/JMORLxb5"
+    },
+    {
+     "name": "Semifinals | Game 4",
+     "starts_at": 1767109871259,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2025-blitz-open-knockout/semi-finals-game-4/trmf7LEl"
+    },
+    {
+     "name": "Finals | Game 1",
+     "starts_at": 1767111420000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2025-blitz-open-knockout/final-game-1/TaZBIBvG"
+    },
+    {
+     "name": "Finals | Game 2",
+     "starts_at": 1767112758006,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2025-blitz-open-knockout/final-game-2/rohQ4jaH"
+    },
+    {
+     "name": "Finals | Game 3",
+     "starts_at": 1767115273317,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2025-blitz-open-knockout/final-game-3/0rbD1o08"
+    },
+    {
+     "name": "Finals | Game 4",
+     "starts_at": 1767115873422,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2025-blitz-open-knockout/final-game-4/Ryg8095l"
+    }
+   ],
+   "players": [
+    {
+     "name": "Carlsen, Magnus",
+     "title": "GM",
+     "rating": 2881,
+     "score": null,
+     "played": 8,
+     "rank": 1
+    },
+    {
+     "name": "Abdusattorov, Nodirbek",
+     "title": "GM",
+     "rating": 2768,
+     "score": null,
+     "played": 7,
+     "rank": 2
+    },
+    {
+     "name": "Caruana, Fabiano",
+     "title": "GM",
+     "rating": 2751,
+     "score": null,
+     "played": 4,
+     "rank": 3
+    },
+    {
+     "name": "Erigaisi Arjun",
+     "title": "GM",
+     "rating": 2749,
+     "score": null,
+     "played": 3,
+     "rank": 4
+    }
+   ],
+   "player_count": 4,
+   "any_played": true,
+   "as_of": "2026-12-05T05:01:52+00:00",
+   "checked_at": "2026-12-05T05:01:52+00:00"
   },
   {
-   "id": "a426ab728b526600",
-   "name": "Tata Steel Chess 2026",
+   "tour_id": "3COxSfdj",
+   "group": "Tata Steel Chess 2026",
+   "section": "Masters",
+   "women": false,
+   "tier": 5,
    "start": "2026-01-17",
    "end": "2026-02-01",
+   "tz": "Europe/Amsterdam",
+   "pace": "standard",
    "location": "Wijk aan Zee, the Netherlands",
    "url": "https://lichess.org/broadcast/tata-steel-chess-2026-masters/3COxSfdj",
-   "description": "Sections: Masters\nPlayers: Gukesh, Keymer, Giri, Arjun, Praggnanandhaa, Abdusattorov, Niemann, Sindarov\nFormat: 14-player round-robin\nTime control: 120 min / 40 moves + 30 min + 30 sec / move from move 41\nOfficial site: https://tatasteelchess.com/en/masters/latest\nStandings: https://tatasteelchess.com/en/masters/standings\nWatch Masters live on Lichess: https://lichess.org/broadcast/tata-steel-chess-2026-masters/3COxSfdj"
+   "details": [
+    "Format: 14-player round-robin",
+    "Time control: 120 min / 40 moves + 30 min + 30 sec / move from move 41",
+    "Official site: https://tatasteelchess.com/en/masters/latest"
+   ],
+   "rounds": [
+    {
+     "name": "Round 1",
+     "starts_at": 1768661100000,
+     "url": "https://lichess.org/broadcast/tata-steel-chess-2026-masters/round-1/FRGTkE8Z"
+    },
+    {
+     "name": "Round 2",
+     "starts_at": 1768742100000,
+     "url": "https://lichess.org/broadcast/tata-steel-chess-2026-masters/round-2/d9xZZYuT"
+    },
+    {
+     "name": "Round 3",
+     "starts_at": 1768828500000,
+     "url": "https://lichess.org/broadcast/tata-steel-chess-2026-masters/round-3/T4KlhCEf"
+    },
+    {
+     "name": "Round 4",
+     "starts_at": 1768914900000,
+     "url": "https://lichess.org/broadcast/tata-steel-chess-2026-masters/round-4/TU7qC17C"
+    },
+    {
+     "name": "Round 5",
+     "starts_at": 1769001300000,
+     "url": "https://lichess.org/broadcast/tata-steel-chess-2026-masters/round-5/pdNmUOnu"
+    },
+    {
+     "name": "Round 6",
+     "starts_at": 1769174100000,
+     "url": "https://lichess.org/broadcast/tata-steel-chess-2026-masters/round-6/9nR8UQz9"
+    },
+    {
+     "name": "Round 7",
+     "starts_at": 1769260500000,
+     "url": "https://lichess.org/broadcast/tata-steel-chess-2026-masters/round-7/vhLqH6fn"
+    },
+    {
+     "name": "Round 8",
+     "starts_at": 1769346900000,
+     "url": "https://lichess.org/broadcast/tata-steel-chess-2026-masters/round-8/W4XtM3HF"
+    },
+    {
+     "name": "Round 9",
+     "starts_at": 1769519700000,
+     "url": "https://lichess.org/broadcast/tata-steel-chess-2026-masters/round-9/4qFZzDfZ"
+    },
+    {
+     "name": "Round 10",
+     "starts_at": 1769606100000,
+     "url": "https://lichess.org/broadcast/tata-steel-chess-2026-masters/round-10/XaaOM4mi"
+    },
+    {
+     "name": "Round 11",
+     "starts_at": 1769778900000,
+     "url": "https://lichess.org/broadcast/tata-steel-chess-2026-masters/round-11/K16r93jO"
+    },
+    {
+     "name": "Round 12",
+     "starts_at": 1769865300000,
+     "url": "https://lichess.org/broadcast/tata-steel-chess-2026-masters/round-12/ELcnJ2BR"
+    },
+    {
+     "name": "Round 13",
+     "starts_at": 1769944500000,
+     "url": "https://lichess.org/broadcast/tata-steel-chess-2026-masters/round-13/yuTondoz"
+    }
+   ],
+   "players": [
+    {
+     "name": "Abdusattorov, Nodirbek",
+     "title": "GM",
+     "rating": 2751,
+     "score": 9,
+     "played": 13,
+     "rank": 1
+    },
+    {
+     "name": "Sindarov, Javokhir",
+     "title": "GM",
+     "rating": 2726,
+     "score": 8.5,
+     "played": 13,
+     "rank": 2
+    },
+    {
+     "name": "Keymer, Vincent",
+     "title": "GM",
+     "rating": 2776,
+     "score": 7.5,
+     "played": 13,
+     "rank": 3
+    },
+    {
+     "name": "Niemann, Hans Moke",
+     "title": "GM",
+     "rating": 2725,
+     "score": 7.5,
+     "played": 13,
+     "rank": 4
+    },
+    {
+     "name": "Van Foreest, Jorden",
+     "title": "GM",
+     "rating": 2703,
+     "score": 7.5,
+     "played": 13,
+     "rank": 5
+    },
+    {
+     "name": "Bluebaum, Matthias",
+     "title": "GM",
+     "rating": 2679,
+     "score": 7,
+     "played": 13,
+     "rank": 6
+    },
+    {
+     "name": "Erdogmus, Yagiz Kaan",
+     "title": "GM",
+     "rating": 2658,
+     "score": 7,
+     "played": 13,
+     "rank": 7
+    },
+    {
+     "name": "Giri, Anish",
+     "title": "GM",
+     "rating": 2760,
+     "score": 6.5,
+     "played": 13,
+     "rank": 8
+    },
+    {
+     "name": "Gukesh D",
+     "title": "GM",
+     "rating": 2754,
+     "score": 6.5,
+     "played": 13,
+     "rank": 9
+    },
+    {
+     "name": "Fedoseev, Vladimir",
+     "title": "GM",
+     "rating": 2705,
+     "score": 6.5,
+     "played": 13,
+     "rank": 10
+    },
+    {
+     "name": "Praggnanandhaa R",
+     "title": "GM",
+     "rating": 2758,
+     "score": 5.5,
+     "played": 13,
+     "rank": 11
+    },
+    {
+     "name": "Erigaisi Arjun",
+     "title": "GM",
+     "rating": 2775,
+     "score": 4.5,
+     "played": 13,
+     "rank": 12
+    }
+   ],
+   "player_count": 14,
+   "any_played": true,
+   "as_of": "2026-12-05T05:01:52+00:00",
+   "checked_at": "2026-12-05T05:01:52+00:00"
   },
   {
-   "id": "ef0151c6106f5bf9",
-   "name": "2026 South Australian Championships + Candidates",
+   "tour_id": "vMFyBoZQ",
+   "group": "2026 South Australian Championships + Candidates",
+   "section": "",
+   "women": false,
+   "tier": 3,
    "start": "2026-02-03",
    "end": "2026-03-31",
+   "tz": "Australia/Adelaide",
+   "pace": "standard",
    "location": "Adelaide, South Australia, Australia",
    "url": "https://lichess.org/broadcast/2026-south-australian-championships-candidates/vMFyBoZQ",
-   "description": "Format: 9 Round\nTime control: 75 min + 30 sec\nOfficial site: https://sachess.org.au/\nStandings: https://sachess.org.au/south-australian-championship-2026-results/\nWatch live on Lichess: https://lichess.org/broadcast/2026-south-australian-championships-candidates/vMFyBoZQ"
+   "details": [
+    "Format: 9 Round",
+    "Time control: 75 min + 30 sec",
+    "Official site: https://sachess.org.au/"
+   ],
+   "rounds": [
+    {
+     "name": "Round 1",
+     "starts_at": 1770107400000,
+     "url": "https://lichess.org/broadcast/2026-south-australian-championships-candidates/round-1/y4SssGbT"
+    },
+    {
+     "name": "Round 2",
+     "starts_at": 1770712200000,
+     "url": "https://lichess.org/broadcast/2026-south-australian-championships-candidates/round-2/mXxBYMnT"
+    },
+    {
+     "name": "Round 3",
+     "starts_at": 1771317000000,
+     "url": "https://lichess.org/broadcast/2026-south-australian-championships-candidates/round-3/upBiI5TZ"
+    },
+    {
+     "name": "Round 4",
+     "starts_at": 1771921800000,
+     "url": "https://lichess.org/broadcast/2026-south-australian-championships-candidates/round-4/DRIrZ43c"
+    },
+    {
+     "name": "Round 5",
+     "starts_at": 1772526600000,
+     "url": "https://lichess.org/broadcast/2026-south-australian-championships-candidates/round-5/Z7xu51vs"
+    },
+    {
+     "name": "Round 6",
+     "starts_at": 1773131400000,
+     "url": "https://lichess.org/broadcast/2026-south-australian-championships-candidates/round-6/YSiA159O"
+    },
+    {
+     "name": "Round 7",
+     "starts_at": 1773736200000,
+     "url": "https://lichess.org/broadcast/2026-south-australian-championships-candidates/round-7/EKvXBAIW"
+    },
+    {
+     "name": "Round 8",
+     "starts_at": 1774341000000,
+     "url": "https://lichess.org/broadcast/2026-south-australian-championships-candidates/round-8/fPUVnFMO"
+    },
+    {
+     "name": "Round 9",
+     "starts_at": 1774945800000,
+     "url": "https://lichess.org/broadcast/2026-south-australian-championships-candidates/round-9/O2z3t2LL"
+    }
+   ],
+   "players": [
+    {
+     "name": "Jordan, William",
+     "title": "FM",
+     "rating": 2035,
+     "score": 7,
+     "played": 8,
+     "rank": 1
+    },
+    {
+     "name": "Min, Ren (Alex)",
+     "title": "",
+     "rating": 2004,
+     "score": 6.5,
+     "played": 8,
+     "rank": 2
+    },
+    {
+     "name": "Su, Weng Yang Joel",
+     "title": "",
+     "rating": 1778,
+     "score": 6,
+     "played": 10,
+     "rank": 3
+    },
+    {
+     "name": "Retnaraja, Ethan",
+     "title": "",
+     "rating": 1919,
+     "score": 5.5,
+     "played": 8,
+     "rank": 4
+    },
+    {
+     "name": "Bayliss, James",
+     "title": "",
+     "rating": 1801,
+     "score": 5,
+     "played": 8,
+     "rank": 5
+    },
+    {
+     "name": "Pobke, Joshua",
+     "title": "",
+     "rating": null,
+     "score": 3.5,
+     "played": 5,
+     "rank": 6
+    },
+    {
+     "name": "Charters, Jamie D",
+     "title": "",
+     "rating": 1933,
+     "score": 3,
+     "played": 5,
+     "rank": 7
+    },
+    {
+     "name": "Almutawa, Ayman",
+     "title": "",
+     "rating": 1894,
+     "score": 3,
+     "played": 7,
+     "rank": 8
+    },
+    {
+     "name": "Mdinaradze, Edgar",
+     "title": "",
+     "rating": 1761,
+     "score": 3,
+     "played": 4,
+     "rank": 9
+    },
+    {
+     "name": "Foster, James C",
+     "title": "",
+     "rating": 1923,
+     "score": 2.5,
+     "played": 7,
+     "rank": 10
+    },
+    {
+     "name": "Jindal, Tarush",
+     "title": "CM",
+     "rating": 1918,
+     "score": 2.5,
+     "played": 7,
+     "rank": 11
+    },
+    {
+     "name": "Phillips, Andrew",
+     "title": "",
+     "rating": 1862,
+     "score": 2.5,
+     "played": 8,
+     "rank": 12
+    }
+   ],
+   "player_count": 25,
+   "any_played": true,
+   "as_of": "2026-12-05T05:01:52+00:00",
+   "checked_at": "2026-12-05T05:01:52+00:00"
   },
   {
-   "id": "ab132fb5187498bc",
-   "name": "King Of The Hill World Championship Finals",
+   "tour_id": "yiK3X2Uh",
+   "group": "King Of The Hill World Championship Finals",
+   "section": "",
+   "women": false,
+   "tier": 3,
    "start": "2026-03-13",
    "end": "2026-04-03",
+   "tz": "Europe/Paris",
+   "pace": "standard",
    "location": "lichess.org",
    "url": "https://lichess.org/broadcast/king-of-the-hill-world-championship-finals/yiK3X2Uh",
-   "description": "Players: VariantsOnly,  IM Nhat Minh To\nFormat: 4-player round-robin then BO20 final\nTime control: 3+2\nOfficial site: https://lichess.org/\nStandings: https://challonge.com/kothwc2025\nWatch live on Lichess: https://lichess.org/broadcast/king-of-the-hill-world-championship-finals/yiK3X2Uh"
+   "details": [
+    "Format: 4-player round-robin then BO20 final",
+    "Time control: 3+2",
+    "Official site: https://lichess.org/"
+   ],
+   "rounds": [
+    {
+     "name": "Semifinals - AnIndianChessplayer vs Bear_Puh",
+     "starts_at": 1773421200000,
+     "url": "https://lichess.org/broadcast/king-of-the-hill-world-championship-finals/semifinals-anindianchessplayer-vs-bear_puh/KleG3FCO"
+    },
+    {
+     "name": "Semifinals - Pressive vs Elnegritoojoclaro",
+     "starts_at": 1774371600000,
+     "url": "https://lichess.org/broadcast/king-of-the-hill-world-championship-finals/semifinals-pressive-vs-elnegritoojoclaro/2xQ0496M"
+    },
+    {
+     "name": "Semifinals - AnIndianChessplayer vs pressive",
+     "starts_at": 1775026800000,
+     "url": "https://lichess.org/broadcast/king-of-the-hill-world-championship-finals/semifinals-anindianchessplayer-vs-pressive/uvtEWN2R"
+    },
+    {
+     "name": "Semifinals - Pressive vs Bear_Puh",
+     "starts_at": 1775199600000,
+     "url": "https://lichess.org/broadcast/king-of-the-hill-world-championship-finals/semifinals-pressive-vs-bear_puh/AvpSTC9p"
+    }
+   ],
+   "players": [
+    {
+     "name": "AnIndianChessplayer",
+     "title": "FM",
+     "rating": 2509,
+     "score": 10,
+     "played": 17,
+     "rank": 1
+    },
+    {
+     "name": "To, Nhat Minh",
+     "title": "IM",
+     "rating": 2320,
+     "score": 6,
+     "played": 10,
+     "rank": 2
+    },
+    {
+     "name": "Elnegritoojoclaro",
+     "title": "",
+     "rating": 2328,
+     "score": 6,
+     "played": 9,
+     "rank": 3
+    },
+    {
+     "name": "pressive",
+     "title": "IM",
+     "rating": 2394,
+     "score": 3,
+     "played": 9,
+     "rank": 4
+    },
+    {
+     "name": "Bear_Puh",
+     "title": "",
+     "rating": 2267,
+     "score": 1,
+     "played": 7,
+     "rank": 5
+    }
+   ],
+   "player_count": 5,
+   "any_played": true,
+   "as_of": "2026-12-05T05:01:52+00:00",
+   "checked_at": "2026-12-05T05:01:52+00:00"
   },
   {
-   "id": "f8812debb171d434",
-   "name": "FIDE Candidates 2026",
+   "tour_id": "BLA70Vds",
+   "group": "FIDE Candidates 2026",
+   "section": "Open",
+   "women": false,
+   "tier": 5,
    "start": "2026-03-29",
    "end": "2026-04-15",
+   "tz": "Asia/Nicosia",
+   "pace": "standard",
    "location": "Pegeia, Cyprus",
    "url": "https://lichess.org/broadcast/fide-candidates-2026-open/BLA70Vds",
-   "description": "Sections: Open\nPlayers: Nakamura, Caruana, Wei, Giri, Sindarov, Praggnanandhaa, Esipenko, Bluebaum\nFormat: 8-player double round-robin\nTime control: 120 min / 40 moves + 30 min, + 30 sec / move from move 41\nOfficial site: https://candidates2026.fide.com/\nStandings: https://candidates2026.fide.com/crosstable#open\nWatch Open live on Lichess: https://lichess.org/broadcast/fide-candidates-2026-open/BLA70Vds"
+   "details": [
+    "Format: 8-player double round-robin",
+    "Time control: 120 min / 40 moves + 30 min, + 30 sec / move from move 41",
+    "Official site: https://candidates2026.fide.com/"
+   ],
+   "rounds": [
+    {
+     "name": "Round 1",
+     "starts_at": 1774788300000,
+     "url": "https://lichess.org/broadcast/fide-candidates-2026-open/round-1/uLCZwqAK"
+    },
+    {
+     "name": "Round 2",
+     "starts_at": 1774874700000,
+     "url": "https://lichess.org/broadcast/fide-candidates-2026-open/round-2/FRTlzP2X"
+    },
+    {
+     "name": "Round 3",
+     "starts_at": 1774961100000,
+     "url": "https://lichess.org/broadcast/fide-candidates-2026-open/round-3/SDizieNR"
+    },
+    {
+     "name": "Round 4",
+     "starts_at": 1775047500000,
+     "url": "https://lichess.org/broadcast/fide-candidates-2026-open/round-4/97di6JjX"
+    },
+    {
+     "name": "Round 5",
+     "starts_at": 1775220300000,
+     "url": "https://lichess.org/broadcast/fide-candidates-2026-open/round-5/liBI9Brw"
+    },
+    {
+     "name": "Round 6",
+     "starts_at": 1775306700000,
+     "url": "https://lichess.org/broadcast/fide-candidates-2026-open/round-6/WmbQrSNz"
+    },
+    {
+     "name": "Round 7",
+     "starts_at": 1775393100000,
+     "url": "https://lichess.org/broadcast/fide-candidates-2026-open/round-7/aVbIuZ7Q"
+    },
+    {
+     "name": "Round 8",
+     "starts_at": 1775565900000,
+     "url": "https://lichess.org/broadcast/fide-candidates-2026-open/round-8/XYRPyV8x"
+    },
+    {
+     "name": "Round 9",
+     "starts_at": 1775652300000,
+     "url": "https://lichess.org/broadcast/fide-candidates-2026-open/round-9/hTVc2Qgj"
+    },
+    {
+     "name": "Round 10",
+     "starts_at": 1775738700000,
+     "url": "https://lichess.org/broadcast/fide-candidates-2026-open/round-10/G3oSxPgs"
+    },
+    {
+     "name": "Round 11",
+     "starts_at": 1775911500000,
+     "url": "https://lichess.org/broadcast/fide-candidates-2026-open/round-11/seMTFSPr"
+    },
+    {
+     "name": "Round 12",
+     "starts_at": 1775997900000,
+     "url": "https://lichess.org/broadcast/fide-candidates-2026-open/round-12/9SHysZuu"
+    },
+    {
+     "name": "Round 13",
+     "starts_at": 1776170700000,
+     "url": "https://lichess.org/broadcast/fide-candidates-2026-open/round-13/rFG1W5Tp"
+    },
+    {
+     "name": "Round 14",
+     "starts_at": 1776257100000,
+     "url": "https://lichess.org/broadcast/fide-candidates-2026-open/round-14/oBkeHnpi"
+    }
+   ],
+   "players": [
+    {
+     "name": "Sindarov, Javokhir",
+     "title": "GM",
+     "rating": 2745,
+     "score": 10,
+     "played": 14,
+     "rank": 1
+    },
+    {
+     "name": "Giri, Anish",
+     "title": "GM",
+     "rating": 2753,
+     "score": 8.5,
+     "played": 14,
+     "rank": 2
+    },
+    {
+     "name": "Caruana, Fabiano",
+     "title": "GM",
+     "rating": 2795,
+     "score": 7.5,
+     "played": 14,
+     "rank": 3
+    },
+    {
+     "name": "Wei, Yi",
+     "title": "GM",
+     "rating": 2754,
+     "score": 7,
+     "played": 14,
+     "rank": 4
+    },
+    {
+     "name": "Nakamura, Hikaru",
+     "title": "GM",
+     "rating": 2810,
+     "score": 6.5,
+     "played": 14,
+     "rank": 5
+    },
+    {
+     "name": "Bluebaum, Matthias",
+     "title": "GM",
+     "rating": 2698,
+     "score": 6,
+     "played": 14,
+     "rank": 6
+    },
+    {
+     "name": "Praggnanandhaa R",
+     "title": "GM",
+     "rating": 2741,
+     "score": 6,
+     "played": 14,
+     "rank": 7
+    },
+    {
+     "name": "Esipenko, Andrey",
+     "title": "GM",
+     "rating": 2698,
+     "score": 4.5,
+     "played": 14,
+     "rank": 8
+    }
+   ],
+   "player_count": 8,
+   "any_played": true,
+   "as_of": "2026-12-05T05:01:52+00:00",
+   "checked_at": "2026-12-05T05:01:52+00:00"
   },
   {
-   "id": "e5e4d6495f93bac2",
-   "name": "Norway Chess 2026",
+   "tour_id": "kDQUxYbE",
+   "group": "Norway Chess 2026",
+   "section": "Open",
+   "women": false,
+   "tier": 5,
    "start": "2026-05-25",
    "end": "2026-06-05",
+   "tz": "Europe/Lisbon",
+   "pace": "standard",
    "location": "Oslo, Norway",
    "url": "https://lichess.org/broadcast/norway-chess-2026-open/kDQUxYbE",
-   "description": "Sections: Open\nPlayers: Carlsen, Keymer, Firouzja, Praggnanandhaa, Gukesh, So\nFormat: 6-player double round-robin\nTime control: 120 min + 10 sec / move from move 41\nOfficial site: https://norwaychess.no/\nStandings: https://stats.norwaychess.no/2026/standings\nWatch Open live on Lichess: https://lichess.org/broadcast/norway-chess-2026-open/kDQUxYbE"
+   "details": [
+    "Format: 6-player double round-robin",
+    "Time control: 120 min + 10 sec / move from move 41",
+    "Official site: https://norwaychess.no/"
+   ],
+   "rounds": [
+    {
+     "name": "Round 1",
+     "starts_at": 1779721200000,
+     "url": "https://lichess.org/broadcast/norway-chess-2026-open/round-1/iDiHg5m7"
+    },
+    {
+     "name": "Round 1 | Armageddon",
+     "starts_at": 1779728400000,
+     "url": "https://lichess.org/broadcast/norway-chess-2026-open/round-1-armageddon/EvhLnLzc"
+    },
+    {
+     "name": "Round 2",
+     "starts_at": 1779807600000,
+     "url": "https://lichess.org/broadcast/norway-chess-2026-open/round-2/mqM1meNk"
+    },
+    {
+     "name": "Round 2 | Armageddon",
+     "starts_at": 1779814800000,
+     "url": "https://lichess.org/broadcast/norway-chess-2026-open/round-2-armageddon/VPiZzKD3"
+    },
+    {
+     "name": "Round 3",
+     "starts_at": 1779894000000,
+     "url": "https://lichess.org/broadcast/norway-chess-2026-open/round-3/GoUiZMHm"
+    },
+    {
+     "name": "Round 3 | Armageddon",
+     "starts_at": 1779901200000,
+     "url": "https://lichess.org/broadcast/norway-chess-2026-open/round-3-armageddon/LxJIoJVy"
+    },
+    {
+     "name": "Round 4",
+     "starts_at": 1779980400000,
+     "url": "https://lichess.org/broadcast/norway-chess-2026-open/round-4/qm5sMu4C"
+    },
+    {
+     "name": "Round 4 | Armageddon",
+     "starts_at": 1779987600000,
+     "url": "https://lichess.org/broadcast/norway-chess-2026-open/round-4-armageddon/xux5E5V6"
+    },
+    {
+     "name": "Round 5",
+     "starts_at": 1780153200000,
+     "url": "https://lichess.org/broadcast/norway-chess-2026-open/round-5/SJ06n1ly"
+    },
+    {
+     "name": "Round 5 | Armageddon",
+     "starts_at": 1780160400000,
+     "url": "https://lichess.org/broadcast/norway-chess-2026-open/round-5-armageddon/JQI4Qhk5"
+    },
+    {
+     "name": "Round 6",
+     "starts_at": 1780239600000,
+     "url": "https://lichess.org/broadcast/norway-chess-2026-open/round-6/Hs6Gw8p0"
+    },
+    {
+     "name": "Round 7",
+     "starts_at": 1780326000000,
+     "url": "https://lichess.org/broadcast/norway-chess-2026-open/round-7/5LeUiRvw"
+    },
+    {
+     "name": "Round 7 | Armageddon",
+     "starts_at": 1780333200000,
+     "url": "https://lichess.org/broadcast/norway-chess-2026-open/round-7-armageddon/kPh2gHIv"
+    },
+    {
+     "name": "Round 8",
+     "starts_at": 1780412400000,
+     "url": "https://lichess.org/broadcast/norway-chess-2026-open/round-8/mw3coYN1"
+    },
+    {
+     "name": "Round 8 | Armageddon",
+     "starts_at": 1780419600000,
+     "url": "https://lichess.org/broadcast/norway-chess-2026-open/round-8-armageddon/pFCC4vNS"
+    },
+    {
+     "name": "Round 9",
+     "starts_at": 1780585200000,
+     "url": "https://lichess.org/broadcast/norway-chess-2026-open/round-9/m4NlATsf"
+    },
+    {
+     "name": "Round 9 | Armageddon",
+     "starts_at": 1780592400000,
+     "url": "https://lichess.org/broadcast/norway-chess-2026-open/round-9-armageddon/u2arHCtq"
+    },
+    {
+     "name": "Round 10",
+     "starts_at": 1780671600000,
+     "url": "https://lichess.org/broadcast/norway-chess-2026-open/round-10/RC8befOC"
+    },
+    {
+     "name": "Round 10 | Armageddon",
+     "starts_at": 1780678800000,
+     "url": "https://lichess.org/broadcast/norway-chess-2026-open/round-10-armageddon/JRUqqpsa"
+    }
+   ],
+   "players": [
+    {
+     "name": "Praggnanandhaa R",
+     "title": "GM",
+     "rating": 2733,
+     "score": 18,
+     "played": 12,
+     "rank": 1
+    },
+    {
+     "name": "So, Wesley",
+     "title": "GM",
+     "rating": 2754,
+     "score": 17,
+     "played": 18,
+     "rank": 2
+    },
+    {
+     "name": "Firouzja, Alireza",
+     "title": "GM",
+     "rating": 2759,
+     "score": 15.5,
+     "played": 15,
+     "rank": 3
+    },
+    {
+     "name": "Carlsen, Magnus",
+     "title": "GM",
+     "rating": 2840,
+     "score": 13,
+     "played": 13,
+     "rank": 4
+    },
+    {
+     "name": "Keymer, Vincent",
+     "title": "GM",
+     "rating": 2759,
+     "score": 11,
+     "played": 18,
+     "rank": 5
+    },
+    {
+     "name": "Gukesh D",
+     "title": "GM",
+     "rating": 2732,
+     "score": 8,
+     "played": 14,
+     "rank": 6
+    }
+   ],
+   "player_count": 6,
+   "any_played": true,
+   "as_of": "2026-12-05T05:01:52+00:00",
+   "checked_at": "2026-12-05T05:01:52+00:00"
   },
   {
-   "id": "fcd71fd617227716",
-   "name": "FIDE World Team Rapid & Blitz Chess Championships 2026",
+   "tour_id": "AbN0a0LQ",
+   "group": "FIDE World Team Rapid & Blitz Chess Championships 2026",
+   "section": "Blitz | Knockout",
+   "women": false,
+   "tier": 5,
    "start": "2026-06-20",
    "end": "2026-06-21",
+   "tz": "Asia/Hong_Kong",
+   "pace": "blitz",
    "location": "Hong Kong",
    "url": "https://lichess.org/broadcast/fide-world-team-rapid-blitz-chess-championships-2026-blitz-knockout/AbN0a0LQ",
-   "description": "Sections: Blitz | Knockout\nFormat: 16-team Knockout\nTime control: 3 min + 2 sec / move\nOfficial site: https://worldrapidblitzteams2026.fide.com/\nStandings: https://s3.chess-results.com/tnr1442227.aspx?art=0\nWatch Blitz | Knockout live on Lichess: https://lichess.org/broadcast/fide-world-team-rapid-blitz-chess-championships-2026-blitz-knockout/AbN0a0LQ"
+   "details": [
+    "Format: 16-team Knockout",
+    "Time control: 3 min + 2 sec / move",
+    "Official site: https://worldrapidblitzteams2026.fide.com/"
+   ],
+   "rounds": [
+    {
+     "name": "Round of 16 | Game 1",
+     "starts_at": 1781953320000,
+     "url": "https://lichess.org/broadcast/fide-world-team-rapid-blitz-chess-championships-2026-blitz-knockout/round-of-16-game-1/4p7zkOhZ"
+    },
+    {
+     "name": "Round of 16 | Game 2",
+     "starts_at": 1781955120000,
+     "url": "https://lichess.org/broadcast/fide-world-team-rapid-blitz-chess-championships-2026-blitz-knockout/round-of-16-game-2/Rrj7GVOB"
+    },
+    {
+     "name": "Quarterfinals | Game 1",
+     "starts_at": 1782021600000,
+     "url": "https://lichess.org/broadcast/fide-world-team-rapid-blitz-chess-championships-2026-blitz-knockout/quarter-finals-game-1/bbrp88lo"
+    },
+    {
+     "name": "Quarterfinals | Game 2",
+     "starts_at": 1782023400000,
+     "url": "https://lichess.org/broadcast/fide-world-team-rapid-blitz-chess-championships-2026-blitz-knockout/quarter-finals-game-2/CGCjnLm6"
+    },
+    {
+     "name": "Quarterfinals | Tiebreaks",
+     "starts_at": 1782025200000,
+     "url": "https://lichess.org/broadcast/fide-world-team-rapid-blitz-chess-championships-2026-blitz-knockout/quarter-finals-tiebreak/bwsbl1Zo"
+    },
+    {
+     "name": "Semi Final 1 & Duels for 5th place | Game 1",
+     "starts_at": 1782026100000,
+     "url": "https://lichess.org/broadcast/fide-world-team-rapid-blitz-chess-championships-2026-blitz-knockout/semi-final-1-duels-for-5th-place-game-1/o0AUY74Z"
+    },
+    {
+     "name": "Semi Final 1 & Duels for 5th place | Game 2",
+     "starts_at": 1782027900000,
+     "url": "https://lichess.org/broadcast/fide-world-team-rapid-blitz-chess-championships-2026-blitz-knockout/semi-final-1-duels-for-5th-place-game-2/m1wo6lrs"
+    },
+    {
+     "name": "Semi Final 1 & Duels for 5th place | Tiebreaks",
+     "starts_at": 1782029700000,
+     "url": "https://lichess.org/broadcast/fide-world-team-rapid-blitz-chess-championships-2026-blitz-knockout/semi-final-1-duels-for-5th-place-tiebreak/VVDQ4Yy8"
+    },
+    {
+     "name": "Semi Final 2 & Duel for 5th place | Game 1",
+     "starts_at": 1782032700000,
+     "url": "https://lichess.org/broadcast/fide-world-team-rapid-blitz-chess-championships-2026-blitz-knockout/semi-final-2-duel-for-5th-place-game-1/GiTJ1GF9"
+    },
+    {
+     "name": "Semi Final 2 & Duel for 5th place | Game 2",
+     "starts_at": 1782034500000,
+     "url": "https://lichess.org/broadcast/fide-world-team-rapid-blitz-chess-championships-2026-blitz-knockout/semi-final-2-duel-for-5th-place-game-2/xRFJqADi"
+    },
+    {
+     "name": "Semi Final 2 & Duel for 5th place | Tiebreaks",
+     "starts_at": 1782036300000,
+     "url": "https://lichess.org/broadcast/fide-world-team-rapid-blitz-chess-championships-2026-blitz-knockout/semi-final-2-duel-for-5th-place-tiebreak/VLcqSJ2g"
+    },
+    {
+     "name": "Duel for 3rd place | Game 1",
+     "starts_at": 1782037500000,
+     "url": "https://lichess.org/broadcast/fide-world-team-rapid-blitz-chess-championships-2026-blitz-knockout/duel-for-3rd-place-game-1/1WXSZh1q"
+    },
+    {
+     "name": "Duel for 3rd place | Game 2",
+     "starts_at": 1782039000000,
+     "url": "https://lichess.org/broadcast/fide-world-team-rapid-blitz-chess-championships-2026-blitz-knockout/duel-for-3rd-place-game-2/ERbY54wT"
+    },
+    {
+     "name": "Duel for 3rd place | Tiebreaks",
+     "starts_at": 1782039900000,
+     "url": "https://lichess.org/broadcast/fide-world-team-rapid-blitz-chess-championships-2026-blitz-knockout/duel-for-3rd-place-tiebreak/uheE3wZY"
+    },
+    {
+     "name": "Finals | Game 1",
+     "starts_at": 1782041700000,
+     "url": "https://lichess.org/broadcast/fide-world-team-rapid-blitz-chess-championships-2026-blitz-knockout/final-game-1/S7fgoB37"
+    },
+    {
+     "name": "Finals | Game 2",
+     "starts_at": 1782043500000,
+     "url": "https://lichess.org/broadcast/fide-world-team-rapid-blitz-chess-championships-2026-blitz-knockout/final-game-2/S0rYQx6z"
+    }
+   ],
+   "players": [
+    {
+     "name": "Lu, Shanglei",
+     "title": "GM",
+     "rating": 2688,
+     "score": 8,
+     "played": 10,
+     "rank": 1
+    },
+    {
+     "name": "Goryachkina, Aleksandra",
+     "title": "GM",
+     "rating": 2424,
+     "score": 8,
+     "played": 10,
+     "rank": 2
+    },
+    {
+     "name": "Yu, Yangyi",
+     "title": "GM",
+     "rating": 2707,
+     "score": 7.5,
+     "played": 10,
+     "rank": 3
+    },
+    {
+     "name": "Sarana, Alexey",
+     "title": "GM",
+     "rating": 2685,
+     "score": 7.5,
+     "played": 9,
+     "rank": 4
+    },
+    {
+     "name": "Abdusattorov, Nodirbek",
+     "title": "GM",
+     "rating": 2785,
+     "score": 7,
+     "played": 10,
+     "rank": 5
+    },
+    {
+     "name": "Murzin, Volodar",
+     "title": "GM",
+     "rating": 2662,
+     "score": 7,
+     "played": 10,
+     "rank": 6
+    },
+    {
+     "name": "Carlsen, Magnus",
+     "title": "GM",
+     "rating": 2869,
+     "score": 6.5,
+     "played": 11,
+     "rank": 7
+    },
+    {
+     "name": "Nihal Sarin",
+     "title": "GM",
+     "rating": 2723,
+     "score": 6.5,
+     "played": 9,
+     "rank": 8
+    },
+    {
+     "name": "Wang, Zihao(SH)",
+     "title": "",
+     "rating": 1957,
+     "score": 6.5,
+     "played": 10,
+     "rank": 9
+    },
+    {
+     "name": "Rakhmatullaev, Akjol",
+     "title": "",
+     "rating": 1601,
+     "score": 6.5,
+     "played": 10,
+     "rank": 10
+    },
+    {
+     "name": "Firouzja, Alireza",
+     "title": "GM",
+     "rating": 2800,
+     "score": 6,
+     "played": 10,
+     "rank": 11
+    },
+    {
+     "name": "Caruana, Fabiano",
+     "title": "GM",
+     "rating": 2781,
+     "score": 6,
+     "played": 10,
+     "rank": 12
+    }
+   ],
+   "player_count": 107,
+   "any_played": true,
+   "as_of": "2026-12-05T05:01:52+00:00",
+   "checked_at": "2026-12-05T05:01:52+00:00"
   },
   {
-   "id": "87b2b609e31a3cdc",
-   "name": "GCT: Sinquefield Cup 2026",
+   "tour_id": "2sMqschv",
+   "group": "GCT: Sinquefield Cup 2026",
+   "section": "",
+   "women": false,
+   "tier": 5,
    "start": "2026-08-10",
    "end": "2026-08-19",
+   "tz": "America/Chicago",
+   "pace": "standard",
    "location": "St. Louis, Missouri, United States",
    "url": "https://lichess.org/broadcast/gct-sinquefield-cup-2026/2sMqschv",
-   "description": "Players: Caruana, Sindarov, Keymer, So, Giri, Praggnanandhaa, Vachier-Lagrave, Dominguez, Aronian, Sevian\nFormat: 10-player round-robin\nTime control: 90 min / 40 moves + 30 min + 30 sec / move\nOfficial site: https://grandchesstour.org/tours/2026/tournaments/2026-sinquefield-cup/\nStandings: https://grandchesstour.org/tours/2026/tournaments/2026-sinquefield-cup/results/\nWatch live on Lichess: https://lichess.org/broadcast/gct-sinquefield-cup-2026/2sMqschv"
+   "details": [
+    "Format: 10-player round-robin",
+    "Time control: 90 min / 40 moves + 30 min + 30 sec / move",
+    "Official site: https://grandchesstour.org/tours/2026/tournaments/2026-sinquefield-cup/"
+   ],
+   "rounds": [
+    {
+     "name": "Round 1",
+     "starts_at": 1786383000000,
+     "url": "https://lichess.org/broadcast/gct-sinquefield-cup-2026/round-1/YaTYmjqS"
+    },
+    {
+     "name": "Round 2",
+     "starts_at": 1786469400000,
+     "url": "https://lichess.org/broadcast/gct-sinquefield-cup-2026/round-2/sBiDvWgY"
+    },
+    {
+     "name": "Round 3",
+     "starts_at": 1786555800000,
+     "url": "https://lichess.org/broadcast/gct-sinquefield-cup-2026/round-3/azxF1uaY"
+    },
+    {
+     "name": "Round 4",
+     "starts_at": 1786642200000,
+     "url": "https://lichess.org/broadcast/gct-sinquefield-cup-2026/round-4/RJduOcY3"
+    },
+    {
+     "name": "Round 5",
+     "starts_at": 1786728600000,
+     "url": "https://lichess.org/broadcast/gct-sinquefield-cup-2026/round-5/yjutpiJf"
+    },
+    {
+     "name": "Round 6",
+     "starts_at": 1786901400000,
+     "url": "https://lichess.org/broadcast/gct-sinquefield-cup-2026/round-6/DYMP6F2F"
+    },
+    {
+     "name": "Round 7",
+     "starts_at": 1786987800000,
+     "url": "https://lichess.org/broadcast/gct-sinquefield-cup-2026/round-7/cAJCrXyE"
+    },
+    {
+     "name": "Round 8",
+     "starts_at": 1787074200000,
+     "url": "https://lichess.org/broadcast/gct-sinquefield-cup-2026/round-8/HSkVW1CT"
+    },
+    {
+     "name": "Round 9",
+     "starts_at": 1787160600000,
+     "url": "https://lichess.org/broadcast/gct-sinquefield-cup-2026/round-9/QwsCiTIm"
+    },
+    {
+     "name": "Playoff | Rapid",
+     "starts_at": 1787172969098,
+     "url": "https://lichess.org/broadcast/gct-sinquefield-cup-2026/playoff-rapid/4aGm8fxJ"
+    },
+    {
+     "name": "Playoff | Armageddon",
+     "starts_at": 1787175184230,
+     "url": "https://lichess.org/broadcast/gct-sinquefield-cup-2026/playoff-armageddon/TiiFNKQA"
+    }
+   ],
+   "players": [
+    {
+     "name": "So, Wesley",
+     "title": "GM",
+     "rating": 2765,
+     "score": 7.5,
+     "played": 12,
+     "rank": 1
+    },
+    {
+     "name": "Praggnanandhaa R",
+     "title": "GM",
+     "rating": 2750,
+     "score": 6.5,
+     "played": 12,
+     "rank": 2
+    },
+    {
+     "name": "Sindarov, Javokhir",
+     "title": "GM",
+     "rating": 2777,
+     "score": 5,
+     "played": 9,
+     "rank": 3
+    },
+    {
+     "name": "Keymer, Vincent",
+     "title": "GM",
+     "rating": 2767,
+     "score": 5,
+     "played": 9,
+     "rank": 4
+    },
+    {
+     "name": "Caruana, Fabiano",
+     "title": "GM",
+     "rating": 2792,
+     "score": 4.5,
+     "played": 9,
+     "rank": 5
+    },
+    {
+     "name": "Aronian, Levon",
+     "title": "GM",
+     "rating": 2721,
+     "score": 4.5,
+     "played": 9,
+     "rank": 6
+    },
+    {
+     "name": "Vachier-Lagrave, Maxime",
+     "title": "GM",
+     "rating": 2713,
+     "score": 4.5,
+     "played": 9,
+     "rank": 7
+    },
+    {
+     "name": "Sevian, Samuel",
+     "title": "GM",
+     "rating": 2701,
+     "score": 4.5,
+     "played": 9,
+     "rank": 8
+    },
+    {
+     "name": "Giri, Anish",
+     "title": "GM",
+     "rating": 2764,
+     "score": 4,
+     "played": 9,
+     "rank": 9
+    },
+    {
+     "name": "Van Foreest, Jorden",
+     "title": "GM",
+     "rating": 2728,
+     "score": 2,
+     "played": 9,
+     "rank": 10
+    }
+   ],
+   "player_count": 10,
+   "any_played": true,
+   "as_of": "2026-12-05T05:01:52+00:00",
+   "checked_at": "2026-12-05T05:01:52+00:00"
   },
   {
-   "id": "d44c4954ed5a72f3",
-   "name": "Total Chess World Championship Tour Pilot 2026",
+   "tour_id": "6PTzCQFL",
+   "group": "Total Chess World Championship Tour Pilot 2026",
+   "section": "Finals",
+   "women": false,
+   "tier": 5,
    "start": "2026-11-19",
    "end": "2026-11-20",
+   "tz": "Europe/Budapest",
+   "pace": "standard",
    "location": "Budapest, Hungary",
    "url": "https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-finals/6PTzCQFL",
-   "description": "Sections: Finals\nPlayers: Carlsen, Caruana, Abdusattorov, So, Praggnanandhaa, Keymer, Firouzja, Giri\nFormat: 6x 4-player Knockout\nOfficial site: https://www.totalchess.com/tournaments/budapest-2026\nWatch Finals live on Lichess: https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-finals/6PTzCQFL"
+   "details": [
+    "Format: 6x 4-player Knockout",
+    "Official site: https://www.totalchess.com/tournaments/budapest-2026"
+   ],
+   "rounds": [
+    {
+     "name": "Game 1 | Blitz",
+     "starts_at": 1795096800000,
+     "url": "https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-finals/game-1-blitz/7nz7m7pM"
+    },
+    {
+     "name": "Game 2 | Blitz",
+     "starts_at": 1795097700000,
+     "url": "https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-finals/game-2-blitz/3ZezyGLU"
+    },
+    {
+     "name": "Game 3 | Blitz",
+     "starts_at": 1795098600000,
+     "url": "https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-finals/game-3-blitz/ETbzbctk"
+    },
+    {
+     "name": "Game 4 | Blitz",
+     "starts_at": 1795099500000,
+     "url": "https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-finals/game-4-blitz/Jete9dc8"
+    },
+    {
+     "name": "Game 5 | Rapid",
+     "starts_at": 1795101300000,
+     "url": "https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-finals/game-5-rapid/OLkWRjOE"
+    },
+    {
+     "name": "Game 6 | Rapid",
+     "starts_at": 1795105800000,
+     "url": "https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-finals/game-6-rapid/6x8Y9PvG"
+    },
+    {
+     "name": "Game 7 | Fast Classic",
+     "starts_at": 1795110300000,
+     "url": "https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-finals/game-7-fast-classic/glKGdlBO"
+    },
+    {
+     "name": "Game 8 | Blitz",
+     "starts_at": 1795183200000,
+     "url": "https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-finals/game-8-blitz/lsUlgJ9k"
+    },
+    {
+     "name": "Game 9 | Blitz",
+     "starts_at": 1795184100000,
+     "url": "https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-finals/game-9-blitz/PMRWWn3S"
+    },
+    {
+     "name": "Game 10 | Blitz",
+     "starts_at": 1795185000000,
+     "url": "https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-finals/game-10-blitz/hpgMsImD"
+    },
+    {
+     "name": "Game 11 | Blitz",
+     "starts_at": 1795185900000,
+     "url": "https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-finals/game-11-blitz/Ccq5aMn3"
+    },
+    {
+     "name": "Game 12 | Rapid",
+     "starts_at": 1795187700000,
+     "url": "https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-finals/game-12-rapid/R4lRUuPP"
+    },
+    {
+     "name": "Game 13 | Rapid",
+     "starts_at": 1795192200000,
+     "url": "https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-finals/game-13-rapid/uPzgotMQ"
+    },
+    {
+     "name": "Game 14 | Fast Classic",
+     "starts_at": 1795196700000,
+     "url": "https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-finals/game-14-fast-classic/NHnAdMuJ"
+    },
+    {
+     "name": "Armageddon",
+     "starts_at": 1795201200000,
+     "url": "https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-finals/armageddon/NP95wvlW"
+    }
+   ],
+   "players": [
+    {
+     "name": "Abdusattorov, Nodirbek",
+     "title": "GM",
+     "rating": 2819,
+     "score": 36,
+     "played": 14,
+     "rank": 1
+    },
+    {
+     "name": "Hong, Andrew",
+     "title": "GM",
+     "rating": 2537,
+     "score": 28,
+     "played": 14,
+     "rank": 2
+    },
+    {
+     "name": "Praggnanandhaa R",
+     "title": "GM",
+     "rating": 2712,
+     "score": 27,
+     "played": 14,
+     "rank": 3
+    },
+    {
+     "name": "Martirosyan, Haik M.",
+     "title": "GM",
+     "rating": 2686,
+     "score": 25.5,
+     "played": 14,
+     "rank": 4
+    },
+    {
+     "name": "Artemiev, Vladislav",
+     "title": "GM",
+     "rating": 2712,
+     "score": 24.5,
+     "played": 15,
+     "rank": 5
+    },
+    {
+     "name": "Keymer, Vincent",
+     "title": "GM",
+     "rating": 2628,
+     "score": 24.5,
+     "played": 14,
+     "rank": 6
+    },
+    {
+     "name": "Niemann, Hans Moke",
+     "title": "GM",
+     "rating": 2711,
+     "score": 23.5,
+     "played": 15,
+     "rank": 7
+    },
+    {
+     "name": "So, Wesley",
+     "title": "GM",
+     "rating": 2745,
+     "score": 22.5,
+     "played": 15,
+     "rank": 8
+    },
+    {
+     "name": "Firouzja, Alireza",
+     "title": "GM",
+     "rating": 2797,
+     "score": 22,
+     "played": 15,
+     "rank": 9
+    },
+    {
+     "name": "Caruana, Fabiano",
+     "title": "GM",
+     "rating": 2738,
+     "score": 21.5,
+     "played": 14,
+     "rank": 10
+    },
+    {
+     "name": "Nepomniachtchi, Ian",
+     "title": "GM",
+     "rating": 2765,
+     "score": 21,
+     "played": 15,
+     "rank": 11
+    },
+    {
+     "name": "Van Foreest, Jorden",
+     "title": "GM",
+     "rating": 2659,
+     "score": 21,
+     "played": 15,
+     "rank": 12
+    }
+   ],
+   "player_count": 24,
+   "any_played": true,
+   "as_of": "2026-12-05T05:01:52+00:00",
+   "checked_at": "2026-12-05T05:01:52+00:00"
   },
   {
-   "id": "37ee2ff9654f8ced",
-   "name": "FIDE World Chess Championship 2026",
+   "tour_id": "qfkdt8mn",
+   "group": "FIDE World Chess Championship 2026",
+   "section": "",
+   "women": false,
+   "tier": 5,
    "start": "2026-11-24",
    "end": "2026-12-11",
+   "tz": "Europe/Zurich",
+   "pace": "standard",
    "location": "Geneva, Switzerland",
    "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/qfkdt8mn",
-   "description": "Players: Gukesh Dommaraju vs Javokhir Sindarov\nFormat: Match\nTime control: 120 min / 40 moves + 30 min / rest + 30 sec / move starting 41\nOfficial site: https://worldchampionship.fide.com/\nWatch live on Lichess: https://lichess.org/broadcast/fide-world-chess-championship-2026/qfkdt8mn"
+   "details": [
+    "Format: Match",
+    "Time control: 120 min / 40 moves + 30 min / rest + 30 sec / move starting 41",
+    "Official site: https://worldchampionship.fide.com/"
+   ],
+   "rounds": [
+    {
+     "name": "Game 1",
+     "starts_at": 1795528800000,
+     "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-1/xLgOJ6cb"
+    },
+    {
+     "name": "Game 2",
+     "starts_at": 1795615200000,
+     "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-2/L3j03TZq"
+    },
+    {
+     "name": "Game 3",
+     "starts_at": 1795701600000,
+     "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-3/fnmEB1kH"
+    },
+    {
+     "name": "Game 4",
+     "starts_at": 1795874400000,
+     "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-4/wIwJtPqz"
+    },
+    {
+     "name": "Game 5",
+     "starts_at": 1795960800000,
+     "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-5/ueVpeXxW"
+    },
+    {
+     "name": "Game 6",
+     "starts_at": 1796047200000,
+     "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-6/b0ACq4LF"
+    },
+    {
+     "name": "Game 7",
+     "starts_at": 1796220000000,
+     "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-7/OZYNuhhF"
+    },
+    {
+     "name": "Game 8",
+     "starts_at": 1796306400000,
+     "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-8/K9grUNXr"
+    },
+    {
+     "name": "Game 9",
+     "starts_at": 1796392800000,
+     "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-9/gBI5kKDi"
+    },
+    {
+     "name": "Game 10",
+     "starts_at": 1796565600000,
+     "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-10/NhfhTSep"
+    },
+    {
+     "name": "Game 11",
+     "starts_at": 1796652000000,
+     "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-11/bAU22Apj"
+    },
+    {
+     "name": "Game 12",
+     "starts_at": 1796738400000,
+     "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-12/vRbnvNEi"
+    },
+    {
+     "name": "Game 13",
+     "starts_at": 1796911200000,
+     "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-13/S4C6oJ1k"
+    },
+    {
+     "name": "Game 14",
+     "starts_at": 1796997600000,
+     "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-14/MDkKXuQD"
+    }
+   ],
+   "players": [
+    {
+     "name": "Sindarov, Javokhir",
+     "title": "GM",
+     "rating": 2782,
+     "score": 5.5,
+     "played": 9,
+     "rank": 1
+    },
+    {
+     "name": "Gukesh D",
+     "title": "GM",
+     "rating": 2710,
+     "score": 3.5,
+     "played": 9,
+     "rank": 2
+    }
+   ],
+   "player_count": 2,
+   "any_played": true,
+   "as_of": "2026-12-05T05:01:52+00:00",
+   "checked_at": "2026-12-05T05:01:52+00:00"
   }
  ]
 }
