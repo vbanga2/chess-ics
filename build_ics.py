@@ -58,10 +58,11 @@ INCLUDE_WOMENS_EVENTS = True
 # (months ahead), before Lichess sets up live coverage.
 EARLY_ANNOUNCEMENTS = True
 
-# One all-day entry spanning the whole event (with standings in the notes).
-SHOW_EVENT_BANNERS = True
 # One entry per playing day, e.g. "Game 9", at the time play starts.
 SHOW_GAME_DAYS = True
+# The all-day entry spanning a whole event only appears while its game schedule
+# isn't known yet, so each day shows a single entry. True = always show it as well.
+ALWAYS_SHOW_EVENT_BANNERS = False
 
 # Your time zone, used for the "Score updated" time in the notes.
 MY_TIME_ZONE = "America/Los_Angeles"
@@ -469,7 +470,7 @@ def build_entries(sections):
         location = next((p["location"] for p in parts if p["location"]), "")
         standings = standings_block(parts)
 
-        if SHOW_EVENT_BANNERS:
+        if True:  # the all-day entry for the whole event
             lines = []
             names = [p["section"] for p in parts if p["section"]]
             if names:
@@ -487,7 +488,7 @@ def build_entries(sections):
             for p in links:
                 label = ("Watch %s live" % p["section"]) if p["section"] else "Watch live"
                 lines.append("%s on Lichess: %s" % (label, p["url"]))
-            entries.append({
+            banner = {
                 "uid": "chess-%s@chess-ics" % ev_id,
                 "all_day": True,
                 "start": c["start"],
@@ -496,13 +497,11 @@ def build_entries(sections):
                 "location": location,
                 "url": main["url"],
                 "description": "\n".join(lines),
-            })
+            }
 
-        if not SHOW_GAME_DAYS:
-            continue
         # Collect every round, by local calendar day of the event.
         by_day = {}
-        for rank, p in enumerate(parts):
+        for rank, p in enumerate(parts if SHOW_GAME_DAYS else []):
             tz = zone(p.get("tz"))
             for r in p.get("rounds") or []:
                 day = from_ms(r["starts_at"], tz).date()
@@ -540,7 +539,10 @@ def build_entries(sections):
                 "url": rounds[0]["url"] or main["url"],
                 "description": "\n".join(lines),
             })
-    info = [{"label": wanted(c["group"]), "start": c["start"], "end": c["end"]} for c in clusters]
+        # One entry per day: the spanning entry only while there's no game schedule yet.
+        if ALWAYS_SHOW_EVENT_BANNERS or not by_day:
+            entries.append(banner)
+    info = [{"label": wanted(c["group"]), "name": c["group"], "start": c["start"], "end": c["end"]} for c in clusters]
     return entries, info
 
 
@@ -954,9 +956,9 @@ def main():
 
     print("Wrote chess.ics: %d events, %d calendar entries%s." % (
         n_events, len(entries), (", %d detail problems" % detail_problems) if detail_problems else ""))
-    for e in sorted((e for e in entries if e["all_day"] and e not in early), key=lambda e: e["start"]):
-        flag = "   " if e["end"] < today.isoformat() else " * "
-        print("%s%s to %s  %s" % (flag, e["start"], e["end"], e["title"]))
+    for c in sorted(clusters, key=lambda c: c["start"]):
+        flag = "   " if c["end"] < today.isoformat() else " * "
+        print("%s%s to %s  %s" % (flag, c["start"], c["end"], c["name"]))
     print("(* = current or upcoming)")
     if early:
         print("Announced dates, waiting for live coverage on Lichess:")
