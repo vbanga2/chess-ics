@@ -2,7 +2,7 @@ name: Build chess calendar
 
 on:
   schedule:
-    - cron: "17 13 * * *"   # every day at 13:17 UTC (early morning in California)
+    - cron: "17 */3 * * *"  # every 3 hours (17 minutes past)
   workflow_dispatch:         # adds the "Run workflow" button
 
 permissions:
@@ -15,10 +15,10 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - name: Get the repository files
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Build the calendar
         run: |
