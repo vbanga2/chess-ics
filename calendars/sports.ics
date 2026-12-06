@@ -1,0 +1,345 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//chess-ics//More calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sports Milestones
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:sports-nba-rising-stars-20250214@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250214
+DTEND;VALUE=DATE:20250215
+SUMMARY:NBA Rising Stars
+TRANSP:TRANSPARENT
+DESCRIPTION:Opening night of All-Star weekend\, showcasing the league's bes
+ t rookies and second-year players.\nLearn more: https://en.wikipedia.org/w
+ /index.php?search=NBA+Rising+Stars&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-nba-all-star-saturday-night-20250215@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250215
+DTEND;VALUE=DATE:20250216
+SUMMARY:NBA All-Star Saturday Night
+TRANSP:TRANSPARENT
+DESCRIPTION:The Skills Challenge\, Three-Point Contest and Slam Dunk Contes
+ t.\nLearn more: https://en.wikipedia.org/w/index.php?search=NBA+All-Star+S
+ aturday+Night&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-nba-all-star-game-20250216@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250216
+DTEND;VALUE=DATE:20250217
+SUMMARY:NBA All-Star Game
+TRANSP:TRANSPARENT
+DESCRIPTION:Exhibition game of the league's top players\, chosen by fans\, 
+ players\, media and coaches.\nLearn more: https://en.wikipedia.org/w/index
+ .php?search=NBA+All-Star+Game&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-women-s-final-four-20250404@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250404
+DTEND;VALUE=DATE:20250405
+SUMMARY:Women's Final Four
+TRANSP:TRANSPARENT
+LOCATION:Amalie Arena\, Tampa\, Florida
+DESCRIPTION:National semifinals of the NCAA women's basketball tournament.\
+ nWhere: Amalie Arena\, Tampa\, Florida\nLearn more: https://en.wikipedia.o
+ rg/w/index.php?search=NCAA+women%27s+Final+Four&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-women-s-national-championship-20250406@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250406
+DTEND;VALUE=DATE:20250407
+SUMMARY:Women's National Championship
+TRANSP:TRANSPARENT
+LOCATION:Amalie Arena\, Tampa\, Florida
+DESCRIPTION:Title game of the NCAA women's basketball tournament.\nWhere: A
+ malie Arena\, Tampa\, Florida\nLearn more: https://en.wikipedia.org/w/inde
+ x.php?search=NCAA+women%27s+National+Championship&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-nfl-draft-20250424@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250424
+DTEND;VALUE=DATE:20250427
+SUMMARY:NFL Draft
+TRANSP:TRANSPARENT
+LOCATION:Lambeau Field
+DESCRIPTION:NFL teams pick college players over seven rounds\, with the wor
+ st teams picking first. Round 1 is on the first night\; rounds 2-3 the nex
+ t day\; rounds 4-7 on the last day.\nWhere: Lambeau Field\nLearn more: htt
+ ps://en.wikipedia.org/w/index.php?search=NFL+Draft&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-nba-rising-stars-20260213@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260213
+DTEND;VALUE=DATE:20260214
+SUMMARY:NBA Rising Stars
+TRANSP:TRANSPARENT
+LOCATION:Intuit Dome\, Inglewood\, California
+DESCRIPTION:Opening night of All-Star weekend\, showcasing the league's bes
+ t rookies and second-year players.\nWhere: Intuit Dome\, Inglewood\, Calif
+ ornia\nLearn more: https://en.wikipedia.org/w/index.php?search=NBA+Rising+
+ Stars&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-nba-all-star-saturday-night-20260214@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260214
+DTEND;VALUE=DATE:20260215
+SUMMARY:NBA All-Star Saturday Night
+TRANSP:TRANSPARENT
+LOCATION:Intuit Dome\, Inglewood\, California
+DESCRIPTION:The Skills Challenge\, Three-Point Contest and Slam Dunk Contes
+ t.\nWhere: Intuit Dome\, Inglewood\, California\nLearn more: https://en.wi
+ kipedia.org/w/index.php?search=NBA+All-Star+Saturday+Night&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-nba-all-star-game-20260215@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260215
+DTEND;VALUE=DATE:20260216
+SUMMARY:NBA All-Star Game
+TRANSP:TRANSPARENT
+LOCATION:Intuit Dome\, Inglewood\, California
+DESCRIPTION:Exhibition game of the league's top players\, chosen by fans\, 
+ players\, media and coaches.\nWhere: Intuit Dome\, Inglewood\, California\
+ nLearn more: https://en.wikipedia.org/w/index.php?search=NBA+All-Star+Game
+ &go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-women-s-final-four-20260403@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Women's Final Four
+TRANSP:TRANSPARENT
+LOCATION:Mortgage Matchup Center\, Phoenix\, Arizona
+DESCRIPTION:National semifinals of the NCAA women's basketball tournament.\
+ nWhere: Mortgage Matchup Center\, Phoenix\, Arizona\nLearn more: https://e
+ n.wikipedia.org/w/index.php?search=NCAA+women%27s+Final+Four&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-men-s-final-four-20260404@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260405
+SUMMARY:Men's Final Four
+TRANSP:TRANSPARENT
+LOCATION:Lucas Oil Stadium\, Indianapolis
+DESCRIPTION:National semifinals of the NCAA men's basketball tournament: th
+ e last four teams play.\nWhere: Lucas Oil Stadium\, Indianapolis\nLearn mo
+ re: https://en.wikipedia.org/w/index.php?search=NCAA+Final+Four&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-women-s-national-championship-20260405@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:Women's National Championship
+TRANSP:TRANSPARENT
+LOCATION:Mortgage Matchup Center\, Phoenix\, Arizona
+DESCRIPTION:Title game of the NCAA women's basketball tournament.\nWhere: M
+ ortgage Matchup Center\, Phoenix\, Arizona\nLearn more: https://en.wikiped
+ ia.org/w/index.php?search=NCAA+women%27s+National+Championship&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-men-s-national-championship-20260406@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Men's National Championship
+TRANSP:TRANSPARENT
+LOCATION:Lucas Oil Stadium\, Indianapolis
+DESCRIPTION:Title game of the NCAA men's tournament\, traditionally followe
+ d by "One Shining Moment."\nWhere: Lucas Oil Stadium\, Indianapolis\nLearn
+  more: https://en.wikipedia.org/w/index.php?search=NCAA+National+Champions
+ hip&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-nfl-draft-20260423@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260426
+SUMMARY:NFL Draft
+TRANSP:TRANSPARENT
+LOCATION:Pittsburgh\, Pennsylvania
+DESCRIPTION:NFL teams pick college players over seven rounds\, with the wor
+ st teams picking first. Round 1 is on the first night\; rounds 2-3 the nex
+ t day\; rounds 4-7 on the last day.\nWhere: Pittsburgh\, Pennsylvania\nLea
+ rn more: https://en.wikipedia.org/w/index.php?search=NFL+Draft&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-nba-draft-20260623@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260623
+DTEND;VALUE=DATE:20260625
+SUMMARY:NBA Draft
+TRANSP:TRANSPARENT
+LOCATION:Barclays Center\, Brooklyn\, New York
+DESCRIPTION:NBA teams pick new players over two rounds\, on two nights. A l
+ ottery sets the order of the top picks.\nWhere: Barclays Center\, Brooklyn
+ \, New York\nLearn more: https://en.wikipedia.org/w/index.php?search=NBA+D
+ raft&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-nba-rising-stars-20270219@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:NBA Rising Stars
+TRANSP:TRANSPARENT
+LOCATION:Mortgage Matchup Center\, Phoenix\, Arizona
+DESCRIPTION:Opening night of All-Star weekend\, showcasing the league's bes
+ t rookies and second-year players.\nWhere: Mortgage Matchup Center\, Phoen
+ ix\, Arizona\nLearn more: https://en.wikipedia.org/w/index.php?search=NBA+
+ Rising+Stars&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-nba-all-star-saturday-night-20270220@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:NBA All-Star Saturday Night
+TRANSP:TRANSPARENT
+LOCATION:Mortgage Matchup Center\, Phoenix\, Arizona
+DESCRIPTION:The Skills Challenge\, Three-Point Contest and Slam Dunk Contes
+ t.\nWhere: Mortgage Matchup Center\, Phoenix\, Arizona\nLearn more: https:
+ //en.wikipedia.org/w/index.php?search=NBA+All-Star+Saturday+Night&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-nba-all-star-game-20270221@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:NBA All-Star Game
+TRANSP:TRANSPARENT
+LOCATION:Mortgage Matchup Center\, Phoenix\, Arizona
+DESCRIPTION:Exhibition game of the league's top players\, chosen by fans\, 
+ players\, media and coaches.\nWhere: Mortgage Matchup Center\, Phoenix\, A
+ rizona\nLearn more: https://en.wikipedia.org/w/index.php?search=NBA+All-St
+ ar+Game&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-nfl-scouting-combine-20270301@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270309
+SUMMARY:NFL Scouting Combine
+TRANSP:TRANSPARENT
+LOCATION:Indianapolis\, Indiana
+DESCRIPTION:Top college prospects run drills like the 40-yard dash\, lift\,
+  and interview with all 32 NFL teams ahead of the draft.\nWhere: Indianapo
+ lis\, Indiana\nLearn more: https://en.wikipedia.org/w/index.php?search=NFL
+ +Scouting+Combine&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-selection-sunday-20270314@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Selection Sunday
+TRANSP:TRANSPARENT
+LOCATION:Ford Field\, Detroit\, Michigan
+DESCRIPTION:The men's NCAA tournament bracket (March Madness) is revealed: 
+ who's in\, seeds and matchups.\nWhere: Ford Field\, Detroit\, Michigan\nLe
+ arn more: https://en.wikipedia.org/w/index.php?search=Selection+Sunday&go=
+ Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-women-s-final-four-20270402@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Women's Final Four
+TRANSP:TRANSPARENT
+LOCATION:Nationwide Arena\, Columbus\, Ohio
+DESCRIPTION:National semifinals of the NCAA women's basketball tournament.\
+ nWhere: Nationwide Arena\, Columbus\, Ohio\nLearn more: https://en.wikiped
+ ia.org/w/index.php?search=NCAA+women%27s+Final+Four&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-men-s-final-four-20270403@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Men's Final Four
+TRANSP:TRANSPARENT
+LOCATION:Ford Field\, Detroit\, Michigan
+DESCRIPTION:National semifinals of the NCAA men's basketball tournament: th
+ e last four teams play.\nWhere: Ford Field\, Detroit\, Michigan\nLearn mor
+ e: https://en.wikipedia.org/w/index.php?search=NCAA+Final+Four&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-women-s-national-championship-20270404@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Women's National Championship
+TRANSP:TRANSPARENT
+LOCATION:Nationwide Arena\, Columbus\, Ohio
+DESCRIPTION:Title game of the NCAA women's basketball tournament.\nWhere: N
+ ationwide Arena\, Columbus\, Ohio\nLearn more: https://en.wikipedia.org/w/
+ index.php?search=NCAA+women%27s+National+Championship&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-men-s-national-championship-20270405@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Men's National Championship
+TRANSP:TRANSPARENT
+LOCATION:Ford Field\, Detroit\, Michigan
+DESCRIPTION:Title game of the NCAA men's tournament\, traditionally followe
+ d by "One Shining Moment."\nWhere: Ford Field\, Detroit\, Michigan\nLearn 
+ more: https://en.wikipedia.org/w/index.php?search=NCAA+National+Championsh
+ ip&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-nfl-draft-20270429@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270502
+SUMMARY:NFL Draft
+TRANSP:TRANSPARENT
+LOCATION:National Mall\, Washington\, D.C.
+DESCRIPTION:NFL teams pick college players over seven rounds\, with the wor
+ st teams picking first. Round 1 is on the first night\; rounds 2-3 the nex
+ t day\; rounds 4-7 on the last day.\nWhere: National Mall\, Washington\, D
+ .C.\nLearn more: https://en.wikipedia.org/w/index.php?search=NFL+Draft&go=
+ Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-men-s-final-four-20280401@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280401
+DTEND;VALUE=DATE:20280402
+SUMMARY:Men's Final Four
+TRANSP:TRANSPARENT
+LOCATION:Allegiant Stadium\, Las Vegas\, Nevada
+DESCRIPTION:National semifinals of the NCAA men's basketball tournament: th
+ e last four teams play.\nWhere: Allegiant Stadium\, Las Vegas\, Nevada\nLe
+ arn more: https://en.wikipedia.org/w/index.php?search=NCAA+Final+Four&go=G
+ o
+END:VEVENT
+BEGIN:VEVENT
+UID:sports-men-s-national-championship-20280403@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280403
+DTEND;VALUE=DATE:20280404
+SUMMARY:Men's National Championship
+TRANSP:TRANSPARENT
+LOCATION:Allegiant Stadium\, Las Vegas\, Nevada
+DESCRIPTION:Title game of the NCAA men's tournament\, traditionally followe
+ d by "One Shining Moment."\nWhere: Allegiant Stadium\, Las Vegas\, Nevada\
+ nLearn more: https://en.wikipedia.org/w/index.php?search=NCAA+National+Cha
+ mpionship&go=Go
+END:VEVENT
+END:VCALENDAR
