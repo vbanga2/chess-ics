@@ -6,6 +6,56 @@ METHOD:PUBLISH
 X-WR-CALNAME:Big TV Premieres
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-X-WR-CALDESC:Add the TMDB_API_KEY secret on GitHub to turn this calendar on
- .
+BEGIN:VEVENT
+UID:tv-super-wings-season-23-premiere-20261218@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:📺 Super Wings: Season 23 premiere
+TRANSP:TRANSPARENT
+DESCRIPTION:An action-packed preschool series about an adorable jet plane n
+ amed Jett who travels the world delivering packages to children.\nOn iQiyi
+ \, Youku · Animation\, Kids · Season 23\nMore: https://www.themoviedb.or
+ g/tv/71026\nTV data from TMDB.
+URL:https://www.themoviedb.org/tv/71026
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-will-trent-season-5-premiere-20270105@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:📺 Will Trent: Season 5 premiere
+TRANSP:TRANSPARENT
+DESCRIPTION:Special Agent Will Trent was abandoned at birth and endured a h
+ arsh coming-of-age in Atlanta's overwhelmed foster care system.\nOn ABC ·
+  Crime\, Drama\, Comedy · Season 5\nMore: https://www.themoviedb.org/tv/2
+ 08569\nTV data from TMDB.
+URL:https://www.themoviedb.org/tv/208569
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-the-rookie-season-9-premiere-20270106@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:📺 The Rookie: Season 9 premiere
+TRANSP:TRANSPARENT
+DESCRIPTION:Starting over isn't easy\, especially for small-town guy John N
+ olan who\, after a life-altering incident\, is pursuing his dream of being
+  an LAPD officer.\nOn ABC · Crime\, Drama\, Comedy · Season 9\nMore: htt
+ ps://www.themoviedb.org/tv/79744\nTV data from TMDB.
+URL:https://www.themoviedb.org/tv/79744
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-rupaul-s-drag-race-season-19-premiere-20270108@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:📺 RuPaul's Drag Race: Season 19 premiere
+TRANSP:TRANSPARENT
+DESCRIPTION:Join RuPaul\, the world's most famous drag queen\, as the host\
+ , mentor and judge for the ultimate in drag queen competitions.\nOn MTV\, 
+ Logo · Reality · Season 19\nMore: https://www.themoviedb.org/tv/8514\nTV
+  data from TMDB.
+URL:https://www.themoviedb.org/tv/8514
+END:VEVENT
 END:VCALENDAR

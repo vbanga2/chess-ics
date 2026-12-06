@@ -6,6 +6,262 @@ METHOD:PUBLISH
 X-WR-CALNAME:Big Video Game Releases
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-X-WR-CALDESC:Add the TWITCH_CLIENT_ID and TWITCH_CLIENT_SECRET secret on Gi
- tHub to turn this calendar on.
+BEGIN:VEVENT
+UID:games-guns-of-eschaton-20261208@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:🎮 Guns of Eschaton
+TRANSP:TRANSPARENT
+DESCRIPTION:The worlds first soulslike FPS pulls you into an apocalyptic We
+ stern by the legendary Viktor Antonov: a land of dust\, blood\, and horror
+ .\nSeries X|S\, PC\, PS5 · Shooter\, Role-playing (RPG) · by Eschatology
+  Entertainment\nMore: https://www.igdb.com/games/guns-of-eschaton\nGame da
+ ta from IGDB.com.
+URL:https://www.igdb.com/games/guns-of-eschaton
+END:VEVENT
+BEGIN:VEVENT
+UID:games-professor-layton-and-the-new-world-of-steam-20261210@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:🎮 Professor Layton and the New World of Steam
+TRANSP:TRANSPARENT
+DESCRIPTION:Set in America after the end of the Wild West era\, this new ad
+ venture takes place in Steam Bison\, a remarkable town of invention transf
+ ormed by rapid advances in steam technology.\nSwitch 2\, PC\, PS5\, Switch
+  · Puzzle\, Adventure · by LEVEL-5\nMore: https://www.igdb.com/games/pro
+ fessor-layton-and-the-new-world-of-steam\nGame data from IGDB.com.
+URL:https://www.igdb.com/games/professor-layton-and-the-new-world-of-steam
+END:VEVENT
+BEGIN:VEVENT
+UID:games-silver-palace-20261214@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:🎮 Silver Palace
+TRANSP:TRANSPARENT
+DESCRIPTION:Silver Palace is an upcoming open‑world detective action‑ad
+ venture RPG developed by Silver Studio and published by Elementa worldwide
+ .\nAndroid\, PC\, iOS\, PS5 · Role-playing (RPG)\, Adventure\nMore: https
+ ://www.igdb.com/games/silver-palace\nGame data from IGDB.com.
+URL:https://www.igdb.com/games/silver-palace
+END:VEVENT
+BEGIN:VEVENT
+UID:games-armatus-20270107@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:🎮 Armatus
+TRANSP:TRANSPARENT
+DESCRIPTION:ARMATUS is a third-person roguelite shooter set in the demon-in
+ fested ruins of Paris.\nSeries X|S\, Switch 2\, PC\, PS5 · Role-playing (
+ RPG)\, Adventure · by Counterplay Games\nMore: https://www.igdb.com/games
+ /armatus\nGame data from IGDB.com.
+URL:https://www.igdb.com/games/armatus
+END:VEVENT
+BEGIN:VEVENT
+UID:games-ananta-20270115@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🎮 Ananta
+TRANSP:TRANSPARENT
+DESCRIPTION:Take on the role of an elite Agent within the A.C.D.\nAndroid\,
+  PC\, iOS\, PS5 · Role-playing (RPG)\, Adventure · by Naked Rain\nMore: 
+ https://www.igdb.com/games/ananta\nGame data from IGDB.com.
+URL:https://www.igdb.com/games/ananta
+END:VEVENT
+BEGIN:VEVENT
+UID:games-stranger-than-heaven-20270115@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🎮 Stranger Than Heaven
+TRANSP:TRANSPARENT
+DESCRIPTION:Stranger Than Heaven is an upcoming action-adventure game devel
+ oped by Ryu Ga Gotoku Studio and published by Sega.\nSeries X|S\, PC\, PS5
+  · Fighting\, Puzzle\, Role-playing (RPG) · by Ryu Ga Gotoku Studio\nMor
+ e: https://www.igdb.com/games/stranger-than-heaven\nGame data from IGDB.co
+ m.
+URL:https://www.igdb.com/games/stranger-than-heaven
+END:VEVENT
+BEGIN:VEVENT
+UID:games-tankrat-20270115@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🎮 TankRat
+TRANSP:TRANSPARENT
+DESCRIPTION:A dying world\, flesh given way to steel.\nPC\, PS5 · Adventur
+ e · by Alpha Channel\nMore: https://www.igdb.com/games/tankrat\nGame data
+  from IGDB.com.
+URL:https://www.igdb.com/games/tankrat
+END:VEVENT
+BEGIN:VEVENT
+UID:games-metroid-ravenous-20270128@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:🎮 Metroid Ravenous
+TRANSP:TRANSPARENT
+DESCRIPTION:It’s eat or be eaten!\nSwitch 2 · Shooter\, Platform\, Adven
+ ture · by MercurySteam\nMore: https://www.igdb.com/games/metroid-ravenous
+ \nGame data from IGDB.com.
+URL:https://www.igdb.com/games/metroid-ravenous
+END:VEVENT
+BEGIN:VEVENT
+UID:games-until-dawn-2-20270128@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:🎮 Until Dawn 2
+TRANSP:TRANSPARENT
+DESCRIPTION:Ready to die for likes?\nPS5 · Adventure · by Firesprite Ltd\
+ nMore: https://www.igdb.com/games/until-dawn-2\nGame data from IGDB.com.
+URL:https://www.igdb.com/games/until-dawn-2
+END:VEVENT
+BEGIN:VEVENT
+UID:games-warhammer-40-000-dark-heresy-20270128@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:🎮 Warhammer 40\,000: Dark Heresy
+TRANSP:TRANSPARENT
+DESCRIPTION:Become an acolyte of the Inquisition in this grim dark\, party-
+ based\, story-driven cRPG.\nSeries X|S\, PC\, PS5\, Mac · Role-playing (R
+ PG)\, Strategy\, Turn-based strategy (TBS) · by Owlcat Games\nMore: https
+ ://www.igdb.com/games/warhammer-40000-dark-heresy\nGame data from IGDB.com
+ .
+URL:https://www.igdb.com/games/warhammer-40000-dark-heresy
+END:VEVENT
+BEGIN:VEVENT
+UID:games-witchbrook-20270128@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:🎮 Witchbrook
+TRANSP:TRANSPARENT
+DESCRIPTION:Experience the thrills and pitfalls of school-life in Witchbroo
+ k!\nSeries X|S\, Switch 2\, PC\, PS5\, XONE\, Switch · Role-playing (RPG)
+ \, Simulator\, Indie · by Chucklefish Games\nMore: https://www.igdb.com/g
+ ames/witchbrook\nGame data from IGDB.com.
+URL:https://www.igdb.com/games/witchbrook
+END:VEVENT
+BEGIN:VEVENT
+UID:games-metro-2039-20270204@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:🎮 Metro 2039
+TRANSP:TRANSPARENT
+DESCRIPTION:METRO 2039 is the next landmark FPS from acclaimed storytellers
+ \, 4A Games.\nSeries X|S\, PC\, PS5 · Shooter\, Adventure · by 4A Games\
+ nMore: https://www.igdb.com/games/metro-2039\nGame data from IGDB.com.
+URL:https://www.igdb.com/games/metro-2039
+END:VEVENT
+BEGIN:VEVENT
+UID:games-fable-20270223@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:🎮 Fable
+TRANSP:TRANSPARENT
+DESCRIPTION:Become the Hero you want to be in an immersive open-world actio
+ n-RPG where each choice shapes your journey\, reputation is everything\, a
+ nd fairytale endings are never guaranteed.\nSeries X|S\, PC\, PS5 · Role-
+ playing (RPG)\, Adventure · by Playground Games\nMore: https://www.igdb.c
+ om/games/fable--1\nGame data from IGDB.com.
+URL:https://www.igdb.com/games/fable--1
+END:VEVENT
+BEGIN:VEVENT
+UID:games-wo-long-2-wings-of-ember-20270304@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:🎮 Wo Long 2: Wings of Ember
+TRANSP:TRANSPARENT
+DESCRIPTION:Born from war's flames\, a Phoenix ascends.\nSeries X|S\, Switc
+ h 2\, PC\, PS5 · Role-playing (RPG)\, Adventure · by Team NINJA\nMore: h
+ ttps://www.igdb.com/games/wo-long-2-wings-of-ember\nGame data from IGDB.co
+ m.
+URL:https://www.igdb.com/games/wo-long-2-wings-of-ember
+END:VEVENT
+BEGIN:VEVENT
+UID:games-gundam-rogue-orbit-20270305@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:🎮 Gundam Rogue Orbit
+TRANSP:TRANSPARENT
+DESCRIPTION:Become the pilot you were born to be.\nSeries X|S\, PC\, PS5 ·
+  Shooter\, Adventure · by Bandai Namco Studios\nMore: https://www.igdb.co
+ m/games/gundam-rogue-orbit\nGame data from IGDB.com.
+URL:https://www.igdb.com/games/gundam-rogue-orbit
+END:VEVENT
+BEGIN:VEVENT
+UID:games-grave-seasons-20270309@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:🎮 Grave Seasons
+TRANSP:TRANSPARENT
+DESCRIPTION:Grave Seasons is a supernatural murder-mystery farming simulato
+ r.\nSeries X|S\, PC\, PS5\, Switch · Role-playing (RPG)\, Simulator\, Ind
+ ie · by Perfect Garbage\nMore: https://www.igdb.com/games/grave-seasons\n
+ Game data from IGDB.com.
+URL:https://www.igdb.com/games/grave-seasons
+END:VEVENT
+BEGIN:VEVENT
+UID:games-shadow-of-the-road-20270310@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:🎮 Shadow of the Road
+TRANSP:TRANSPARENT
+DESCRIPTION:Shadow of the Road is a story-driven\, turn-based RPG where feu
+ dal Japan meets magic and machine.\nPC · Role-playing (RPG)\, Strategy\, 
+ Turn-based strategy (TBS) · by Another Angle Games\nMore: https://www.igd
+ b.com/games/shadow-of-the-road\nGame data from IGDB.com.
+URL:https://www.igdb.com/games/shadow-of-the-road
+END:VEVENT
+BEGIN:VEVENT
+UID:games-exodus-20270407@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:🎮 Exodus
+TRANSP:TRANSPARENT
+DESCRIPTION:Step forward into Exodus — a cinematic\, single-player action
+  RPG set in a new\, far-future sci-fi universe.\nSeries X|S\, PC\, PS5 · 
+ Role-playing (RPG)\, Adventure · by Archetype Entertainment\nMore: https:
+ //www.igdb.com/games/exodus--5\nGame data from IGDB.com.
+URL:https://www.igdb.com/games/exodus--5
+END:VEVENT
+BEGIN:VEVENT
+UID:games-mariachi-legends-20270427@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:🎮 Mariachi Legends
+TRANSP:TRANSPARENT
+DESCRIPTION:Mariachi Legends is an action-packed mystery Metroidvania game.
+ \nSeries X|S\, PC\, PS5\, Switch · Platform\, Adventure\, Indie · by Hal
+ berd Studios\nMore: https://www.igdb.com/games/mariachi-legends\nGame data
+  from IGDB.com.
+URL:https://www.igdb.com/games/mariachi-legends
+END:VEVENT
+BEGIN:VEVENT
+UID:games-god-of-war-laufey-20270520@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:🎮 God of War Laufey
+TRANSP:TRANSPARENT
+DESCRIPTION:God of War: Laufey is an upcoming action-adventure game develop
+ ed by Santa Monica Studio for PlayStation 5.\nPS5 · Role-playing (RPG)\, 
+ Hack and slash/Beat 'em up\, Adventure · by Santa Monica Studio\nMore: ht
+ tps://www.igdb.com/games/god-of-war-laufey\nGame data from IGDB.com.
+URL:https://www.igdb.com/games/god-of-war-laufey
+END:VEVENT
 END:VCALENDAR
