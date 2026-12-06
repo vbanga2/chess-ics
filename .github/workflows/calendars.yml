@@ -1,0 +1,51 @@
+name: Build holiday calendars
+
+on:
+  schedule:
+    - cron: "41 11 * * 1"   # every Monday (early morning in California)
+  workflow_dispatch:         # adds the "Run workflow" button
+
+permissions:
+  contents: write
+
+concurrency:
+  group: holiday-calendars
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Get the repository files
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install the date libraries
+        run: pip install "holidays>=0.110,<1" "hijridate>=2.6,<3" "lunardate>=0.3,<1" "convertdate>=2.5,<3"
+
+      - name: Build the calendars
+        run: |
+          if [ ! -f build_calendars.py ]; then
+            echo "::error::Can't find build_calendars.py in the top folder of the repository."
+            find . -path ./.git -prune -o -type f -print | sort
+            exit 1
+          fi
+          python build_calendars.py
+
+      - name: Save the calendars to the repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add calendars
+          if git diff --staged --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "Update holiday calendars"
+            git pull --rebase
+            git push
+          fi
