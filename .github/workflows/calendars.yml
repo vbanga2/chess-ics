@@ -1,21 +1,21 @@
-name: Build holiday calendars
+name: Build calendars
 
 on:
   schedule:
-    - cron: "41 11 * * 1"   # every Monday (early morning in California)
+    - cron: "41 11 * * *"   # every day (early morning in California)
   workflow_dispatch:         # adds the "Run workflow" button
 
 permissions:
   contents: write
 
 concurrency:
-  group: holiday-calendars
+  group: calendars
   cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - name: Get the repository files
         uses: actions/checkout@v7
@@ -37,6 +37,20 @@ jobs:
           fi
           python build_calendars.py
 
+      - name: Build sports, elections, releases and local events
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
+          TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+          TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
+          GOOGLE_CIVIC_API_KEY: ${{ secrets.GOOGLE_CIVIC_API_KEY }}
+        run: |
+          if [ ! -f build_more_calendars.py ]; then
+            echo "::error::Can't find build_more_calendars.py in the top folder of the repository."
+            exit 1
+          fi
+          python build_more_calendars.py
+
       - name: Save the calendars to the repository
         run: |
           git config user.name "github-actions[bot]"
@@ -45,7 +59,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "Nothing changed."
           else
-            git commit -m "Update holiday calendars"
+            git commit -m "Update calendars"
             git pull --rebase
             git push
           fi
