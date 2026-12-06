@@ -73,6 +73,25 @@ TITLE_PREFIX = "♟ "  # chess pawn symbol
 CALENDAR_NAME = "Major Chess Events"
 # ===================================================================
 
+# What each event is, shown in its notes.
+ABOUT = {
+    "World Championship": "The World Championship match: the reigning World Champion plays the Candidates "
+                          "winner for the classical world title.",
+    "Candidates Tournament": "Eight top players play each other twice; the winner earns the right to challenge "
+                             "the World Champion.",
+    "FIDE World Cup": "Huge knockout tournament with 200+ players; the top finishers qualify for the Candidates.",
+    "Grand Swiss": "Large open Swiss tournament of top players; the top finishers qualify for the Candidates.",
+    "World Rapid & Blitz": "FIDE's world championships in faster chess (rapid: about 15 minutes per player, "
+                           "blitz: about 3), held each December.",
+    "World Team Rapid & Blitz": "FIDE's world championship for club teams in rapid and blitz chess.",
+    "Tata Steel (Wijk aan Zee)": "Held in Wijk aan Zee, Netherlands since 1938 and often called the "
+                                 "\"Wimbledon of chess\"; the first elite tournament of the year.",
+    "Norway Chess": "Elite invitational in Stavanger, known for an armageddon playoff after every drawn game.",
+    "Sinquefield Cup": "Elite tournament at the Saint Louis Chess Club and a highlight of the Grand Chess Tour.",
+    "Dortmund Chess Days": "Long-running German elite tournament, held since 1973.",
+    "London Chess Classic": "Annual chess festival in London, first held in 2009.",
+}
+
 # How each event above is recognised by its name on Lichess.
 # (include pattern, extra words that rule it out). Not case sensitive.
 RULES = {
@@ -470,10 +489,13 @@ def build_entries(sections):
         location = next((p["location"] for p in parts if p["location"]), "")
         standings = standings_block(parts)
 
+        about = ABOUT.get(wanted(c["group"]) or "", "")
         if True:  # the all-day entry for the whole event
-            lines = []
+            lines = [about] if about else []
             names = [p["section"] for p in parts if p["section"]]
             if names:
+                if lines:
+                    lines.append("")
                 lines.append("Sections: " + ", ".join(names))
             if standings:
                 if lines:
@@ -529,6 +551,8 @@ def build_entries(sections):
             if standings:
                 lines.append("")
                 lines += standings
+            if about:
+                lines += ["", about]
             entries.append({
                 "uid": "chess-%s-%s@chess-ics" % (ev_id, day.strftime("%Y%m%d")),
                 "all_day": False,
@@ -757,7 +781,8 @@ def announcement_entries(announcements, clusters):
         if covered:
             continue  # Lichess has it now, with the full schedule and scores
         who = "FIDE" if a["source"] == "FIDE" else "Wikipedia (based on FIDE's announcement)"
-        lines = [
+        about = ABOUT.get(a["label"], "")
+        lines = ([about, ""] if about else []) + [
             "Dates announced %s: %s %d – %s %d, %d." % (
                 "by FIDE" if a["source"] == "FIDE" else "via " + who,
                 start.strftime("%b"), start.day, end.strftime("%b"), end.day, end.year),
