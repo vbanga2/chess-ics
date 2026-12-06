@@ -1,0 +1,374 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//chess-ics//Observances//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sikh Observances
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sikh-guru-gobind-singh-jayanti-prakash-purab-20250106@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250106
+DTEND;VALUE=DATE:20250107
+SUMMARY:☬ Guru Gobind Singh Jayanti (Prakash Purab)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-ravidas-jayanti-20250212@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250212
+DTEND;VALUE=DATE:20250213
+SUMMARY:☬ Guru Ravidas Jayanti
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-hola-mohalla-20250315@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250315
+DTEND;VALUE=DATE:20250316
+SUMMARY:☬ Hola Mohalla
+TRANSP:TRANSPARENT
+DESCRIPTION:Begins the day after Holi.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-vaisakhi-20250413@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:☬ Vaisakhi
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-bandi-chhor-divas-20251020@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251020
+DTEND;VALUE=DATE:20251021
+SUMMARY:☬ Bandi Chhor Divas
+TRANSP:TRANSPARENT
+DESCRIPTION:Observed on Diwali.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-nanak-jayanti-gurpurab-20251105@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251105
+DTEND;VALUE=DATE:20251106
+SUMMARY:☬ Guru Nanak Jayanti (Gurpurab)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-tegh-bahadur-shaheedi-divas-20251124@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251124
+DTEND;VALUE=DATE:20251125
+SUMMARY:☬ Guru Tegh Bahadur Shaheedi Divas
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-gobind-singh-jayanti-prakash-purab-20251227@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251227
+DTEND;VALUE=DATE:20251228
+SUMMARY:☬ Guru Gobind Singh Jayanti (Prakash Purab)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-ravidas-jayanti-20260201@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+SUMMARY:☬ Guru Ravidas Jayanti
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-hola-mohalla-20260305@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:☬ Hola Mohalla
+TRANSP:TRANSPARENT
+DESCRIPTION:Begins the day after Holi.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-vaisakhi-20260414@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:☬ Vaisakhi
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-bandi-chhor-divas-20261108@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:☬ Bandi Chhor Divas
+TRANSP:TRANSPARENT
+DESCRIPTION:Observed on Diwali.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-nanak-jayanti-gurpurab-20261124@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:☬ Guru Nanak Jayanti (Gurpurab)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-tegh-bahadur-shaheedi-divas-20261124@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:☬ Guru Tegh Bahadur Shaheedi Divas
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-gobind-singh-jayanti-prakash-purab-20270115@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:☬ Guru Gobind Singh Jayanti (Prakash Purab)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-ravidas-jayanti-20270220@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:☬ Guru Ravidas Jayanti
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-hola-mohalla-20270323@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:☬ Hola Mohalla
+TRANSP:TRANSPARENT
+DESCRIPTION:Begins the day after Holi.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-vaisakhi-20270414@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:☬ Vaisakhi
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-bandi-chhor-divas-20271029@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:☬ Bandi Chhor Divas
+TRANSP:TRANSPARENT
+DESCRIPTION:Observed on Diwali.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-nanak-jayanti-gurpurab-20271114@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:☬ Guru Nanak Jayanti (Gurpurab)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-tegh-bahadur-shaheedi-divas-20271124@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:☬ Guru Tegh Bahadur Shaheedi Divas
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-gobind-singh-jayanti-prakash-purab-20280104@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:☬ Guru Gobind Singh Jayanti (Prakash Purab)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-ravidas-jayanti-20280210@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280210
+DTEND;VALUE=DATE:20280211
+SUMMARY:☬ Guru Ravidas Jayanti
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-hola-mohalla-20280312@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280312
+DTEND;VALUE=DATE:20280313
+SUMMARY:☬ Hola Mohalla
+TRANSP:TRANSPARENT
+DESCRIPTION:Begins the day after Holi.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-vaisakhi-20280413@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280413
+DTEND;VALUE=DATE:20280414
+SUMMARY:☬ Vaisakhi
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-bandi-chhor-divas-20281017@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281017
+DTEND;VALUE=DATE:20281018
+SUMMARY:☬ Bandi Chhor Divas
+TRANSP:TRANSPARENT
+DESCRIPTION:Observed on Diwali.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-nanak-jayanti-gurpurab-20281102@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281102
+DTEND;VALUE=DATE:20281103
+SUMMARY:☬ Guru Nanak Jayanti (Gurpurab)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-tegh-bahadur-shaheedi-divas-20281124@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281124
+DTEND;VALUE=DATE:20281125
+SUMMARY:☬ Guru Tegh Bahadur Shaheedi Divas
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-gobind-singh-jayanti-prakash-purab-20290115@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290115
+DTEND;VALUE=DATE:20290116
+SUMMARY:☬ Guru Gobind Singh Jayanti (Prakash Purab)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-ravidas-jayanti-20290130@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290130
+DTEND;VALUE=DATE:20290131
+SUMMARY:☬ Guru Ravidas Jayanti
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-hola-mohalla-20290302@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290302
+DTEND;VALUE=DATE:20290303
+SUMMARY:☬ Hola Mohalla
+TRANSP:TRANSPARENT
+DESCRIPTION:Begins the day after Holi.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-vaisakhi-20290414@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290414
+DTEND;VALUE=DATE:20290415
+SUMMARY:☬ Vaisakhi
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-bandi-chhor-divas-20291105@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291105
+DTEND;VALUE=DATE:20291106
+SUMMARY:☬ Bandi Chhor Divas
+TRANSP:TRANSPARENT
+DESCRIPTION:Observed on Diwali.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-nanak-jayanti-gurpurab-20291121@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291121
+DTEND;VALUE=DATE:20291122
+SUMMARY:☬ Guru Nanak Jayanti (Gurpurab)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-tegh-bahadur-shaheedi-divas-20291124@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291124
+DTEND;VALUE=DATE:20291125
+SUMMARY:☬ Guru Tegh Bahadur Shaheedi Divas
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later. The Nanakshahi calendar used by some gurdwa
+ ras can differ.
+END:VEVENT
+END:VCALENDAR

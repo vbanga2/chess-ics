@@ -1,0 +1,1160 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//chess-ics//Observances//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hindu Festivals
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:hindu-makar-sankranti-20250114@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250114
+DTEND;VALUE=DATE:20250115
+SUMMARY:🕉 Makar Sankranti
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-pongal-20250114@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250114
+DTEND;VALUE=DATE:20250115
+SUMMARY:🕉 Pongal
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-vasant-panchami-20250202@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250202
+DTEND;VALUE=DATE:20250203
+SUMMARY:🕉 Vasant Panchami
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-maha-shivaratri-20250226@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250226
+DTEND;VALUE=DATE:20250227
+SUMMARY:🕉 Maha Shivaratri
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-holika-dahan-20250313@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250313
+DTEND;VALUE=DATE:20250314
+SUMMARY:🕉 Holika Dahan
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-holi-20250314@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250314
+DTEND;VALUE=DATE:20250315
+SUMMARY:🕉 Holi
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-ugadi-gudi-padwa-20250330@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250330
+DTEND;VALUE=DATE:20250331
+SUMMARY:🕉 Ugadi / Gudi Padwa
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-ram-navami-20250406@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250406
+DTEND;VALUE=DATE:20250407
+SUMMARY:🕉 Ram Navami
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-puthandu-tamil-new-year-20250414@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250414
+DTEND;VALUE=DATE:20250415
+SUMMARY:🕉 Puthandu (Tamil New Year)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-vishu-20250414@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250414
+DTEND;VALUE=DATE:20250415
+SUMMARY:🕉 Vishu
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-rath-yatra-20250627@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250627
+DTEND;VALUE=DATE:20250628
+SUMMARY:🕉 Rath Yatra
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-raksha-bandhan-20250809@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250809
+DTEND;VALUE=DATE:20250810
+SUMMARY:🕉 Raksha Bandhan
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-krishna-janmashtami-20250815@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250815
+DTEND;VALUE=DATE:20250816
+SUMMARY:🕉 Krishna Janmashtami
+TRANSP:TRANSPARENT
+DESCRIPTION:Vaishnava communities (such as ISKCON) observe it on August 16.
+  Date from India's official holiday list\; some communities observe it a d
+ ay earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-ganesh-chaturthi-20250827@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:🕉 Ganesh Chaturthi
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-onam-20250905@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250905
+DTEND;VALUE=DATE:20250906
+SUMMARY:🕉 Onam
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-durga-ashtami-20250930@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250930
+DTEND;VALUE=DATE:20251001
+SUMMARY:🕉 Durga Ashtami
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-dussehra-vijayadashami-20251002@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251002
+DTEND;VALUE=DATE:20251003
+SUMMARY:🕉 Dussehra (Vijayadashami)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-karwa-chauth-20251010@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251010
+DTEND;VALUE=DATE:20251011
+SUMMARY:🕉 Karwa Chauth
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-diwali-20251020@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251020
+DTEND;VALUE=DATE:20251021
+SUMMARY:🕉 Diwali
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-naraka-chaturdashi-choti-diwali-20251020@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251020
+DTEND;VALUE=DATE:20251021
+SUMMARY:🕉 Naraka Chaturdashi (Choti Diwali)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-govardhan-puja-20251022@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251022
+DTEND;VALUE=DATE:20251023
+SUMMARY:🕉 Govardhan Puja
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-bhai-dooj-20251023@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251023
+DTEND;VALUE=DATE:20251024
+SUMMARY:🕉 Bhai Dooj
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-chhath-puja-20251028@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY:🕉 Chhath Puja
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-makar-sankranti-20260114@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260114
+DTEND;VALUE=DATE:20260115
+SUMMARY:🕉 Makar Sankranti
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-pongal-20260114@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260114
+DTEND;VALUE=DATE:20260115
+SUMMARY:🕉 Pongal
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-vasant-panchami-20260123@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260123
+DTEND;VALUE=DATE:20260124
+SUMMARY:🕉 Vasant Panchami
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-maha-shivaratri-20260215@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260215
+DTEND;VALUE=DATE:20260216
+SUMMARY:🕉 Maha Shivaratri
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-holika-dahan-20260303@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:🕉 Holika Dahan
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-holi-20260304@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:🕉 Holi
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-ugadi-gudi-padwa-20260319@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260319
+DTEND;VALUE=DATE:20260320
+SUMMARY:🕉 Ugadi / Gudi Padwa
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-ram-navami-20260326@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:🕉 Ram Navami
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-puthandu-tamil-new-year-20260414@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:🕉 Puthandu (Tamil New Year)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-vishu-20260415@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:🕉 Vishu
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-rath-yatra-20260716@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260717
+SUMMARY:🕉 Rath Yatra
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-onam-20260826@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:🕉 Onam
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-raksha-bandhan-20260828@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:🕉 Raksha Bandhan
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-krishna-janmashtami-20260904@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:🕉 Krishna Janmashtami
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-ganesh-chaturthi-20260914@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:🕉 Ganesh Chaturthi
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-durga-ashtami-20261019@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:🕉 Durga Ashtami
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-dussehra-vijayadashami-20261020@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:🕉 Dussehra (Vijayadashami)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-karwa-chauth-20261029@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:🕉 Karwa Chauth
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-diwali-20261108@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:🕉 Diwali
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-naraka-chaturdashi-choti-diwali-20261108@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:🕉 Naraka Chaturdashi (Choti Diwali)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-govardhan-puja-20261110@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:🕉 Govardhan Puja
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-bhai-dooj-20261111@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:🕉 Bhai Dooj
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-chhath-puja-20261115@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:🕉 Chhath Puja
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-makar-sankranti-20270115@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🕉 Makar Sankranti
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-pongal-20270115@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🕉 Pongal
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-vasant-panchami-20270211@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:🕉 Vasant Panchami
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-maha-shivaratri-20270306@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:🕉 Maha Shivaratri
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-holika-dahan-20270321@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:🕉 Holika Dahan
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-holi-20270322@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:🕉 Holi
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-ugadi-gudi-padwa-20270407@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:🕉 Ugadi / Gudi Padwa
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-puthandu-tamil-new-year-20270414@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:🕉 Puthandu (Tamil New Year)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-ram-navami-20270415@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:🕉 Ram Navami
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-vishu-20270415@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:🕉 Vishu
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-rath-yatra-20270705@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:🕉 Rath Yatra
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-raksha-bandhan-20270817@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:🕉 Raksha Bandhan
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-krishna-janmashtami-20270825@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:🕉 Krishna Janmashtami
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-ganesh-chaturthi-20270904@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:🕉 Ganesh Chaturthi
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-onam-20270912@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:🕉 Onam
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-durga-ashtami-20271007@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:🕉 Durga Ashtami
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-dussehra-vijayadashami-20271009@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:🕉 Dussehra (Vijayadashami)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-karwa-chauth-20271018@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:🕉 Karwa Chauth
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-naraka-chaturdashi-choti-diwali-20271028@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:🕉 Naraka Chaturdashi (Choti Diwali)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-diwali-20271029@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:🕉 Diwali
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-govardhan-puja-20271030@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:🕉 Govardhan Puja
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-bhai-dooj-20271031@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:🕉 Bhai Dooj
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-chhath-puja-20271104@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:🕉 Chhath Puja
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-makar-sankranti-20280115@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280115
+DTEND;VALUE=DATE:20280116
+SUMMARY:🕉 Makar Sankranti
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-pongal-20280115@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280115
+DTEND;VALUE=DATE:20280116
+SUMMARY:🕉 Pongal
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-vasant-panchami-20280131@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280131
+DTEND;VALUE=DATE:20280201
+SUMMARY:🕉 Vasant Panchami
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-maha-shivaratri-20280223@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280223
+DTEND;VALUE=DATE:20280224
+SUMMARY:🕉 Maha Shivaratri
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-holika-dahan-20280310@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280310
+DTEND;VALUE=DATE:20280311
+SUMMARY:🕉 Holika Dahan
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-holi-20280311@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280311
+DTEND;VALUE=DATE:20280312
+SUMMARY:🕉 Holi
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-ugadi-gudi-padwa-20280327@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280327
+DTEND;VALUE=DATE:20280328
+SUMMARY:🕉 Ugadi / Gudi Padwa
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-ram-navami-20280403@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280403
+DTEND;VALUE=DATE:20280404
+SUMMARY:🕉 Ram Navami
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-puthandu-tamil-new-year-20280414@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:🕉 Puthandu (Tamil New Year)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-vishu-20280414@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:🕉 Vishu
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-rath-yatra-20280624@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280624
+DTEND;VALUE=DATE:20280625
+SUMMARY:🕉 Rath Yatra
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-raksha-bandhan-20280805@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280805
+DTEND;VALUE=DATE:20280806
+SUMMARY:🕉 Raksha Bandhan
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-krishna-janmashtami-20280813@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280813
+DTEND;VALUE=DATE:20280814
+SUMMARY:🕉 Krishna Janmashtami
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-ganesh-chaturthi-20280823@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280823
+DTEND;VALUE=DATE:20280824
+SUMMARY:🕉 Ganesh Chaturthi
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-onam-20280901@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280901
+DTEND;VALUE=DATE:20280902
+SUMMARY:🕉 Onam
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-durga-ashtami-20280926@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280926
+DTEND;VALUE=DATE:20280927
+SUMMARY:🕉 Durga Ashtami
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-dussehra-vijayadashami-20280927@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280927
+DTEND;VALUE=DATE:20280928
+SUMMARY:🕉 Dussehra (Vijayadashami)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-karwa-chauth-20281007@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281007
+DTEND;VALUE=DATE:20281008
+SUMMARY:🕉 Karwa Chauth
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-diwali-20281017@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281017
+DTEND;VALUE=DATE:20281018
+SUMMARY:🕉 Diwali
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-naraka-chaturdashi-choti-diwali-20281017@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281017
+DTEND;VALUE=DATE:20281018
+SUMMARY:🕉 Naraka Chaturdashi (Choti Diwali)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-govardhan-puja-20281018@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281018
+DTEND;VALUE=DATE:20281019
+SUMMARY:🕉 Govardhan Puja
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-bhai-dooj-20281019@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281019
+DTEND;VALUE=DATE:20281020
+SUMMARY:🕉 Bhai Dooj
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-chhath-puja-20281023@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281023
+DTEND;VALUE=DATE:20281024
+SUMMARY:🕉 Chhath Puja
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-makar-sankranti-20290114@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290114
+DTEND;VALUE=DATE:20290115
+SUMMARY:🕉 Makar Sankranti
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-pongal-20290114@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290114
+DTEND;VALUE=DATE:20290115
+SUMMARY:🕉 Pongal
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-vasant-panchami-20290119@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290119
+DTEND;VALUE=DATE:20290120
+SUMMARY:🕉 Vasant Panchami
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-maha-shivaratri-20290211@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290211
+DTEND;VALUE=DATE:20290212
+SUMMARY:🕉 Maha Shivaratri
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-holika-dahan-20290228@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290228
+DTEND;VALUE=DATE:20290301
+SUMMARY:🕉 Holika Dahan
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-holi-20290301@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290301
+DTEND;VALUE=DATE:20290302
+SUMMARY:🕉 Holi
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-puthandu-tamil-new-year-20290414@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290414
+DTEND;VALUE=DATE:20290415
+SUMMARY:🕉 Puthandu (Tamil New Year)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-ugadi-gudi-padwa-20290414@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290414
+DTEND;VALUE=DATE:20290415
+SUMMARY:🕉 Ugadi / Gudi Padwa
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-vishu-20290414@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290414
+DTEND;VALUE=DATE:20290415
+SUMMARY:🕉 Vishu
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-ram-navami-20290422@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290422
+DTEND;VALUE=DATE:20290423
+SUMMARY:🕉 Ram Navami
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-rath-yatra-20290713@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290713
+DTEND;VALUE=DATE:20290714
+SUMMARY:🕉 Rath Yatra
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-onam-20290822@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290822
+DTEND;VALUE=DATE:20290823
+SUMMARY:🕉 Onam
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-raksha-bandhan-20290823@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290823
+DTEND;VALUE=DATE:20290824
+SUMMARY:🕉 Raksha Bandhan
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-krishna-janmashtami-20290901@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290901
+DTEND;VALUE=DATE:20290902
+SUMMARY:🕉 Krishna Janmashtami
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-ganesh-chaturthi-20290911@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290911
+DTEND;VALUE=DATE:20290912
+SUMMARY:🕉 Ganesh Chaturthi
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-durga-ashtami-20291014@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291014
+DTEND;VALUE=DATE:20291015
+SUMMARY:🕉 Durga Ashtami
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-dussehra-vijayadashami-20291016@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291016
+DTEND;VALUE=DATE:20291017
+SUMMARY:🕉 Dussehra (Vijayadashami)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-karwa-chauth-20291026@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291026
+DTEND;VALUE=DATE:20291027
+SUMMARY:🕉 Karwa Chauth
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-diwali-20291105@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291105
+DTEND;VALUE=DATE:20291106
+SUMMARY:🕉 Diwali
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-naraka-chaturdashi-choti-diwali-20291105@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291105
+DTEND;VALUE=DATE:20291106
+SUMMARY:🕉 Naraka Chaturdashi (Choti Diwali)
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-govardhan-puja-20291106@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291106
+DTEND;VALUE=DATE:20291107
+SUMMARY:🕉 Govardhan Puja
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-bhai-dooj-20291107@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291107
+DTEND;VALUE=DATE:20291108
+SUMMARY:🕉 Bhai Dooj
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+BEGIN:VEVENT
+UID:hindu-chhath-puja-20291111@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291111
+DTEND;VALUE=DATE:20291112
+SUMMARY:🕉 Chhath Puja
+TRANSP:TRANSPARENT
+DESCRIPTION:Date from India's official holiday list\; some communities obse
+ rve it a day earlier or later.
+END:VEVENT
+END:VCALENDAR
