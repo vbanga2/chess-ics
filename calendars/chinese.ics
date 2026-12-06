@@ -13,6 +13,10 @@ DTSTART;VALUE=DATE:20250128
 DTEND;VALUE=DATE:20250129
 SUMMARY:🏮 Chinese New Year's Eve
 TRANSP:TRANSPARENT
+DESCRIPTION:Families gather for the year's most important meal\, the reunio
+ n dinner\; red envelopes are given and many stay up to welcome the new yea
+ r.\nLearn more: https://en.wikipedia.org/w/index.php?search=Chinese+New+Ye
+ ar%27s+Eve&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-lunar-new-year-year-of-the-snake-20250129@chess-ics
@@ -21,6 +25,10 @@ DTSTART;VALUE=DATE:20250129
 DTEND;VALUE=DATE:20250130
 SUMMARY:🏮 Lunar New Year (Year of the Snake)
 TRANSP:TRANSPARENT
+DESCRIPTION:Biggest festival in Chinese and many Asian cultures. Celebrated
+  with family visits\, red envelopes of money\, lion and dragon dances\, fi
+ recrackers and lucky foods like dumplings.\nLearn more: https://en.wikiped
+ ia.org/w/index.php?search=Chinese+New+Year&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-lantern-festival-20250212@chess-ics
@@ -29,6 +37,10 @@ DTSTART;VALUE=DATE:20250212
 DTEND;VALUE=DATE:20250213
 SUMMARY:🏮 Lantern Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:15th day of the new year\, closing the New Year season. People 
+ admire lanterns\, solve lantern riddles and eat sweet rice balls (tangyuan
+ ).\nLearn more: https://en.wikipedia.org/w/index.php?search=Lantern+Festiv
+ al&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-qingming-festival-tomb-sweeping-day-20250404@chess-ics
@@ -37,6 +49,9 @@ DTSTART;VALUE=DATE:20250404
 DTEND;VALUE=DATE:20250405
 SUMMARY:🏮 Qingming Festival (Tomb-Sweeping Day)
 TRANSP:TRANSPARENT
+DESCRIPTION:Families clean ancestors' graves\, offer food and incense\, and
+  enjoy spring outings.\nLearn more: https://en.wikipedia.org/w/index.php?s
+ earch=Qingming+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-dragon-boat-festival-20250531@chess-ics
@@ -45,6 +60,9 @@ DTSTART;VALUE=DATE:20250531
 DTEND;VALUE=DATE:20250601
 SUMMARY:🏮 Dragon Boat Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Honors the poet Qu Yuan. Known for dragon-boat races and zongzi
+ \, sticky rice wrapped in bamboo leaves.\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Dragon+Boat+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-qixi-festival-20250829@chess-ics
@@ -53,6 +71,9 @@ DTSTART;VALUE=DATE:20250829
 DTEND;VALUE=DATE:20250830
 SUMMARY:🏮 Qixi Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Chinese Valentine's Day\, from the legend of a cowherd and a we
+ aver girl who meet once a year on a bridge of magpies.\nLearn more: https:
+ //en.wikipedia.org/w/index.php?search=Qixi+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-ghost-festival-20250906@chess-ics
@@ -61,6 +82,10 @@ DTSTART;VALUE=DATE:20250906
 DTEND;VALUE=DATE:20250907
 SUMMARY:🏮 Ghost Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Peak of the Ghost Month\, when spirits are believed to visit. P
+ eople offer food\, burn incense and paper offerings\, and float lanterns o
+ n water.\nLearn more: https://en.wikipedia.org/w/index.php?search=Ghost+Fe
+ stival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-mid-autumn-festival-20251006@chess-ics
@@ -69,6 +94,9 @@ DTSTART;VALUE=DATE:20251006
 DTEND;VALUE=DATE:20251007
 SUMMARY:🏮 Mid-Autumn Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Harvest festival under the year's brightest full moon. Families
+  gather to admire the moon\, carry lanterns and share mooncakes.\nLearn mo
+ re: https://en.wikipedia.org/w/index.php?search=Mid-Autumn+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-double-ninth-festival-20251029@chess-ics
@@ -77,6 +105,9 @@ DTSTART;VALUE=DATE:20251029
 DTEND;VALUE=DATE:20251030
 SUMMARY:🏮 Double Ninth Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Day for honoring elders and warding off bad luck. People climb 
+ hills\, drink chrysanthemum wine and eat chongyang cake.\nLearn more: http
+ s://en.wikipedia.org/w/index.php?search=Double+Ninth+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-chinese-new-year-s-eve-20260216@chess-ics
@@ -85,6 +116,10 @@ DTSTART;VALUE=DATE:20260216
 DTEND;VALUE=DATE:20260217
 SUMMARY:🏮 Chinese New Year's Eve
 TRANSP:TRANSPARENT
+DESCRIPTION:Families gather for the year's most important meal\, the reunio
+ n dinner\; red envelopes are given and many stay up to welcome the new yea
+ r.\nLearn more: https://en.wikipedia.org/w/index.php?search=Chinese+New+Ye
+ ar%27s+Eve&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-lunar-new-year-year-of-the-horse-20260217@chess-ics
@@ -93,6 +128,10 @@ DTSTART;VALUE=DATE:20260217
 DTEND;VALUE=DATE:20260218
 SUMMARY:🏮 Lunar New Year (Year of the Horse)
 TRANSP:TRANSPARENT
+DESCRIPTION:Biggest festival in Chinese and many Asian cultures. Celebrated
+  with family visits\, red envelopes of money\, lion and dragon dances\, fi
+ recrackers and lucky foods like dumplings.\nLearn more: https://en.wikiped
+ ia.org/w/index.php?search=Chinese+New+Year&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-lantern-festival-20260303@chess-ics
@@ -101,6 +140,10 @@ DTSTART;VALUE=DATE:20260303
 DTEND;VALUE=DATE:20260304
 SUMMARY:🏮 Lantern Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:15th day of the new year\, closing the New Year season. People 
+ admire lanterns\, solve lantern riddles and eat sweet rice balls (tangyuan
+ ).\nLearn more: https://en.wikipedia.org/w/index.php?search=Lantern+Festiv
+ al&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-qingming-festival-tomb-sweeping-day-20260405@chess-ics
@@ -109,6 +152,9 @@ DTSTART;VALUE=DATE:20260405
 DTEND;VALUE=DATE:20260406
 SUMMARY:🏮 Qingming Festival (Tomb-Sweeping Day)
 TRANSP:TRANSPARENT
+DESCRIPTION:Families clean ancestors' graves\, offer food and incense\, and
+  enjoy spring outings.\nLearn more: https://en.wikipedia.org/w/index.php?s
+ earch=Qingming+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-dragon-boat-festival-20260619@chess-ics
@@ -117,6 +163,9 @@ DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:🏮 Dragon Boat Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Honors the poet Qu Yuan. Known for dragon-boat races and zongzi
+ \, sticky rice wrapped in bamboo leaves.\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Dragon+Boat+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-qixi-festival-20260819@chess-ics
@@ -125,6 +174,9 @@ DTSTART;VALUE=DATE:20260819
 DTEND;VALUE=DATE:20260820
 SUMMARY:🏮 Qixi Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Chinese Valentine's Day\, from the legend of a cowherd and a we
+ aver girl who meet once a year on a bridge of magpies.\nLearn more: https:
+ //en.wikipedia.org/w/index.php?search=Qixi+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-ghost-festival-20260827@chess-ics
@@ -133,6 +185,10 @@ DTSTART;VALUE=DATE:20260827
 DTEND;VALUE=DATE:20260828
 SUMMARY:🏮 Ghost Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Peak of the Ghost Month\, when spirits are believed to visit. P
+ eople offer food\, burn incense and paper offerings\, and float lanterns o
+ n water.\nLearn more: https://en.wikipedia.org/w/index.php?search=Ghost+Fe
+ stival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-mid-autumn-festival-20260925@chess-ics
@@ -141,6 +197,9 @@ DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
 SUMMARY:🏮 Mid-Autumn Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Harvest festival under the year's brightest full moon. Families
+  gather to admire the moon\, carry lanterns and share mooncakes.\nLearn mo
+ re: https://en.wikipedia.org/w/index.php?search=Mid-Autumn+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-double-ninth-festival-20261018@chess-ics
@@ -149,6 +208,9 @@ DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:🏮 Double Ninth Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Day for honoring elders and warding off bad luck. People climb 
+ hills\, drink chrysanthemum wine and eat chongyang cake.\nLearn more: http
+ s://en.wikipedia.org/w/index.php?search=Double+Ninth+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-chinese-new-year-s-eve-20270205@chess-ics
@@ -157,6 +219,10 @@ DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:🏮 Chinese New Year's Eve
 TRANSP:TRANSPARENT
+DESCRIPTION:Families gather for the year's most important meal\, the reunio
+ n dinner\; red envelopes are given and many stay up to welcome the new yea
+ r.\nLearn more: https://en.wikipedia.org/w/index.php?search=Chinese+New+Ye
+ ar%27s+Eve&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-lunar-new-year-year-of-the-goat-20270206@chess-ics
@@ -165,6 +231,10 @@ DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:🏮 Lunar New Year (Year of the Goat)
 TRANSP:TRANSPARENT
+DESCRIPTION:Biggest festival in Chinese and many Asian cultures. Celebrated
+  with family visits\, red envelopes of money\, lion and dragon dances\, fi
+ recrackers and lucky foods like dumplings.\nLearn more: https://en.wikiped
+ ia.org/w/index.php?search=Chinese+New+Year&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-lantern-festival-20270220@chess-ics
@@ -173,6 +243,10 @@ DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:🏮 Lantern Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:15th day of the new year\, closing the New Year season. People 
+ admire lanterns\, solve lantern riddles and eat sweet rice balls (tangyuan
+ ).\nLearn more: https://en.wikipedia.org/w/index.php?search=Lantern+Festiv
+ al&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-qingming-festival-tomb-sweeping-day-20270405@chess-ics
@@ -181,6 +255,9 @@ DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:🏮 Qingming Festival (Tomb-Sweeping Day)
 TRANSP:TRANSPARENT
+DESCRIPTION:Families clean ancestors' graves\, offer food and incense\, and
+  enjoy spring outings.\nLearn more: https://en.wikipedia.org/w/index.php?s
+ earch=Qingming+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-dragon-boat-festival-20270609@chess-ics
@@ -189,6 +266,9 @@ DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:🏮 Dragon Boat Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Honors the poet Qu Yuan. Known for dragon-boat races and zongzi
+ \, sticky rice wrapped in bamboo leaves.\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Dragon+Boat+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-qixi-festival-20270808@chess-ics
@@ -197,6 +277,9 @@ DTSTART;VALUE=DATE:20270808
 DTEND;VALUE=DATE:20270809
 SUMMARY:🏮 Qixi Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Chinese Valentine's Day\, from the legend of a cowherd and a we
+ aver girl who meet once a year on a bridge of magpies.\nLearn more: https:
+ //en.wikipedia.org/w/index.php?search=Qixi+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-ghost-festival-20270816@chess-ics
@@ -205,6 +288,10 @@ DTSTART;VALUE=DATE:20270816
 DTEND;VALUE=DATE:20270817
 SUMMARY:🏮 Ghost Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Peak of the Ghost Month\, when spirits are believed to visit. P
+ eople offer food\, burn incense and paper offerings\, and float lanterns o
+ n water.\nLearn more: https://en.wikipedia.org/w/index.php?search=Ghost+Fe
+ stival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-mid-autumn-festival-20270915@chess-ics
@@ -213,6 +300,9 @@ DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:🏮 Mid-Autumn Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Harvest festival under the year's brightest full moon. Families
+  gather to admire the moon\, carry lanterns and share mooncakes.\nLearn mo
+ re: https://en.wikipedia.org/w/index.php?search=Mid-Autumn+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-double-ninth-festival-20271008@chess-ics
@@ -221,6 +311,9 @@ DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271009
 SUMMARY:🏮 Double Ninth Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Day for honoring elders and warding off bad luck. People climb 
+ hills\, drink chrysanthemum wine and eat chongyang cake.\nLearn more: http
+ s://en.wikipedia.org/w/index.php?search=Double+Ninth+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-chinese-new-year-s-eve-20280125@chess-ics
@@ -229,6 +322,10 @@ DTSTART;VALUE=DATE:20280125
 DTEND;VALUE=DATE:20280126
 SUMMARY:🏮 Chinese New Year's Eve
 TRANSP:TRANSPARENT
+DESCRIPTION:Families gather for the year's most important meal\, the reunio
+ n dinner\; red envelopes are given and many stay up to welcome the new yea
+ r.\nLearn more: https://en.wikipedia.org/w/index.php?search=Chinese+New+Ye
+ ar%27s+Eve&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-lunar-new-year-year-of-the-monkey-20280126@chess-ics
@@ -237,6 +334,10 @@ DTSTART;VALUE=DATE:20280126
 DTEND;VALUE=DATE:20280127
 SUMMARY:🏮 Lunar New Year (Year of the Monkey)
 TRANSP:TRANSPARENT
+DESCRIPTION:Biggest festival in Chinese and many Asian cultures. Celebrated
+  with family visits\, red envelopes of money\, lion and dragon dances\, fi
+ recrackers and lucky foods like dumplings.\nLearn more: https://en.wikiped
+ ia.org/w/index.php?search=Chinese+New+Year&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-lantern-festival-20280209@chess-ics
@@ -245,6 +346,10 @@ DTSTART;VALUE=DATE:20280209
 DTEND;VALUE=DATE:20280210
 SUMMARY:🏮 Lantern Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:15th day of the new year\, closing the New Year season. People 
+ admire lanterns\, solve lantern riddles and eat sweet rice balls (tangyuan
+ ).\nLearn more: https://en.wikipedia.org/w/index.php?search=Lantern+Festiv
+ al&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-qingming-festival-tomb-sweeping-day-20280404@chess-ics
@@ -253,6 +358,9 @@ DTSTART;VALUE=DATE:20280404
 DTEND;VALUE=DATE:20280405
 SUMMARY:🏮 Qingming Festival (Tomb-Sweeping Day)
 TRANSP:TRANSPARENT
+DESCRIPTION:Families clean ancestors' graves\, offer food and incense\, and
+  enjoy spring outings.\nLearn more: https://en.wikipedia.org/w/index.php?s
+ earch=Qingming+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-dragon-boat-festival-20280528@chess-ics
@@ -261,6 +369,9 @@ DTSTART;VALUE=DATE:20280528
 DTEND;VALUE=DATE:20280529
 SUMMARY:🏮 Dragon Boat Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Honors the poet Qu Yuan. Known for dragon-boat races and zongzi
+ \, sticky rice wrapped in bamboo leaves.\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Dragon+Boat+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-qixi-festival-20280826@chess-ics
@@ -269,6 +380,9 @@ DTSTART;VALUE=DATE:20280826
 DTEND;VALUE=DATE:20280827
 SUMMARY:🏮 Qixi Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Chinese Valentine's Day\, from the legend of a cowherd and a we
+ aver girl who meet once a year on a bridge of magpies.\nLearn more: https:
+ //en.wikipedia.org/w/index.php?search=Qixi+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-ghost-festival-20280903@chess-ics
@@ -277,6 +391,10 @@ DTSTART;VALUE=DATE:20280903
 DTEND;VALUE=DATE:20280904
 SUMMARY:🏮 Ghost Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Peak of the Ghost Month\, when spirits are believed to visit. P
+ eople offer food\, burn incense and paper offerings\, and float lanterns o
+ n water.\nLearn more: https://en.wikipedia.org/w/index.php?search=Ghost+Fe
+ stival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-mid-autumn-festival-20281003@chess-ics
@@ -285,6 +403,9 @@ DTSTART;VALUE=DATE:20281003
 DTEND;VALUE=DATE:20281004
 SUMMARY:🏮 Mid-Autumn Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Harvest festival under the year's brightest full moon. Families
+  gather to admire the moon\, carry lanterns and share mooncakes.\nLearn mo
+ re: https://en.wikipedia.org/w/index.php?search=Mid-Autumn+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-double-ninth-festival-20281026@chess-ics
@@ -293,6 +414,9 @@ DTSTART;VALUE=DATE:20281026
 DTEND;VALUE=DATE:20281027
 SUMMARY:🏮 Double Ninth Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Day for honoring elders and warding off bad luck. People climb 
+ hills\, drink chrysanthemum wine and eat chongyang cake.\nLearn more: http
+ s://en.wikipedia.org/w/index.php?search=Double+Ninth+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-chinese-new-year-s-eve-20290212@chess-ics
@@ -301,6 +425,10 @@ DTSTART;VALUE=DATE:20290212
 DTEND;VALUE=DATE:20290213
 SUMMARY:🏮 Chinese New Year's Eve
 TRANSP:TRANSPARENT
+DESCRIPTION:Families gather for the year's most important meal\, the reunio
+ n dinner\; red envelopes are given and many stay up to welcome the new yea
+ r.\nLearn more: https://en.wikipedia.org/w/index.php?search=Chinese+New+Ye
+ ar%27s+Eve&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-lunar-new-year-year-of-the-rooster-20290213@chess-ics
@@ -309,6 +437,10 @@ DTSTART;VALUE=DATE:20290213
 DTEND;VALUE=DATE:20290214
 SUMMARY:🏮 Lunar New Year (Year of the Rooster)
 TRANSP:TRANSPARENT
+DESCRIPTION:Biggest festival in Chinese and many Asian cultures. Celebrated
+  with family visits\, red envelopes of money\, lion and dragon dances\, fi
+ recrackers and lucky foods like dumplings.\nLearn more: https://en.wikiped
+ ia.org/w/index.php?search=Chinese+New+Year&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-lantern-festival-20290227@chess-ics
@@ -317,6 +449,10 @@ DTSTART;VALUE=DATE:20290227
 DTEND;VALUE=DATE:20290228
 SUMMARY:🏮 Lantern Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:15th day of the new year\, closing the New Year season. People 
+ admire lanterns\, solve lantern riddles and eat sweet rice balls (tangyuan
+ ).\nLearn more: https://en.wikipedia.org/w/index.php?search=Lantern+Festiv
+ al&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-qingming-festival-tomb-sweeping-day-20290404@chess-ics
@@ -325,6 +461,9 @@ DTSTART;VALUE=DATE:20290404
 DTEND;VALUE=DATE:20290405
 SUMMARY:🏮 Qingming Festival (Tomb-Sweeping Day)
 TRANSP:TRANSPARENT
+DESCRIPTION:Families clean ancestors' graves\, offer food and incense\, and
+  enjoy spring outings.\nLearn more: https://en.wikipedia.org/w/index.php?s
+ earch=Qingming+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-dragon-boat-festival-20290616@chess-ics
@@ -333,6 +472,9 @@ DTSTART;VALUE=DATE:20290616
 DTEND;VALUE=DATE:20290617
 SUMMARY:🏮 Dragon Boat Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Honors the poet Qu Yuan. Known for dragon-boat races and zongzi
+ \, sticky rice wrapped in bamboo leaves.\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Dragon+Boat+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-qixi-festival-20290816@chess-ics
@@ -341,6 +483,9 @@ DTSTART;VALUE=DATE:20290816
 DTEND;VALUE=DATE:20290817
 SUMMARY:🏮 Qixi Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Chinese Valentine's Day\, from the legend of a cowherd and a we
+ aver girl who meet once a year on a bridge of magpies.\nLearn more: https:
+ //en.wikipedia.org/w/index.php?search=Qixi+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-ghost-festival-20290824@chess-ics
@@ -349,6 +494,10 @@ DTSTART;VALUE=DATE:20290824
 DTEND;VALUE=DATE:20290825
 SUMMARY:🏮 Ghost Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Peak of the Ghost Month\, when spirits are believed to visit. P
+ eople offer food\, burn incense and paper offerings\, and float lanterns o
+ n water.\nLearn more: https://en.wikipedia.org/w/index.php?search=Ghost+Fe
+ stival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-mid-autumn-festival-20290922@chess-ics
@@ -357,6 +506,9 @@ DTSTART;VALUE=DATE:20290922
 DTEND;VALUE=DATE:20290923
 SUMMARY:🏮 Mid-Autumn Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Harvest festival under the year's brightest full moon. Families
+  gather to admire the moon\, carry lanterns and share mooncakes.\nLearn mo
+ re: https://en.wikipedia.org/w/index.php?search=Mid-Autumn+Festival&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:chinese-double-ninth-festival-20291016@chess-ics
@@ -365,5 +517,8 @@ DTSTART;VALUE=DATE:20291016
 DTEND;VALUE=DATE:20291017
 SUMMARY:🏮 Double Ninth Festival
 TRANSP:TRANSPARENT
+DESCRIPTION:Day for honoring elders and warding off bad luck. People climb 
+ hills\, drink chrysanthemum wine and eat chongyang cake.\nLearn more: http
+ s://en.wikipedia.org/w/index.php?search=Double+Ninth+Festival&go=Go
 END:VEVENT
 END:VCALENDAR

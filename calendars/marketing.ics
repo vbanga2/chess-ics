@@ -13,6 +13,9 @@ DTSTART;VALUE=DATE:20250113
 DTEND;VALUE=DATE:20250114
 SUMMARY:📣 National Sticker Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates stickers on the birthday of R. Stanton Avery\, inven
+ tor of the self-adhesive label.\nLearn more: https://en.wikipedia.org/w/in
+ dex.php?search=National+Sticker+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-groundhog-day-20250202@chess-ics
@@ -21,6 +24,9 @@ DTSTART;VALUE=DATE:20250202
 DTEND;VALUE=DATE:20250203
 SUMMARY:📣 Groundhog Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Folk tradition in Punxsutawney\, Pennsylvania: if the groundhog
+  Phil sees his shadow\, six more weeks of winter are predicted.\nLearn mor
+ e: https://en.wikipedia.org/w/index.php?search=Groundhog+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-pizza-day-20250209@chess-ics
@@ -29,6 +35,8 @@ DTSTART;VALUE=DATE:20250209
 DTEND;VALUE=DATE:20250210
 SUMMARY:📣 National Pizza Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for pizza\; many pizzerias run deals.\nLearn more: https:
+ //en.wikipedia.org/w/index.php?search=National+Pizza+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-galentine-s-day-20250213@chess-ics
@@ -37,6 +45,9 @@ DTSTART;VALUE=DATE:20250213
 DTEND;VALUE=DATE:20250214
 SUMMARY:📣 Galentine's Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates female friendship the day before Valentine's Day\, p
+ opularized by the TV show Parks and Recreation in 2010.\nLearn more: https
+ ://en.wikipedia.org/w/index.php?search=Galentine%27s+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-margarita-day-20250222@chess-ics
@@ -45,6 +56,9 @@ DTSTART;VALUE=DATE:20250222
 DTEND;VALUE=DATE:20250223
 SUMMARY:📣 National Margarita Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates the margarita\; bars and restaurants run specials.\n
+ Learn more: https://en.wikipedia.org/w/index.php?search=National+Margarita
+ +Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-international-women-s-day-20250308@chess-ics
@@ -53,6 +67,9 @@ DTSTART;VALUE=DATE:20250308
 DTEND;VALUE=DATE:20250309
 SUMMARY:📣 International Women's Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Global day celebrating women's achievements and pushing for gen
+ der equality\, marked by the United Nations since 1975.\nLearn more: https
+ ://en.wikipedia.org/w/index.php?search=International+Women%27s+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-pi-day-20250314@chess-ics
@@ -61,6 +78,9 @@ DTSTART;VALUE=DATE:20250314
 DTEND;VALUE=DATE:20250315
 SUMMARY:📣 Pi Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates the number pi (3.14) on March 14\, also Albert Einst
+ ein's birthday. Schools and bakeries mark it with pie.\nLearn more: https:
+ //en.wikipedia.org/w/index.php?search=Pi+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-puppy-day-20250323@chess-ics
@@ -69,6 +89,9 @@ DTSTART;VALUE=DATE:20250323
 DTEND;VALUE=DATE:20250324
 SUMMARY:📣 National Puppy Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates puppies and encourages adopting from shelters\; foun
+ ded in 2006.\nLearn more: https://en.wikipedia.org/w/index.php?search=Nati
+ onal+Puppy+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-april-fools-day-20250401@chess-ics
@@ -77,6 +100,9 @@ DTSTART;VALUE=DATE:20250401
 DTEND;VALUE=DATE:20250402
 SUMMARY:📣 April Fools' Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Day of pranks and hoaxes\; many brands announce joke products.\
+ nLearn more: https://en.wikipedia.org/w/index.php?search=April+Fools%27+Da
+ y&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-siblings-day-20250410@chess-ics
@@ -85,6 +111,9 @@ DTSTART;VALUE=DATE:20250410
 DTEND;VALUE=DATE:20250411
 SUMMARY:📣 National Siblings Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Honors brothers and sisters\; started by Claudia Evart in memor
+ y of her late siblings.\nLearn more: https://en.wikipedia.org/w/index.php?
+ search=National+Siblings+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-earth-day-20250422@chess-ics
@@ -93,6 +122,10 @@ DTSTART;VALUE=DATE:20250422
 DTEND;VALUE=DATE:20250423
 SUMMARY:📣 Earth Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Started in 1970 and now observed in more than 190 countries to 
+ support environmental protection\, with cleanups\, tree planting and susta
+ inability campaigns.\nLearn more: https://en.wikipedia.org/w/index.php?sea
+ rch=Earth+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-star-wars-day-20250504@chess-ics
@@ -101,6 +134,9 @@ DTSTART;VALUE=DATE:20250504
 DTEND;VALUE=DATE:20250505
 SUMMARY:📣 Star Wars Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Named for the pun "May the Fourth be with you." Fans celebrate 
+ with movie marathons\, costumes and themed sales.\nLearn more: https://en.
+ wikipedia.org/w/index.php?search=Star+Wars+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-burger-day-20250528@chess-ics
@@ -109,6 +145,8 @@ DTSTART;VALUE=DATE:20250528
 DTEND;VALUE=DATE:20250529
 SUMMARY:📣 National Burger Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for hamburgers\; many restaurants offer deals.\nLearn mor
+ e: https://en.wikipedia.org/w/index.php?search=National+Burger+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-donut-day-20250606@chess-ics
@@ -117,6 +155,10 @@ DTSTART;VALUE=DATE:20250606
 DTEND;VALUE=DATE:20250607
 SUMMARY:📣 National Donut Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Started by the Salvation Army in 1938 to honor volunteers who s
+ erved donuts to soldiers in World War I. Many shops give away free donuts.
+ \nLearn more: https://en.wikipedia.org/w/index.php?search=National+Donut+D
+ ay&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-best-friends-day-20250608@chess-ics
@@ -125,6 +167,9 @@ DTSTART;VALUE=DATE:20250608
 DTEND;VALUE=DATE:20250609
 SUMMARY:📣 National Best Friends Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day to celebrate and thank your closest friends.\nLearn more:
+  https://en.wikipedia.org/w/index.php?search=National+Best+Friends+Day&go=
+ Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-selfie-day-20250621@chess-ics
@@ -133,6 +178,8 @@ DTSTART;VALUE=DATE:20250621
 DTEND;VALUE=DATE:20250622
 SUMMARY:📣 National Selfie Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A social-media day celebrating the selfie.\nLearn more: https:/
+ /en.wikipedia.org/w/index.php?search=National+Selfie+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-hot-dog-day-20250716@chess-ics
@@ -141,6 +188,9 @@ DTSTART;VALUE=DATE:20250716
 DTEND;VALUE=DATE:20250717
 SUMMARY:📣 National Hot Dog Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates the hot dog during National Hot Dog Month\; many res
+ taurants run deals.\nLearn more: https://en.wikipedia.org/w/index.php?sear
+ ch=National+Hot+Dog+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-world-emoji-day-20250717@chess-ics
@@ -149,6 +199,9 @@ DTSTART;VALUE=DATE:20250717
 DTEND;VALUE=DATE:20250718
 SUMMARY:📣 World Emoji Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Held on July 17\, the date shown on the calendar emoji\; new em
+ oji are often announced around it.\nLearn more: https://en.wikipedia.org/w
+ /index.php?search=World+Emoji+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-ice-cream-day-20250720@chess-ics
@@ -157,6 +210,9 @@ DTSTART;VALUE=DATE:20250720
 DTEND;VALUE=DATE:20250721
 SUMMARY:📣 National Ice Cream Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Created by President Reagan in 1984\, on the third Sunday of Ju
+ ly during National Ice Cream Month.\nLearn more: https://en.wikipedia.org/
+ w/index.php?search=National+Ice+Cream+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-international-self-care-day-20250724@chess-ics
@@ -165,6 +221,9 @@ DTSTART;VALUE=DATE:20250724
 DTEND;VALUE=DATE:20250725
 SUMMARY:📣 International Self-Care Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Held on 7/24 as a reminder that self-care matters 24 hours a da
+ y\, 7 days a week.\nLearn more: https://en.wikipedia.org/w/index.php?searc
+ h=International+Self-Care+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-avocado-day-20250731@chess-ics
@@ -173,6 +232,9 @@ DTSTART;VALUE=DATE:20250731
 DTEND;VALUE=DATE:20250801
 SUMMARY:📣 National Avocado Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for avocados and guacamole\; many restaurants run deals.\
+ nLearn more: https://en.wikipedia.org/w/index.php?search=National+Avocado+
+ Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-friendship-day-20250803@chess-ics
@@ -181,6 +243,9 @@ DTSTART;VALUE=DATE:20250803
 DTEND;VALUE=DATE:20250804
 SUMMARY:📣 Friendship Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates friendship on the first Sunday of August in the U.S.
+  and India\; the UN's International Day of Friendship is July 30.\nLearn m
+ ore: https://en.wikipedia.org/w/index.php?search=Friendship+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-dog-day-20250826@chess-ics
@@ -189,6 +254,9 @@ DTSTART;VALUE=DATE:20250826
 DTEND;VALUE=DATE:20250827
 SUMMARY:📣 National Dog Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Founded in 2004 to celebrate dogs and encourage shelter adoptio
+ n.\nLearn more: https://en.wikipedia.org/w/index.php?search=National+Dog+D
+ ay&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-talk-like-a-pirate-day-20250919@chess-ics
@@ -197,6 +265,9 @@ DTSTART;VALUE=DATE:20250919
 DTEND;VALUE=DATE:20250920
 SUMMARY:📣 Talk Like a Pirate Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Tongue-in-cheek day for talking like a pirate\, started in 1995
+  and popularized by humorist Dave Barry.\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Talk+Like+a+Pirate+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-coffee-day-20250929@chess-ics
@@ -205,6 +276,8 @@ DTSTART;VALUE=DATE:20250929
 DTEND;VALUE=DATE:20250930
 SUMMARY:📣 National Coffee Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Many coffee shops offer free or discounted coffee.\nLearn more:
+  https://en.wikipedia.org/w/index.php?search=National+Coffee+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-taco-day-20251004@chess-ics
@@ -213,6 +286,8 @@ DTSTART;VALUE=DATE:20251004
 DTEND;VALUE=DATE:20251005
 SUMMARY:📣 National Taco Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for tacos\; many restaurants run specials.\nLearn more: h
+ ttps://en.wikipedia.org/w/index.php?search=National+Taco+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-cat-day-20251029@chess-ics
@@ -221,6 +296,9 @@ DTSTART;VALUE=DATE:20251029
 DTEND;VALUE=DATE:20251030
 SUMMARY:📣 National Cat Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Founded in 2005 to celebrate cats and encourage shelter adoptio
+ n.\nLearn more: https://en.wikipedia.org/w/index.php?search=National+Cat+D
+ ay&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-d-a-de-los-muertos-20251101@chess-ics
@@ -229,6 +307,10 @@ DTSTART;VALUE=DATE:20251101
 DTEND;VALUE=DATE:20251103
 SUMMARY:📣 Día de los Muertos
 TRANSP:TRANSPARENT
+DESCRIPTION:Mexican tradition honoring loved ones who have died. Families b
+ uild ofrendas (altars) with photos\, marigolds\, candles\, sugar skulls an
+ d favorite foods\, and visit graves.\nLearn more: https://en.wikipedia.org
+ /w/index.php?search=D%C3%ADa+de+los+Muertos&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-world-kindness-day-20251113@chess-ics
@@ -237,6 +319,9 @@ DTSTART;VALUE=DATE:20251113
 DTEND;VALUE=DATE:20251114
 SUMMARY:📣 World Kindness Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Encourages acts of kindness worldwide\; started in 1998 by the 
+ World Kindness Movement.\nLearn more: https://en.wikipedia.org/w/index.php
+ ?search=World+Kindness+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-cookie-day-20251204@chess-ics
@@ -245,6 +330,8 @@ DTSTART;VALUE=DATE:20251204
 DTEND;VALUE=DATE:20251205
 SUMMARY:📣 National Cookie Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for cookies\; many bakeries run deals.\nLearn more: https
+ ://en.wikipedia.org/w/index.php?search=National+Cookie+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-sticker-day-20260113@chess-ics
@@ -253,6 +340,9 @@ DTSTART;VALUE=DATE:20260113
 DTEND;VALUE=DATE:20260114
 SUMMARY:📣 National Sticker Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates stickers on the birthday of R. Stanton Avery\, inven
+ tor of the self-adhesive label.\nLearn more: https://en.wikipedia.org/w/in
+ dex.php?search=National+Sticker+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-groundhog-day-20260202@chess-ics
@@ -261,6 +351,9 @@ DTSTART;VALUE=DATE:20260202
 DTEND;VALUE=DATE:20260203
 SUMMARY:📣 Groundhog Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Folk tradition in Punxsutawney\, Pennsylvania: if the groundhog
+  Phil sees his shadow\, six more weeks of winter are predicted.\nLearn mor
+ e: https://en.wikipedia.org/w/index.php?search=Groundhog+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-pizza-day-20260209@chess-ics
@@ -269,6 +362,8 @@ DTSTART;VALUE=DATE:20260209
 DTEND;VALUE=DATE:20260210
 SUMMARY:📣 National Pizza Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for pizza\; many pizzerias run deals.\nLearn more: https:
+ //en.wikipedia.org/w/index.php?search=National+Pizza+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-galentine-s-day-20260213@chess-ics
@@ -277,6 +372,9 @@ DTSTART;VALUE=DATE:20260213
 DTEND;VALUE=DATE:20260214
 SUMMARY:📣 Galentine's Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates female friendship the day before Valentine's Day\, p
+ opularized by the TV show Parks and Recreation in 2010.\nLearn more: https
+ ://en.wikipedia.org/w/index.php?search=Galentine%27s+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-margarita-day-20260222@chess-ics
@@ -285,6 +383,9 @@ DTSTART;VALUE=DATE:20260222
 DTEND;VALUE=DATE:20260223
 SUMMARY:📣 National Margarita Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates the margarita\; bars and restaurants run specials.\n
+ Learn more: https://en.wikipedia.org/w/index.php?search=National+Margarita
+ +Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-international-women-s-day-20260308@chess-ics
@@ -293,6 +394,9 @@ DTSTART;VALUE=DATE:20260308
 DTEND;VALUE=DATE:20260309
 SUMMARY:📣 International Women's Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Global day celebrating women's achievements and pushing for gen
+ der equality\, marked by the United Nations since 1975.\nLearn more: https
+ ://en.wikipedia.org/w/index.php?search=International+Women%27s+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-pi-day-20260314@chess-ics
@@ -301,6 +405,9 @@ DTSTART;VALUE=DATE:20260314
 DTEND;VALUE=DATE:20260315
 SUMMARY:📣 Pi Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates the number pi (3.14) on March 14\, also Albert Einst
+ ein's birthday. Schools and bakeries mark it with pie.\nLearn more: https:
+ //en.wikipedia.org/w/index.php?search=Pi+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-puppy-day-20260323@chess-ics
@@ -309,6 +416,9 @@ DTSTART;VALUE=DATE:20260323
 DTEND;VALUE=DATE:20260324
 SUMMARY:📣 National Puppy Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates puppies and encourages adopting from shelters\; foun
+ ded in 2006.\nLearn more: https://en.wikipedia.org/w/index.php?search=Nati
+ onal+Puppy+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-april-fools-day-20260401@chess-ics
@@ -317,6 +427,9 @@ DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:📣 April Fools' Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Day of pranks and hoaxes\; many brands announce joke products.\
+ nLearn more: https://en.wikipedia.org/w/index.php?search=April+Fools%27+Da
+ y&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-siblings-day-20260410@chess-ics
@@ -325,6 +438,9 @@ DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:📣 National Siblings Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Honors brothers and sisters\; started by Claudia Evart in memor
+ y of her late siblings.\nLearn more: https://en.wikipedia.org/w/index.php?
+ search=National+Siblings+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-earth-day-20260422@chess-ics
@@ -333,6 +449,10 @@ DTSTART;VALUE=DATE:20260422
 DTEND;VALUE=DATE:20260423
 SUMMARY:📣 Earth Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Started in 1970 and now observed in more than 190 countries to 
+ support environmental protection\, with cleanups\, tree planting and susta
+ inability campaigns.\nLearn more: https://en.wikipedia.org/w/index.php?sea
+ rch=Earth+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-star-wars-day-20260504@chess-ics
@@ -341,6 +461,9 @@ DTSTART;VALUE=DATE:20260504
 DTEND;VALUE=DATE:20260505
 SUMMARY:📣 Star Wars Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Named for the pun "May the Fourth be with you." Fans celebrate 
+ with movie marathons\, costumes and themed sales.\nLearn more: https://en.
+ wikipedia.org/w/index.php?search=Star+Wars+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-burger-day-20260528@chess-ics
@@ -349,6 +472,8 @@ DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
 SUMMARY:📣 National Burger Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for hamburgers\; many restaurants offer deals.\nLearn mor
+ e: https://en.wikipedia.org/w/index.php?search=National+Burger+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-donut-day-20260605@chess-ics
@@ -357,6 +482,10 @@ DTSTART;VALUE=DATE:20260605
 DTEND;VALUE=DATE:20260606
 SUMMARY:📣 National Donut Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Started by the Salvation Army in 1938 to honor volunteers who s
+ erved donuts to soldiers in World War I. Many shops give away free donuts.
+ \nLearn more: https://en.wikipedia.org/w/index.php?search=National+Donut+D
+ ay&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-best-friends-day-20260608@chess-ics
@@ -365,6 +494,9 @@ DTSTART;VALUE=DATE:20260608
 DTEND;VALUE=DATE:20260609
 SUMMARY:📣 National Best Friends Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day to celebrate and thank your closest friends.\nLearn more:
+  https://en.wikipedia.org/w/index.php?search=National+Best+Friends+Day&go=
+ Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-selfie-day-20260621@chess-ics
@@ -373,6 +505,8 @@ DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:📣 National Selfie Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A social-media day celebrating the selfie.\nLearn more: https:/
+ /en.wikipedia.org/w/index.php?search=National+Selfie+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-hot-dog-day-20260715@chess-ics
@@ -381,6 +515,9 @@ DTSTART;VALUE=DATE:20260715
 DTEND;VALUE=DATE:20260716
 SUMMARY:📣 National Hot Dog Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates the hot dog during National Hot Dog Month\; many res
+ taurants run deals.\nLearn more: https://en.wikipedia.org/w/index.php?sear
+ ch=National+Hot+Dog+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-world-emoji-day-20260717@chess-ics
@@ -389,6 +526,9 @@ DTSTART;VALUE=DATE:20260717
 DTEND;VALUE=DATE:20260718
 SUMMARY:📣 World Emoji Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Held on July 17\, the date shown on the calendar emoji\; new em
+ oji are often announced around it.\nLearn more: https://en.wikipedia.org/w
+ /index.php?search=World+Emoji+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-ice-cream-day-20260719@chess-ics
@@ -397,6 +537,9 @@ DTSTART;VALUE=DATE:20260719
 DTEND;VALUE=DATE:20260720
 SUMMARY:📣 National Ice Cream Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Created by President Reagan in 1984\, on the third Sunday of Ju
+ ly during National Ice Cream Month.\nLearn more: https://en.wikipedia.org/
+ w/index.php?search=National+Ice+Cream+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-international-self-care-day-20260724@chess-ics
@@ -405,6 +548,9 @@ DTSTART;VALUE=DATE:20260724
 DTEND;VALUE=DATE:20260725
 SUMMARY:📣 International Self-Care Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Held on 7/24 as a reminder that self-care matters 24 hours a da
+ y\, 7 days a week.\nLearn more: https://en.wikipedia.org/w/index.php?searc
+ h=International+Self-Care+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-avocado-day-20260731@chess-ics
@@ -413,6 +559,9 @@ DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:📣 National Avocado Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for avocados and guacamole\; many restaurants run deals.\
+ nLearn more: https://en.wikipedia.org/w/index.php?search=National+Avocado+
+ Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-friendship-day-20260802@chess-ics
@@ -421,6 +570,9 @@ DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:📣 Friendship Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates friendship on the first Sunday of August in the U.S.
+  and India\; the UN's International Day of Friendship is July 30.\nLearn m
+ ore: https://en.wikipedia.org/w/index.php?search=Friendship+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-dog-day-20260826@chess-ics
@@ -429,6 +581,9 @@ DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:📣 National Dog Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Founded in 2004 to celebrate dogs and encourage shelter adoptio
+ n.\nLearn more: https://en.wikipedia.org/w/index.php?search=National+Dog+D
+ ay&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-talk-like-a-pirate-day-20260919@chess-ics
@@ -437,6 +592,9 @@ DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:📣 Talk Like a Pirate Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Tongue-in-cheek day for talking like a pirate\, started in 1995
+  and popularized by humorist Dave Barry.\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Talk+Like+a+Pirate+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-coffee-day-20260929@chess-ics
@@ -445,6 +603,8 @@ DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20260930
 SUMMARY:📣 National Coffee Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Many coffee shops offer free or discounted coffee.\nLearn more:
+  https://en.wikipedia.org/w/index.php?search=National+Coffee+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-taco-day-20261004@chess-ics
@@ -453,6 +613,8 @@ DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:📣 National Taco Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for tacos\; many restaurants run specials.\nLearn more: h
+ ttps://en.wikipedia.org/w/index.php?search=National+Taco+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-cat-day-20261029@chess-ics
@@ -461,6 +623,9 @@ DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:📣 National Cat Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Founded in 2005 to celebrate cats and encourage shelter adoptio
+ n.\nLearn more: https://en.wikipedia.org/w/index.php?search=National+Cat+D
+ ay&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-d-a-de-los-muertos-20261101@chess-ics
@@ -469,6 +634,10 @@ DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261103
 SUMMARY:📣 Día de los Muertos
 TRANSP:TRANSPARENT
+DESCRIPTION:Mexican tradition honoring loved ones who have died. Families b
+ uild ofrendas (altars) with photos\, marigolds\, candles\, sugar skulls an
+ d favorite foods\, and visit graves.\nLearn more: https://en.wikipedia.org
+ /w/index.php?search=D%C3%ADa+de+los+Muertos&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-world-kindness-day-20261113@chess-ics
@@ -477,6 +646,9 @@ DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:📣 World Kindness Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Encourages acts of kindness worldwide\; started in 1998 by the 
+ World Kindness Movement.\nLearn more: https://en.wikipedia.org/w/index.php
+ ?search=World+Kindness+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-cookie-day-20261204@chess-ics
@@ -485,6 +657,8 @@ DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:📣 National Cookie Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for cookies\; many bakeries run deals.\nLearn more: https
+ ://en.wikipedia.org/w/index.php?search=National+Cookie+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-sticker-day-20270113@chess-ics
@@ -493,6 +667,9 @@ DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:📣 National Sticker Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates stickers on the birthday of R. Stanton Avery\, inven
+ tor of the self-adhesive label.\nLearn more: https://en.wikipedia.org/w/in
+ dex.php?search=National+Sticker+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-groundhog-day-20270202@chess-ics
@@ -501,6 +678,9 @@ DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:📣 Groundhog Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Folk tradition in Punxsutawney\, Pennsylvania: if the groundhog
+  Phil sees his shadow\, six more weeks of winter are predicted.\nLearn mor
+ e: https://en.wikipedia.org/w/index.php?search=Groundhog+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-pizza-day-20270209@chess-ics
@@ -509,6 +689,8 @@ DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:📣 National Pizza Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for pizza\; many pizzerias run deals.\nLearn more: https:
+ //en.wikipedia.org/w/index.php?search=National+Pizza+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-galentine-s-day-20270213@chess-ics
@@ -517,6 +699,9 @@ DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:📣 Galentine's Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates female friendship the day before Valentine's Day\, p
+ opularized by the TV show Parks and Recreation in 2010.\nLearn more: https
+ ://en.wikipedia.org/w/index.php?search=Galentine%27s+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-margarita-day-20270222@chess-ics
@@ -525,6 +710,9 @@ DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:📣 National Margarita Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates the margarita\; bars and restaurants run specials.\n
+ Learn more: https://en.wikipedia.org/w/index.php?search=National+Margarita
+ +Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-international-women-s-day-20270308@chess-ics
@@ -533,6 +721,9 @@ DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:📣 International Women's Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Global day celebrating women's achievements and pushing for gen
+ der equality\, marked by the United Nations since 1975.\nLearn more: https
+ ://en.wikipedia.org/w/index.php?search=International+Women%27s+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-pi-day-20270314@chess-ics
@@ -541,6 +732,9 @@ DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:📣 Pi Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates the number pi (3.14) on March 14\, also Albert Einst
+ ein's birthday. Schools and bakeries mark it with pie.\nLearn more: https:
+ //en.wikipedia.org/w/index.php?search=Pi+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-puppy-day-20270323@chess-ics
@@ -549,6 +743,9 @@ DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:📣 National Puppy Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates puppies and encourages adopting from shelters\; foun
+ ded in 2006.\nLearn more: https://en.wikipedia.org/w/index.php?search=Nati
+ onal+Puppy+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-april-fools-day-20270401@chess-ics
@@ -557,6 +754,9 @@ DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:📣 April Fools' Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Day of pranks and hoaxes\; many brands announce joke products.\
+ nLearn more: https://en.wikipedia.org/w/index.php?search=April+Fools%27+Da
+ y&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-siblings-day-20270410@chess-ics
@@ -565,6 +765,9 @@ DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:📣 National Siblings Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Honors brothers and sisters\; started by Claudia Evart in memor
+ y of her late siblings.\nLearn more: https://en.wikipedia.org/w/index.php?
+ search=National+Siblings+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-earth-day-20270422@chess-ics
@@ -573,6 +776,10 @@ DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:📣 Earth Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Started in 1970 and now observed in more than 190 countries to 
+ support environmental protection\, with cleanups\, tree planting and susta
+ inability campaigns.\nLearn more: https://en.wikipedia.org/w/index.php?sea
+ rch=Earth+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-star-wars-day-20270504@chess-ics
@@ -581,6 +788,9 @@ DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:📣 Star Wars Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Named for the pun "May the Fourth be with you." Fans celebrate 
+ with movie marathons\, costumes and themed sales.\nLearn more: https://en.
+ wikipedia.org/w/index.php?search=Star+Wars+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-burger-day-20270528@chess-ics
@@ -589,6 +799,8 @@ DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:📣 National Burger Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for hamburgers\; many restaurants offer deals.\nLearn mor
+ e: https://en.wikipedia.org/w/index.php?search=National+Burger+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-donut-day-20270604@chess-ics
@@ -597,6 +809,10 @@ DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:📣 National Donut Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Started by the Salvation Army in 1938 to honor volunteers who s
+ erved donuts to soldiers in World War I. Many shops give away free donuts.
+ \nLearn more: https://en.wikipedia.org/w/index.php?search=National+Donut+D
+ ay&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-best-friends-day-20270608@chess-ics
@@ -605,6 +821,9 @@ DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:📣 National Best Friends Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day to celebrate and thank your closest friends.\nLearn more:
+  https://en.wikipedia.org/w/index.php?search=National+Best+Friends+Day&go=
+ Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-selfie-day-20270621@chess-ics
@@ -613,6 +832,8 @@ DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270622
 SUMMARY:📣 National Selfie Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A social-media day celebrating the selfie.\nLearn more: https:/
+ /en.wikipedia.org/w/index.php?search=National+Selfie+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-world-emoji-day-20270717@chess-ics
@@ -621,6 +842,9 @@ DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270718
 SUMMARY:📣 World Emoji Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Held on July 17\, the date shown on the calendar emoji\; new em
+ oji are often announced around it.\nLearn more: https://en.wikipedia.org/w
+ /index.php?search=World+Emoji+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-ice-cream-day-20270718@chess-ics
@@ -629,6 +853,9 @@ DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
 SUMMARY:📣 National Ice Cream Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Created by President Reagan in 1984\, on the third Sunday of Ju
+ ly during National Ice Cream Month.\nLearn more: https://en.wikipedia.org/
+ w/index.php?search=National+Ice+Cream+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-hot-dog-day-20270721@chess-ics
@@ -637,6 +864,9 @@ DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
 SUMMARY:📣 National Hot Dog Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates the hot dog during National Hot Dog Month\; many res
+ taurants run deals.\nLearn more: https://en.wikipedia.org/w/index.php?sear
+ ch=National+Hot+Dog+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-international-self-care-day-20270724@chess-ics
@@ -645,6 +875,9 @@ DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270725
 SUMMARY:📣 International Self-Care Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Held on 7/24 as a reminder that self-care matters 24 hours a da
+ y\, 7 days a week.\nLearn more: https://en.wikipedia.org/w/index.php?searc
+ h=International+Self-Care+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-avocado-day-20270731@chess-ics
@@ -653,6 +886,9 @@ DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:📣 National Avocado Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for avocados and guacamole\; many restaurants run deals.\
+ nLearn more: https://en.wikipedia.org/w/index.php?search=National+Avocado+
+ Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-friendship-day-20270801@chess-ics
@@ -661,6 +897,9 @@ DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:📣 Friendship Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates friendship on the first Sunday of August in the U.S.
+  and India\; the UN's International Day of Friendship is July 30.\nLearn m
+ ore: https://en.wikipedia.org/w/index.php?search=Friendship+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-dog-day-20270826@chess-ics
@@ -669,6 +908,9 @@ DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270827
 SUMMARY:📣 National Dog Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Founded in 2004 to celebrate dogs and encourage shelter adoptio
+ n.\nLearn more: https://en.wikipedia.org/w/index.php?search=National+Dog+D
+ ay&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-talk-like-a-pirate-day-20270919@chess-ics
@@ -677,6 +919,9 @@ DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
 SUMMARY:📣 Talk Like a Pirate Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Tongue-in-cheek day for talking like a pirate\, started in 1995
+  and popularized by humorist Dave Barry.\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Talk+Like+a+Pirate+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-coffee-day-20270929@chess-ics
@@ -685,6 +930,8 @@ DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20270930
 SUMMARY:📣 National Coffee Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Many coffee shops offer free or discounted coffee.\nLearn more:
+  https://en.wikipedia.org/w/index.php?search=National+Coffee+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-taco-day-20271004@chess-ics
@@ -693,6 +940,8 @@ DTSTART;VALUE=DATE:20271004
 DTEND;VALUE=DATE:20271005
 SUMMARY:📣 National Taco Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for tacos\; many restaurants run specials.\nLearn more: h
+ ttps://en.wikipedia.org/w/index.php?search=National+Taco+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-cat-day-20271029@chess-ics
@@ -701,6 +950,9 @@ DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271030
 SUMMARY:📣 National Cat Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Founded in 2005 to celebrate cats and encourage shelter adoptio
+ n.\nLearn more: https://en.wikipedia.org/w/index.php?search=National+Cat+D
+ ay&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-d-a-de-los-muertos-20271101@chess-ics
@@ -709,6 +961,10 @@ DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271103
 SUMMARY:📣 Día de los Muertos
 TRANSP:TRANSPARENT
+DESCRIPTION:Mexican tradition honoring loved ones who have died. Families b
+ uild ofrendas (altars) with photos\, marigolds\, candles\, sugar skulls an
+ d favorite foods\, and visit graves.\nLearn more: https://en.wikipedia.org
+ /w/index.php?search=D%C3%ADa+de+los+Muertos&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-world-kindness-day-20271113@chess-ics
@@ -717,6 +973,9 @@ DTSTART;VALUE=DATE:20271113
 DTEND;VALUE=DATE:20271114
 SUMMARY:📣 World Kindness Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Encourages acts of kindness worldwide\; started in 1998 by the 
+ World Kindness Movement.\nLearn more: https://en.wikipedia.org/w/index.php
+ ?search=World+Kindness+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-cookie-day-20271204@chess-ics
@@ -725,6 +984,8 @@ DTSTART;VALUE=DATE:20271204
 DTEND;VALUE=DATE:20271205
 SUMMARY:📣 National Cookie Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for cookies\; many bakeries run deals.\nLearn more: https
+ ://en.wikipedia.org/w/index.php?search=National+Cookie+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-sticker-day-20280113@chess-ics
@@ -733,6 +994,9 @@ DTSTART;VALUE=DATE:20280113
 DTEND;VALUE=DATE:20280114
 SUMMARY:📣 National Sticker Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates stickers on the birthday of R. Stanton Avery\, inven
+ tor of the self-adhesive label.\nLearn more: https://en.wikipedia.org/w/in
+ dex.php?search=National+Sticker+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-groundhog-day-20280202@chess-ics
@@ -741,6 +1005,9 @@ DTSTART;VALUE=DATE:20280202
 DTEND;VALUE=DATE:20280203
 SUMMARY:📣 Groundhog Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Folk tradition in Punxsutawney\, Pennsylvania: if the groundhog
+  Phil sees his shadow\, six more weeks of winter are predicted.\nLearn mor
+ e: https://en.wikipedia.org/w/index.php?search=Groundhog+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-pizza-day-20280209@chess-ics
@@ -749,6 +1016,8 @@ DTSTART;VALUE=DATE:20280209
 DTEND;VALUE=DATE:20280210
 SUMMARY:📣 National Pizza Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for pizza\; many pizzerias run deals.\nLearn more: https:
+ //en.wikipedia.org/w/index.php?search=National+Pizza+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-galentine-s-day-20280213@chess-ics
@@ -757,6 +1026,9 @@ DTSTART;VALUE=DATE:20280213
 DTEND;VALUE=DATE:20280214
 SUMMARY:📣 Galentine's Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates female friendship the day before Valentine's Day\, p
+ opularized by the TV show Parks and Recreation in 2010.\nLearn more: https
+ ://en.wikipedia.org/w/index.php?search=Galentine%27s+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-margarita-day-20280222@chess-ics
@@ -765,6 +1037,9 @@ DTSTART;VALUE=DATE:20280222
 DTEND;VALUE=DATE:20280223
 SUMMARY:📣 National Margarita Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates the margarita\; bars and restaurants run specials.\n
+ Learn more: https://en.wikipedia.org/w/index.php?search=National+Margarita
+ +Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-leap-day-20280229@chess-ics
@@ -773,6 +1048,9 @@ DTSTART;VALUE=DATE:20280229
 DTEND;VALUE=DATE:20280301
 SUMMARY:📣 Leap Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Extra day added about every four years to keep the calendar in 
+ step with the Earth's orbit. People born today are called leaplings.\nLear
+ n more: https://en.wikipedia.org/w/index.php?search=Leap+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-international-women-s-day-20280308@chess-ics
@@ -781,6 +1059,9 @@ DTSTART;VALUE=DATE:20280308
 DTEND;VALUE=DATE:20280309
 SUMMARY:📣 International Women's Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Global day celebrating women's achievements and pushing for gen
+ der equality\, marked by the United Nations since 1975.\nLearn more: https
+ ://en.wikipedia.org/w/index.php?search=International+Women%27s+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-pi-day-20280314@chess-ics
@@ -789,6 +1070,9 @@ DTSTART;VALUE=DATE:20280314
 DTEND;VALUE=DATE:20280315
 SUMMARY:📣 Pi Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates the number pi (3.14) on March 14\, also Albert Einst
+ ein's birthday. Schools and bakeries mark it with pie.\nLearn more: https:
+ //en.wikipedia.org/w/index.php?search=Pi+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-puppy-day-20280323@chess-ics
@@ -797,6 +1081,9 @@ DTSTART;VALUE=DATE:20280323
 DTEND;VALUE=DATE:20280324
 SUMMARY:📣 National Puppy Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates puppies and encourages adopting from shelters\; foun
+ ded in 2006.\nLearn more: https://en.wikipedia.org/w/index.php?search=Nati
+ onal+Puppy+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-april-fools-day-20280401@chess-ics
@@ -805,6 +1092,9 @@ DTSTART;VALUE=DATE:20280401
 DTEND;VALUE=DATE:20280402
 SUMMARY:📣 April Fools' Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Day of pranks and hoaxes\; many brands announce joke products.\
+ nLearn more: https://en.wikipedia.org/w/index.php?search=April+Fools%27+Da
+ y&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-siblings-day-20280410@chess-ics
@@ -813,6 +1103,9 @@ DTSTART;VALUE=DATE:20280410
 DTEND;VALUE=DATE:20280411
 SUMMARY:📣 National Siblings Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Honors brothers and sisters\; started by Claudia Evart in memor
+ y of her late siblings.\nLearn more: https://en.wikipedia.org/w/index.php?
+ search=National+Siblings+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-earth-day-20280422@chess-ics
@@ -821,6 +1114,10 @@ DTSTART;VALUE=DATE:20280422
 DTEND;VALUE=DATE:20280423
 SUMMARY:📣 Earth Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Started in 1970 and now observed in more than 190 countries to 
+ support environmental protection\, with cleanups\, tree planting and susta
+ inability campaigns.\nLearn more: https://en.wikipedia.org/w/index.php?sea
+ rch=Earth+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-star-wars-day-20280504@chess-ics
@@ -829,6 +1126,9 @@ DTSTART;VALUE=DATE:20280504
 DTEND;VALUE=DATE:20280505
 SUMMARY:📣 Star Wars Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Named for the pun "May the Fourth be with you." Fans celebrate 
+ with movie marathons\, costumes and themed sales.\nLearn more: https://en.
+ wikipedia.org/w/index.php?search=Star+Wars+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-burger-day-20280528@chess-ics
@@ -837,6 +1137,8 @@ DTSTART;VALUE=DATE:20280528
 DTEND;VALUE=DATE:20280529
 SUMMARY:📣 National Burger Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for hamburgers\; many restaurants offer deals.\nLearn mor
+ e: https://en.wikipedia.org/w/index.php?search=National+Burger+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-donut-day-20280602@chess-ics
@@ -845,6 +1147,10 @@ DTSTART;VALUE=DATE:20280602
 DTEND;VALUE=DATE:20280603
 SUMMARY:📣 National Donut Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Started by the Salvation Army in 1938 to honor volunteers who s
+ erved donuts to soldiers in World War I. Many shops give away free donuts.
+ \nLearn more: https://en.wikipedia.org/w/index.php?search=National+Donut+D
+ ay&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-best-friends-day-20280608@chess-ics
@@ -853,6 +1159,9 @@ DTSTART;VALUE=DATE:20280608
 DTEND;VALUE=DATE:20280609
 SUMMARY:📣 National Best Friends Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day to celebrate and thank your closest friends.\nLearn more:
+  https://en.wikipedia.org/w/index.php?search=National+Best+Friends+Day&go=
+ Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-selfie-day-20280621@chess-ics
@@ -861,6 +1170,8 @@ DTSTART;VALUE=DATE:20280621
 DTEND;VALUE=DATE:20280622
 SUMMARY:📣 National Selfie Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A social-media day celebrating the selfie.\nLearn more: https:/
+ /en.wikipedia.org/w/index.php?search=National+Selfie+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-ice-cream-day-20280716@chess-ics
@@ -869,6 +1180,9 @@ DTSTART;VALUE=DATE:20280716
 DTEND;VALUE=DATE:20280717
 SUMMARY:📣 National Ice Cream Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Created by President Reagan in 1984\, on the third Sunday of Ju
+ ly during National Ice Cream Month.\nLearn more: https://en.wikipedia.org/
+ w/index.php?search=National+Ice+Cream+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-world-emoji-day-20280717@chess-ics
@@ -877,6 +1191,9 @@ DTSTART;VALUE=DATE:20280717
 DTEND;VALUE=DATE:20280718
 SUMMARY:📣 World Emoji Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Held on July 17\, the date shown on the calendar emoji\; new em
+ oji are often announced around it.\nLearn more: https://en.wikipedia.org/w
+ /index.php?search=World+Emoji+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-hot-dog-day-20280719@chess-ics
@@ -885,6 +1202,9 @@ DTSTART;VALUE=DATE:20280719
 DTEND;VALUE=DATE:20280720
 SUMMARY:📣 National Hot Dog Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates the hot dog during National Hot Dog Month\; many res
+ taurants run deals.\nLearn more: https://en.wikipedia.org/w/index.php?sear
+ ch=National+Hot+Dog+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-international-self-care-day-20280724@chess-ics
@@ -893,6 +1213,9 @@ DTSTART;VALUE=DATE:20280724
 DTEND;VALUE=DATE:20280725
 SUMMARY:📣 International Self-Care Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Held on 7/24 as a reminder that self-care matters 24 hours a da
+ y\, 7 days a week.\nLearn more: https://en.wikipedia.org/w/index.php?searc
+ h=International+Self-Care+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-avocado-day-20280731@chess-ics
@@ -901,6 +1224,9 @@ DTSTART;VALUE=DATE:20280731
 DTEND;VALUE=DATE:20280801
 SUMMARY:📣 National Avocado Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for avocados and guacamole\; many restaurants run deals.\
+ nLearn more: https://en.wikipedia.org/w/index.php?search=National+Avocado+
+ Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-friendship-day-20280806@chess-ics
@@ -909,6 +1235,9 @@ DTSTART;VALUE=DATE:20280806
 DTEND;VALUE=DATE:20280807
 SUMMARY:📣 Friendship Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates friendship on the first Sunday of August in the U.S.
+  and India\; the UN's International Day of Friendship is July 30.\nLearn m
+ ore: https://en.wikipedia.org/w/index.php?search=Friendship+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-dog-day-20280826@chess-ics
@@ -917,6 +1246,9 @@ DTSTART;VALUE=DATE:20280826
 DTEND;VALUE=DATE:20280827
 SUMMARY:📣 National Dog Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Founded in 2004 to celebrate dogs and encourage shelter adoptio
+ n.\nLearn more: https://en.wikipedia.org/w/index.php?search=National+Dog+D
+ ay&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-talk-like-a-pirate-day-20280919@chess-ics
@@ -925,6 +1257,9 @@ DTSTART;VALUE=DATE:20280919
 DTEND;VALUE=DATE:20280920
 SUMMARY:📣 Talk Like a Pirate Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Tongue-in-cheek day for talking like a pirate\, started in 1995
+  and popularized by humorist Dave Barry.\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Talk+Like+a+Pirate+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-coffee-day-20280929@chess-ics
@@ -933,6 +1268,8 @@ DTSTART;VALUE=DATE:20280929
 DTEND;VALUE=DATE:20280930
 SUMMARY:📣 National Coffee Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Many coffee shops offer free or discounted coffee.\nLearn more:
+  https://en.wikipedia.org/w/index.php?search=National+Coffee+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-taco-day-20281004@chess-ics
@@ -941,6 +1278,8 @@ DTSTART;VALUE=DATE:20281004
 DTEND;VALUE=DATE:20281005
 SUMMARY:📣 National Taco Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for tacos\; many restaurants run specials.\nLearn more: h
+ ttps://en.wikipedia.org/w/index.php?search=National+Taco+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-cat-day-20281029@chess-ics
@@ -949,6 +1288,9 @@ DTSTART;VALUE=DATE:20281029
 DTEND;VALUE=DATE:20281030
 SUMMARY:📣 National Cat Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Founded in 2005 to celebrate cats and encourage shelter adoptio
+ n.\nLearn more: https://en.wikipedia.org/w/index.php?search=National+Cat+D
+ ay&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-d-a-de-los-muertos-20281101@chess-ics
@@ -957,6 +1299,10 @@ DTSTART;VALUE=DATE:20281101
 DTEND;VALUE=DATE:20281103
 SUMMARY:📣 Día de los Muertos
 TRANSP:TRANSPARENT
+DESCRIPTION:Mexican tradition honoring loved ones who have died. Families b
+ uild ofrendas (altars) with photos\, marigolds\, candles\, sugar skulls an
+ d favorite foods\, and visit graves.\nLearn more: https://en.wikipedia.org
+ /w/index.php?search=D%C3%ADa+de+los+Muertos&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-world-kindness-day-20281113@chess-ics
@@ -965,6 +1311,9 @@ DTSTART;VALUE=DATE:20281113
 DTEND;VALUE=DATE:20281114
 SUMMARY:📣 World Kindness Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Encourages acts of kindness worldwide\; started in 1998 by the 
+ World Kindness Movement.\nLearn more: https://en.wikipedia.org/w/index.php
+ ?search=World+Kindness+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-cookie-day-20281204@chess-ics
@@ -973,6 +1322,8 @@ DTSTART;VALUE=DATE:20281204
 DTEND;VALUE=DATE:20281205
 SUMMARY:📣 National Cookie Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for cookies\; many bakeries run deals.\nLearn more: https
+ ://en.wikipedia.org/w/index.php?search=National+Cookie+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-sticker-day-20290113@chess-ics
@@ -981,6 +1332,9 @@ DTSTART;VALUE=DATE:20290113
 DTEND;VALUE=DATE:20290114
 SUMMARY:📣 National Sticker Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates stickers on the birthday of R. Stanton Avery\, inven
+ tor of the self-adhesive label.\nLearn more: https://en.wikipedia.org/w/in
+ dex.php?search=National+Sticker+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-groundhog-day-20290202@chess-ics
@@ -989,6 +1343,9 @@ DTSTART;VALUE=DATE:20290202
 DTEND;VALUE=DATE:20290203
 SUMMARY:📣 Groundhog Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Folk tradition in Punxsutawney\, Pennsylvania: if the groundhog
+  Phil sees his shadow\, six more weeks of winter are predicted.\nLearn mor
+ e: https://en.wikipedia.org/w/index.php?search=Groundhog+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-pizza-day-20290209@chess-ics
@@ -997,6 +1354,8 @@ DTSTART;VALUE=DATE:20290209
 DTEND;VALUE=DATE:20290210
 SUMMARY:📣 National Pizza Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for pizza\; many pizzerias run deals.\nLearn more: https:
+ //en.wikipedia.org/w/index.php?search=National+Pizza+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-galentine-s-day-20290213@chess-ics
@@ -1005,6 +1364,9 @@ DTSTART;VALUE=DATE:20290213
 DTEND;VALUE=DATE:20290214
 SUMMARY:📣 Galentine's Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates female friendship the day before Valentine's Day\, p
+ opularized by the TV show Parks and Recreation in 2010.\nLearn more: https
+ ://en.wikipedia.org/w/index.php?search=Galentine%27s+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-margarita-day-20290222@chess-ics
@@ -1013,6 +1375,9 @@ DTSTART;VALUE=DATE:20290222
 DTEND;VALUE=DATE:20290223
 SUMMARY:📣 National Margarita Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates the margarita\; bars and restaurants run specials.\n
+ Learn more: https://en.wikipedia.org/w/index.php?search=National+Margarita
+ +Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-international-women-s-day-20290308@chess-ics
@@ -1021,6 +1386,9 @@ DTSTART;VALUE=DATE:20290308
 DTEND;VALUE=DATE:20290309
 SUMMARY:📣 International Women's Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Global day celebrating women's achievements and pushing for gen
+ der equality\, marked by the United Nations since 1975.\nLearn more: https
+ ://en.wikipedia.org/w/index.php?search=International+Women%27s+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-pi-day-20290314@chess-ics
@@ -1029,6 +1397,9 @@ DTSTART;VALUE=DATE:20290314
 DTEND;VALUE=DATE:20290315
 SUMMARY:📣 Pi Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates the number pi (3.14) on March 14\, also Albert Einst
+ ein's birthday. Schools and bakeries mark it with pie.\nLearn more: https:
+ //en.wikipedia.org/w/index.php?search=Pi+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-puppy-day-20290323@chess-ics
@@ -1037,6 +1408,9 @@ DTSTART;VALUE=DATE:20290323
 DTEND;VALUE=DATE:20290324
 SUMMARY:📣 National Puppy Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates puppies and encourages adopting from shelters\; foun
+ ded in 2006.\nLearn more: https://en.wikipedia.org/w/index.php?search=Nati
+ onal+Puppy+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-april-fools-day-20290401@chess-ics
@@ -1045,6 +1419,9 @@ DTSTART;VALUE=DATE:20290401
 DTEND;VALUE=DATE:20290402
 SUMMARY:📣 April Fools' Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Day of pranks and hoaxes\; many brands announce joke products.\
+ nLearn more: https://en.wikipedia.org/w/index.php?search=April+Fools%27+Da
+ y&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-siblings-day-20290410@chess-ics
@@ -1053,6 +1430,9 @@ DTSTART;VALUE=DATE:20290410
 DTEND;VALUE=DATE:20290411
 SUMMARY:📣 National Siblings Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Honors brothers and sisters\; started by Claudia Evart in memor
+ y of her late siblings.\nLearn more: https://en.wikipedia.org/w/index.php?
+ search=National+Siblings+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-earth-day-20290422@chess-ics
@@ -1061,6 +1441,10 @@ DTSTART;VALUE=DATE:20290422
 DTEND;VALUE=DATE:20290423
 SUMMARY:📣 Earth Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Started in 1970 and now observed in more than 190 countries to 
+ support environmental protection\, with cleanups\, tree planting and susta
+ inability campaigns.\nLearn more: https://en.wikipedia.org/w/index.php?sea
+ rch=Earth+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-star-wars-day-20290504@chess-ics
@@ -1069,6 +1453,9 @@ DTSTART;VALUE=DATE:20290504
 DTEND;VALUE=DATE:20290505
 SUMMARY:📣 Star Wars Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Named for the pun "May the Fourth be with you." Fans celebrate 
+ with movie marathons\, costumes and themed sales.\nLearn more: https://en.
+ wikipedia.org/w/index.php?search=Star+Wars+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-burger-day-20290528@chess-ics
@@ -1077,6 +1464,8 @@ DTSTART;VALUE=DATE:20290528
 DTEND;VALUE=DATE:20290529
 SUMMARY:📣 National Burger Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for hamburgers\; many restaurants offer deals.\nLearn mor
+ e: https://en.wikipedia.org/w/index.php?search=National+Burger+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-donut-day-20290601@chess-ics
@@ -1085,6 +1474,10 @@ DTSTART;VALUE=DATE:20290601
 DTEND;VALUE=DATE:20290602
 SUMMARY:📣 National Donut Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Started by the Salvation Army in 1938 to honor volunteers who s
+ erved donuts to soldiers in World War I. Many shops give away free donuts.
+ \nLearn more: https://en.wikipedia.org/w/index.php?search=National+Donut+D
+ ay&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-best-friends-day-20290608@chess-ics
@@ -1093,6 +1486,9 @@ DTSTART;VALUE=DATE:20290608
 DTEND;VALUE=DATE:20290609
 SUMMARY:📣 National Best Friends Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day to celebrate and thank your closest friends.\nLearn more:
+  https://en.wikipedia.org/w/index.php?search=National+Best+Friends+Day&go=
+ Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-selfie-day-20290621@chess-ics
@@ -1101,6 +1497,8 @@ DTSTART;VALUE=DATE:20290621
 DTEND;VALUE=DATE:20290622
 SUMMARY:📣 National Selfie Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A social-media day celebrating the selfie.\nLearn more: https:/
+ /en.wikipedia.org/w/index.php?search=National+Selfie+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-ice-cream-day-20290715@chess-ics
@@ -1109,6 +1507,9 @@ DTSTART;VALUE=DATE:20290715
 DTEND;VALUE=DATE:20290716
 SUMMARY:📣 National Ice Cream Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Created by President Reagan in 1984\, on the third Sunday of Ju
+ ly during National Ice Cream Month.\nLearn more: https://en.wikipedia.org/
+ w/index.php?search=National+Ice+Cream+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-world-emoji-day-20290717@chess-ics
@@ -1117,6 +1518,9 @@ DTSTART;VALUE=DATE:20290717
 DTEND;VALUE=DATE:20290718
 SUMMARY:📣 World Emoji Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Held on July 17\, the date shown on the calendar emoji\; new em
+ oji are often announced around it.\nLearn more: https://en.wikipedia.org/w
+ /index.php?search=World+Emoji+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-hot-dog-day-20290718@chess-ics
@@ -1125,6 +1529,9 @@ DTSTART;VALUE=DATE:20290718
 DTEND;VALUE=DATE:20290719
 SUMMARY:📣 National Hot Dog Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates the hot dog during National Hot Dog Month\; many res
+ taurants run deals.\nLearn more: https://en.wikipedia.org/w/index.php?sear
+ ch=National+Hot+Dog+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-international-self-care-day-20290724@chess-ics
@@ -1133,6 +1540,9 @@ DTSTART;VALUE=DATE:20290724
 DTEND;VALUE=DATE:20290725
 SUMMARY:📣 International Self-Care Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Held on 7/24 as a reminder that self-care matters 24 hours a da
+ y\, 7 days a week.\nLearn more: https://en.wikipedia.org/w/index.php?searc
+ h=International+Self-Care+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-avocado-day-20290731@chess-ics
@@ -1141,6 +1551,9 @@ DTSTART;VALUE=DATE:20290731
 DTEND;VALUE=DATE:20290801
 SUMMARY:📣 National Avocado Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for avocados and guacamole\; many restaurants run deals.\
+ nLearn more: https://en.wikipedia.org/w/index.php?search=National+Avocado+
+ Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-friendship-day-20290805@chess-ics
@@ -1149,6 +1562,9 @@ DTSTART;VALUE=DATE:20290805
 DTEND;VALUE=DATE:20290806
 SUMMARY:📣 Friendship Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates friendship on the first Sunday of August in the U.S.
+  and India\; the UN's International Day of Friendship is July 30.\nLearn m
+ ore: https://en.wikipedia.org/w/index.php?search=Friendship+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-dog-day-20290826@chess-ics
@@ -1157,6 +1573,9 @@ DTSTART;VALUE=DATE:20290826
 DTEND;VALUE=DATE:20290827
 SUMMARY:📣 National Dog Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Founded in 2004 to celebrate dogs and encourage shelter adoptio
+ n.\nLearn more: https://en.wikipedia.org/w/index.php?search=National+Dog+D
+ ay&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-talk-like-a-pirate-day-20290919@chess-ics
@@ -1165,6 +1584,9 @@ DTSTART;VALUE=DATE:20290919
 DTEND;VALUE=DATE:20290920
 SUMMARY:📣 Talk Like a Pirate Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Tongue-in-cheek day for talking like a pirate\, started in 1995
+  and popularized by humorist Dave Barry.\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Talk+Like+a+Pirate+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-coffee-day-20290929@chess-ics
@@ -1173,6 +1595,8 @@ DTSTART;VALUE=DATE:20290929
 DTEND;VALUE=DATE:20290930
 SUMMARY:📣 National Coffee Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Many coffee shops offer free or discounted coffee.\nLearn more:
+  https://en.wikipedia.org/w/index.php?search=National+Coffee+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-taco-day-20291004@chess-ics
@@ -1181,6 +1605,8 @@ DTSTART;VALUE=DATE:20291004
 DTEND;VALUE=DATE:20291005
 SUMMARY:📣 National Taco Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for tacos\; many restaurants run specials.\nLearn more: h
+ ttps://en.wikipedia.org/w/index.php?search=National+Taco+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-cat-day-20291029@chess-ics
@@ -1189,6 +1615,9 @@ DTSTART;VALUE=DATE:20291029
 DTEND;VALUE=DATE:20291030
 SUMMARY:📣 National Cat Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Founded in 2005 to celebrate cats and encourage shelter adoptio
+ n.\nLearn more: https://en.wikipedia.org/w/index.php?search=National+Cat+D
+ ay&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-d-a-de-los-muertos-20291101@chess-ics
@@ -1197,6 +1626,10 @@ DTSTART;VALUE=DATE:20291101
 DTEND;VALUE=DATE:20291103
 SUMMARY:📣 Día de los Muertos
 TRANSP:TRANSPARENT
+DESCRIPTION:Mexican tradition honoring loved ones who have died. Families b
+ uild ofrendas (altars) with photos\, marigolds\, candles\, sugar skulls an
+ d favorite foods\, and visit graves.\nLearn more: https://en.wikipedia.org
+ /w/index.php?search=D%C3%ADa+de+los+Muertos&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-world-kindness-day-20291113@chess-ics
@@ -1205,6 +1638,9 @@ DTSTART;VALUE=DATE:20291113
 DTEND;VALUE=DATE:20291114
 SUMMARY:📣 World Kindness Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Encourages acts of kindness worldwide\; started in 1998 by the 
+ World Kindness Movement.\nLearn more: https://en.wikipedia.org/w/index.php
+ ?search=World+Kindness+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:marketing-national-cookie-day-20291204@chess-ics
@@ -1213,5 +1649,7 @@ DTSTART;VALUE=DATE:20291204
 DTEND;VALUE=DATE:20291205
 SUMMARY:📣 National Cookie Day
 TRANSP:TRANSPARENT
+DESCRIPTION:A day for cookies\; many bakeries run deals.\nLearn more: https
+ ://en.wikipedia.org/w/index.php?search=National+Cookie+Day&go=Go
 END:VEVENT
 END:VCALENDAR

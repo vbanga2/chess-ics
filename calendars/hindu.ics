@@ -13,8 +13,11 @@ DTSTART;VALUE=DATE:20250114
 DTEND;VALUE=DATE:20250115
 SUMMARY:🕉 Makar Sankranti
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Harvest festival marking the sun's move into Capricorn and long
+ er days. Celebrated with kite flying\, holy river dips and sesame-and-jagg
+ ery sweets.\nDate from India's official holiday list\; some communities ob
+ serve it a day earlier or later.\nLearn more: https://en.wikipedia.org/w/i
+ ndex.php?search=Makar+Sankranti&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-pongal-20250114@chess-ics
@@ -23,8 +26,11 @@ DTSTART;VALUE=DATE:20250114
 DTEND;VALUE=DATE:20250115
 SUMMARY:🕉 Pongal
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Tamil harvest festival thanking the sun. Families boil new rice
+  with milk and jaggery until it overflows\, a sign of abundance.\nDate fro
+ m India's official holiday list\; some communities observe it a day earlie
+ r or later.\nLearn more: https://en.wikipedia.org/w/index.php?search=Ponga
+ l&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-vasant-panchami-20250202@chess-ics
@@ -33,8 +39,11 @@ DTSTART;VALUE=DATE:20250202
 DTEND;VALUE=DATE:20250203
 SUMMARY:🕉 Vasant Panchami
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Welcomes spring and honors Saraswati\, goddess of knowledge and
+  the arts. People wear yellow\, honor books and instruments\, and children
+  often begin learning to write.\nDate from India's official holiday list\;
+  some communities observe it a day earlier or later.\nLearn more: https://
+ en.wikipedia.org/w/index.php?search=Vasant+Panchami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-maha-shivaratri-20250226@chess-ics
@@ -43,8 +52,11 @@ DTSTART;VALUE=DATE:20250226
 DTEND;VALUE=DATE:20250227
 SUMMARY:🕉 Maha Shivaratri
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Great Night of Shiva. Devotees fast\, keep an all-night vigil\,
+  chant and offer milk and bilva leaves to the Shiva lingam.\nDate from Ind
+ ia's official holiday list\; some communities observe it a day earlier or 
+ later.\nLearn more: https://en.wikipedia.org/w/index.php?search=Maha+Shiva
+ ratri&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-holika-dahan-20250313@chess-ics
@@ -53,8 +65,10 @@ DTSTART;VALUE=DATE:20250313
 DTEND;VALUE=DATE:20250314
 SUMMARY:🕉 Holika Dahan
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Bonfire night before Holi\, recalling the burning of the demone
+ ss Holika and the triumph of good over evil.\nDate from India's official h
+ oliday list\; some communities observe it a day earlier or later.\nLearn m
+ ore: https://en.wikipedia.org/w/index.php?search=Holika+Dahan&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-holi-20250314@chess-ics
@@ -63,8 +77,11 @@ DTSTART;VALUE=DATE:20250314
 DTEND;VALUE=DATE:20250315
 SUMMARY:🕉 Holi
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Festival of colors celebrating spring and good over evil. Peopl
+ e throw colored powder and water\, sing\, dance and share sweets like guji
+ ya.\nDate from India's official holiday list\; some communities observe it
+  a day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php
+ ?search=Holi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-ugadi-gudi-padwa-20250330@chess-ics
@@ -73,8 +90,11 @@ DTSTART;VALUE=DATE:20250330
 DTEND;VALUE=DATE:20250331
 SUMMARY:🕉 Ugadi / Gudi Padwa
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:New Year in the Telugu\, Kannada and Marathi calendars. Homes a
+ re decorated\, a gudi flag is raised in Maharashtra\, and a dish of sweet\
+ , sour and bitter flavors is shared.\nDate from India's official holiday l
+ ist\; some communities observe it a day earlier or later.\nLearn more: htt
+ ps://en.wikipedia.org/w/index.php?search=Ugadi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-ram-navami-20250406@chess-ics
@@ -83,8 +103,10 @@ DTSTART;VALUE=DATE:20250406
 DTEND;VALUE=DATE:20250407
 SUMMARY:🕉 Ram Navami
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Birth of Lord Rama. Devotees fast\, read the Ramayana\, sing bh
+ ajans and hold processions.\nDate from India's official holiday list\; som
+ e communities observe it a day earlier or later.\nLearn more: https://en.w
+ ikipedia.org/w/index.php?search=Ram+Navami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-puthandu-tamil-new-year-20250414@chess-ics
@@ -93,8 +115,11 @@ DTSTART;VALUE=DATE:20250414
 DTEND;VALUE=DATE:20250415
 SUMMARY:🕉 Puthandu (Tamil New Year)
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:First day of the Tamil month of Chithirai. Homes are decorated 
+ with kolam designs\, and families share a feast including mango pachadi.\n
+ Date from India's official holiday list\; some communities observe it a da
+ y earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php?sear
+ ch=Puthandu&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-vishu-20250414@chess-ics
@@ -103,8 +128,11 @@ DTSTART;VALUE=DATE:20250414
 DTEND;VALUE=DATE:20250415
 SUMMARY:🕉 Vishu
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Kerala's New Year. The day starts by viewing the Vishukkani\, a
+ n arrangement of fruit\, gold and flowers for prosperity\; elders give mon
+ ey to children.\nDate from India's official holiday list\; some communitie
+ s observe it a day earlier or later.\nLearn more: https://en.wikipedia.org
+ /w/index.php?search=Vishu&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-rath-yatra-20250627@chess-ics
@@ -113,8 +141,11 @@ DTSTART;VALUE=DATE:20250627
 DTEND;VALUE=DATE:20250628
 SUMMARY:🕉 Rath Yatra
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Chariot festival of Lord Jagannath\, famous in Puri\, Odisha. D
+ evotees pull huge wooden chariots carrying the deities through the streets
+ .\nDate from India's official holiday list\; some communities observe it a
+  day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php?s
+ earch=Rath+Yatra&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-raksha-bandhan-20250809@chess-ics
@@ -123,8 +154,11 @@ DTSTART;VALUE=DATE:20250809
 DTEND;VALUE=DATE:20250810
 SUMMARY:🕉 Raksha Bandhan
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Celebrates the bond between siblings. Sisters tie a rakhi threa
+ d on their brothers' wrists\, and brothers give gifts and promise protecti
+ on.\nDate from India's official holiday list\; some communities observe it
+  a day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php
+ ?search=Raksha+Bandhan&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-krishna-janmashtami-20250815@chess-ics
@@ -133,9 +167,12 @@ DTSTART;VALUE=DATE:20250815
 DTEND;VALUE=DATE:20250816
 SUMMARY:🕉 Krishna Janmashtami
 TRANSP:TRANSPARENT
-DESCRIPTION:Vaishnava communities (such as ISKCON) observe it on August 16.
-  Date from India's official holiday list\; some communities observe it a d
- ay earlier or later.
+DESCRIPTION:Birth of Lord Krishna. Devotees fast until midnight\, his hour 
+ of birth\, and sing devotional songs\; in Maharashtra\, human pyramids bre
+ ak a pot of curd (Dahi Handi).\nVaishnava communities (such as ISKCON) obs
+ erve it on August 16. Date from India's official holiday list\; some commu
+ nities observe it a day earlier or later.\nLearn more: https://en.wikipedi
+ a.org/w/index.php?search=Krishna+Janmashtami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-ganesh-chaturthi-20250827@chess-ics
@@ -144,8 +181,11 @@ DTSTART;VALUE=DATE:20250827
 DTEND;VALUE=DATE:20250828
 SUMMARY:🕉 Ganesh Chaturthi
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Birth of Lord Ganesha\, remover of obstacles. Clay idols are wo
+ rshipped at home and in public for up to 10 days\, then immersed in water\
+ ; modak sweets are offered.\nDate from India's official holiday list\; som
+ e communities observe it a day earlier or later.\nLearn more: https://en.w
+ ikipedia.org/w/index.php?search=Ganesh+Chaturthi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-onam-20250905@chess-ics
@@ -154,8 +194,11 @@ DTSTART;VALUE=DATE:20250905
 DTEND;VALUE=DATE:20250906
 SUMMARY:🕉 Onam
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Kerala's harvest festival welcoming the legendary King Mahabali
+ . Celebrated with flower carpets (pookalam)\, a vegetarian feast on banana
+  leaves (sadya) and snake-boat races.\nDate from India's official holiday 
+ list\; some communities observe it a day earlier or later.\nLearn more: ht
+ tps://en.wikipedia.org/w/index.php?search=Onam&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-durga-ashtami-20250930@chess-ics
@@ -164,8 +207,11 @@ DTSTART;VALUE=DATE:20250930
 DTEND;VALUE=DATE:20251001
 SUMMARY:🕉 Durga Ashtami
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Eighth day of Navratri\, honoring Goddess Durga. Many worship y
+ oung girls as forms of the goddess (Kanya Puja)\; a high point of Durga Pu
+ ja in Bengal.\nDate from India's official holiday list\; some communities 
+ observe it a day earlier or later.\nLearn more: https://en.wikipedia.org/w
+ /index.php?search=Durga+Ashtami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-dussehra-vijayadashami-20251002@chess-ics
@@ -174,8 +220,11 @@ DTSTART;VALUE=DATE:20251002
 DTEND;VALUE=DATE:20251003
 SUMMARY:🕉 Dussehra (Vijayadashami)
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Victory of good over evil: Rama's defeat of Ravana and Durga's 
+ victory over Mahishasura. Effigies of Ravana are burned\, and Durga idols 
+ are immersed.\nDate from India's official holiday list\; some communities 
+ observe it a day earlier or later.\nLearn more: https://en.wikipedia.org/w
+ /index.php?search=Vijayadashami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-karwa-chauth-20251010@chess-ics
@@ -184,8 +233,11 @@ DTSTART;VALUE=DATE:20251010
 DTEND;VALUE=DATE:20251011
 SUMMARY:🕉 Karwa Chauth
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Married women\, mainly in North India\, fast from sunrise until
+  moonrise for their husbands' well-being\, breaking the fast after seeing 
+ the moon.\nDate from India's official holiday list\; some communities obse
+ rve it a day earlier or later.\nLearn more: https://en.wikipedia.org/w/ind
+ ex.php?search=Karwa+Chauth&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-diwali-20251020@chess-ics
@@ -194,8 +246,12 @@ DTSTART;VALUE=DATE:20251020
 DTEND;VALUE=DATE:20251021
 SUMMARY:🕉 Diwali
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Festival of Lights\, celebrating light over darkness and Rama's
+  return to Ayodhya\, with worship of Lakshmi\, goddess of wealth. Homes gl
+ ow with lamps\, rangoli and fireworks\; families share sweets and gifts.\n
+ Date from India's official holiday list\; some communities observe it a da
+ y earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php?sear
+ ch=Diwali&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-naraka-chaturdashi-choti-diwali-20251020@chess-ics
@@ -204,8 +260,11 @@ DTSTART;VALUE=DATE:20251020
 DTEND;VALUE=DATE:20251021
 SUMMARY:🕉 Naraka Chaturdashi (Choti Diwali)
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Day before Diwali\, recalling Krishna's defeat of the demon Nar
+ akasura. Marked with early oil baths\, lamps and firecrackers.\nDate from 
+ India's official holiday list\; some communities observe it a day earlier 
+ or later.\nLearn more: https://en.wikipedia.org/w/index.php?search=Naraka+
+ Chaturdashi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-govardhan-puja-20251022@chess-ics
@@ -214,8 +273,11 @@ DTSTART;VALUE=DATE:20251022
 DTEND;VALUE=DATE:20251023
 SUMMARY:🕉 Govardhan Puja
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Day after Diwali\, recalling Krishna lifting Govardhan Hill to 
+ shelter villagers. Devotees offer a 'mountain' of food (Annakut) to Krishn
+ a.\nDate from India's official holiday list\; some communities observe it 
+ a day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php?
+ search=Govardhan+Puja&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-bhai-dooj-20251023@chess-ics
@@ -224,8 +286,11 @@ DTSTART;VALUE=DATE:20251023
 DTEND;VALUE=DATE:20251024
 SUMMARY:🕉 Bhai Dooj
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Siblings' day after Diwali. Sisters put a tilak on their brothe
+ rs' foreheads and pray for their long life\; brothers give gifts.\nDate fr
+ om India's official holiday list\; some communities observe it a day earli
+ er or later.\nLearn more: https://en.wikipedia.org/w/index.php?search=Bhai
+ +Dooj&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-chhath-puja-20251028@chess-ics
@@ -234,8 +299,11 @@ DTSTART;VALUE=DATE:20251028
 DTEND;VALUE=DATE:20251029
 SUMMARY:🕉 Chhath Puja
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Festival of the sun god\, popular in Bihar and eastern India. D
+ evotees fast\, stand in rivers and offer prayers to the setting and rising
+  sun.\nDate from India's official holiday list\; some communities observe 
+ it a day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.p
+ hp?search=Chhath+Puja&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-makar-sankranti-20260114@chess-ics
@@ -244,8 +312,11 @@ DTSTART;VALUE=DATE:20260114
 DTEND;VALUE=DATE:20260115
 SUMMARY:🕉 Makar Sankranti
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Harvest festival marking the sun's move into Capricorn and long
+ er days. Celebrated with kite flying\, holy river dips and sesame-and-jagg
+ ery sweets.\nDate from India's official holiday list\; some communities ob
+ serve it a day earlier or later.\nLearn more: https://en.wikipedia.org/w/i
+ ndex.php?search=Makar+Sankranti&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-pongal-20260114@chess-ics
@@ -254,8 +325,11 @@ DTSTART;VALUE=DATE:20260114
 DTEND;VALUE=DATE:20260115
 SUMMARY:🕉 Pongal
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Tamil harvest festival thanking the sun. Families boil new rice
+  with milk and jaggery until it overflows\, a sign of abundance.\nDate fro
+ m India's official holiday list\; some communities observe it a day earlie
+ r or later.\nLearn more: https://en.wikipedia.org/w/index.php?search=Ponga
+ l&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-vasant-panchami-20260123@chess-ics
@@ -264,8 +338,11 @@ DTSTART;VALUE=DATE:20260123
 DTEND;VALUE=DATE:20260124
 SUMMARY:🕉 Vasant Panchami
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Welcomes spring and honors Saraswati\, goddess of knowledge and
+  the arts. People wear yellow\, honor books and instruments\, and children
+  often begin learning to write.\nDate from India's official holiday list\;
+  some communities observe it a day earlier or later.\nLearn more: https://
+ en.wikipedia.org/w/index.php?search=Vasant+Panchami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-maha-shivaratri-20260215@chess-ics
@@ -274,8 +351,11 @@ DTSTART;VALUE=DATE:20260215
 DTEND;VALUE=DATE:20260216
 SUMMARY:🕉 Maha Shivaratri
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Great Night of Shiva. Devotees fast\, keep an all-night vigil\,
+  chant and offer milk and bilva leaves to the Shiva lingam.\nDate from Ind
+ ia's official holiday list\; some communities observe it a day earlier or 
+ later.\nLearn more: https://en.wikipedia.org/w/index.php?search=Maha+Shiva
+ ratri&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-holika-dahan-20260303@chess-ics
@@ -284,8 +364,10 @@ DTSTART;VALUE=DATE:20260303
 DTEND;VALUE=DATE:20260304
 SUMMARY:🕉 Holika Dahan
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Bonfire night before Holi\, recalling the burning of the demone
+ ss Holika and the triumph of good over evil.\nDate from India's official h
+ oliday list\; some communities observe it a day earlier or later.\nLearn m
+ ore: https://en.wikipedia.org/w/index.php?search=Holika+Dahan&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-holi-20260304@chess-ics
@@ -294,8 +376,11 @@ DTSTART;VALUE=DATE:20260304
 DTEND;VALUE=DATE:20260305
 SUMMARY:🕉 Holi
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Festival of colors celebrating spring and good over evil. Peopl
+ e throw colored powder and water\, sing\, dance and share sweets like guji
+ ya.\nDate from India's official holiday list\; some communities observe it
+  a day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php
+ ?search=Holi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-ugadi-gudi-padwa-20260319@chess-ics
@@ -304,8 +389,11 @@ DTSTART;VALUE=DATE:20260319
 DTEND;VALUE=DATE:20260320
 SUMMARY:🕉 Ugadi / Gudi Padwa
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:New Year in the Telugu\, Kannada and Marathi calendars. Homes a
+ re decorated\, a gudi flag is raised in Maharashtra\, and a dish of sweet\
+ , sour and bitter flavors is shared.\nDate from India's official holiday l
+ ist\; some communities observe it a day earlier or later.\nLearn more: htt
+ ps://en.wikipedia.org/w/index.php?search=Ugadi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-ram-navami-20260326@chess-ics
@@ -314,8 +402,10 @@ DTSTART;VALUE=DATE:20260326
 DTEND;VALUE=DATE:20260327
 SUMMARY:🕉 Ram Navami
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Birth of Lord Rama. Devotees fast\, read the Ramayana\, sing bh
+ ajans and hold processions.\nDate from India's official holiday list\; som
+ e communities observe it a day earlier or later.\nLearn more: https://en.w
+ ikipedia.org/w/index.php?search=Ram+Navami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-puthandu-tamil-new-year-20260414@chess-ics
@@ -324,8 +414,11 @@ DTSTART;VALUE=DATE:20260414
 DTEND;VALUE=DATE:20260415
 SUMMARY:🕉 Puthandu (Tamil New Year)
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:First day of the Tamil month of Chithirai. Homes are decorated 
+ with kolam designs\, and families share a feast including mango pachadi.\n
+ Date from India's official holiday list\; some communities observe it a da
+ y earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php?sear
+ ch=Puthandu&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-vishu-20260415@chess-ics
@@ -334,8 +427,11 @@ DTSTART;VALUE=DATE:20260415
 DTEND;VALUE=DATE:20260416
 SUMMARY:🕉 Vishu
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Kerala's New Year. The day starts by viewing the Vishukkani\, a
+ n arrangement of fruit\, gold and flowers for prosperity\; elders give mon
+ ey to children.\nDate from India's official holiday list\; some communitie
+ s observe it a day earlier or later.\nLearn more: https://en.wikipedia.org
+ /w/index.php?search=Vishu&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-rath-yatra-20260716@chess-ics
@@ -344,8 +440,11 @@ DTSTART;VALUE=DATE:20260716
 DTEND;VALUE=DATE:20260717
 SUMMARY:🕉 Rath Yatra
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Chariot festival of Lord Jagannath\, famous in Puri\, Odisha. D
+ evotees pull huge wooden chariots carrying the deities through the streets
+ .\nDate from India's official holiday list\; some communities observe it a
+  day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php?s
+ earch=Rath+Yatra&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-onam-20260826@chess-ics
@@ -354,8 +453,11 @@ DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:🕉 Onam
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Kerala's harvest festival welcoming the legendary King Mahabali
+ . Celebrated with flower carpets (pookalam)\, a vegetarian feast on banana
+  leaves (sadya) and snake-boat races.\nDate from India's official holiday 
+ list\; some communities observe it a day earlier or later.\nLearn more: ht
+ tps://en.wikipedia.org/w/index.php?search=Onam&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-raksha-bandhan-20260828@chess-ics
@@ -364,8 +466,11 @@ DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:🕉 Raksha Bandhan
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Celebrates the bond between siblings. Sisters tie a rakhi threa
+ d on their brothers' wrists\, and brothers give gifts and promise protecti
+ on.\nDate from India's official holiday list\; some communities observe it
+  a day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php
+ ?search=Raksha+Bandhan&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-krishna-janmashtami-20260904@chess-ics
@@ -374,8 +479,11 @@ DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:🕉 Krishna Janmashtami
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Birth of Lord Krishna. Devotees fast until midnight\, his hour 
+ of birth\, and sing devotional songs\; in Maharashtra\, human pyramids bre
+ ak a pot of curd (Dahi Handi).\nDate from India's official holiday list\; 
+ some communities observe it a day earlier or later.\nLearn more: https://e
+ n.wikipedia.org/w/index.php?search=Krishna+Janmashtami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-ganesh-chaturthi-20260914@chess-ics
@@ -384,8 +492,11 @@ DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:🕉 Ganesh Chaturthi
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Birth of Lord Ganesha\, remover of obstacles. Clay idols are wo
+ rshipped at home and in public for up to 10 days\, then immersed in water\
+ ; modak sweets are offered.\nDate from India's official holiday list\; som
+ e communities observe it a day earlier or later.\nLearn more: https://en.w
+ ikipedia.org/w/index.php?search=Ganesh+Chaturthi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-durga-ashtami-20261019@chess-ics
@@ -394,8 +505,11 @@ DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:🕉 Durga Ashtami
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Eighth day of Navratri\, honoring Goddess Durga. Many worship y
+ oung girls as forms of the goddess (Kanya Puja)\; a high point of Durga Pu
+ ja in Bengal.\nDate from India's official holiday list\; some communities 
+ observe it a day earlier or later.\nLearn more: https://en.wikipedia.org/w
+ /index.php?search=Durga+Ashtami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-dussehra-vijayadashami-20261020@chess-ics
@@ -404,8 +518,11 @@ DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:🕉 Dussehra (Vijayadashami)
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Victory of good over evil: Rama's defeat of Ravana and Durga's 
+ victory over Mahishasura. Effigies of Ravana are burned\, and Durga idols 
+ are immersed.\nDate from India's official holiday list\; some communities 
+ observe it a day earlier or later.\nLearn more: https://en.wikipedia.org/w
+ /index.php?search=Vijayadashami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-karwa-chauth-20261029@chess-ics
@@ -414,8 +531,11 @@ DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:🕉 Karwa Chauth
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Married women\, mainly in North India\, fast from sunrise until
+  moonrise for their husbands' well-being\, breaking the fast after seeing 
+ the moon.\nDate from India's official holiday list\; some communities obse
+ rve it a day earlier or later.\nLearn more: https://en.wikipedia.org/w/ind
+ ex.php?search=Karwa+Chauth&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-diwali-20261108@chess-ics
@@ -424,8 +544,12 @@ DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:🕉 Diwali
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Festival of Lights\, celebrating light over darkness and Rama's
+  return to Ayodhya\, with worship of Lakshmi\, goddess of wealth. Homes gl
+ ow with lamps\, rangoli and fireworks\; families share sweets and gifts.\n
+ Date from India's official holiday list\; some communities observe it a da
+ y earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php?sear
+ ch=Diwali&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-naraka-chaturdashi-choti-diwali-20261108@chess-ics
@@ -434,8 +558,11 @@ DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:🕉 Naraka Chaturdashi (Choti Diwali)
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Day before Diwali\, recalling Krishna's defeat of the demon Nar
+ akasura. Marked with early oil baths\, lamps and firecrackers.\nDate from 
+ India's official holiday list\; some communities observe it a day earlier 
+ or later.\nLearn more: https://en.wikipedia.org/w/index.php?search=Naraka+
+ Chaturdashi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-govardhan-puja-20261110@chess-ics
@@ -444,8 +571,11 @@ DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:🕉 Govardhan Puja
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Day after Diwali\, recalling Krishna lifting Govardhan Hill to 
+ shelter villagers. Devotees offer a 'mountain' of food (Annakut) to Krishn
+ a.\nDate from India's official holiday list\; some communities observe it 
+ a day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php?
+ search=Govardhan+Puja&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-bhai-dooj-20261111@chess-ics
@@ -454,8 +584,11 @@ DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:🕉 Bhai Dooj
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Siblings' day after Diwali. Sisters put a tilak on their brothe
+ rs' foreheads and pray for their long life\; brothers give gifts.\nDate fr
+ om India's official holiday list\; some communities observe it a day earli
+ er or later.\nLearn more: https://en.wikipedia.org/w/index.php?search=Bhai
+ +Dooj&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-chhath-puja-20261115@chess-ics
@@ -464,8 +597,11 @@ DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:🕉 Chhath Puja
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Festival of the sun god\, popular in Bihar and eastern India. D
+ evotees fast\, stand in rivers and offer prayers to the setting and rising
+  sun.\nDate from India's official holiday list\; some communities observe 
+ it a day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.p
+ hp?search=Chhath+Puja&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-makar-sankranti-20270115@chess-ics
@@ -474,8 +610,11 @@ DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:🕉 Makar Sankranti
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Harvest festival marking the sun's move into Capricorn and long
+ er days. Celebrated with kite flying\, holy river dips and sesame-and-jagg
+ ery sweets.\nDate from India's official holiday list\; some communities ob
+ serve it a day earlier or later.\nLearn more: https://en.wikipedia.org/w/i
+ ndex.php?search=Makar+Sankranti&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-pongal-20270115@chess-ics
@@ -484,8 +623,11 @@ DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:🕉 Pongal
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Tamil harvest festival thanking the sun. Families boil new rice
+  with milk and jaggery until it overflows\, a sign of abundance.\nDate fro
+ m India's official holiday list\; some communities observe it a day earlie
+ r or later.\nLearn more: https://en.wikipedia.org/w/index.php?search=Ponga
+ l&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-vasant-panchami-20270211@chess-ics
@@ -494,8 +636,11 @@ DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:🕉 Vasant Panchami
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Welcomes spring and honors Saraswati\, goddess of knowledge and
+  the arts. People wear yellow\, honor books and instruments\, and children
+  often begin learning to write.\nDate from India's official holiday list\;
+  some communities observe it a day earlier or later.\nLearn more: https://
+ en.wikipedia.org/w/index.php?search=Vasant+Panchami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-maha-shivaratri-20270306@chess-ics
@@ -504,8 +649,11 @@ DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:🕉 Maha Shivaratri
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Great Night of Shiva. Devotees fast\, keep an all-night vigil\,
+  chant and offer milk and bilva leaves to the Shiva lingam.\nDate from Ind
+ ia's official holiday list\; some communities observe it a day earlier or 
+ later.\nLearn more: https://en.wikipedia.org/w/index.php?search=Maha+Shiva
+ ratri&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-holika-dahan-20270321@chess-ics
@@ -514,8 +662,10 @@ DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:🕉 Holika Dahan
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Bonfire night before Holi\, recalling the burning of the demone
+ ss Holika and the triumph of good over evil.\nDate from India's official h
+ oliday list\; some communities observe it a day earlier or later.\nLearn m
+ ore: https://en.wikipedia.org/w/index.php?search=Holika+Dahan&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-holi-20270322@chess-ics
@@ -524,8 +674,11 @@ DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:🕉 Holi
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Festival of colors celebrating spring and good over evil. Peopl
+ e throw colored powder and water\, sing\, dance and share sweets like guji
+ ya.\nDate from India's official holiday list\; some communities observe it
+  a day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php
+ ?search=Holi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-ugadi-gudi-padwa-20270407@chess-ics
@@ -534,8 +687,11 @@ DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:🕉 Ugadi / Gudi Padwa
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:New Year in the Telugu\, Kannada and Marathi calendars. Homes a
+ re decorated\, a gudi flag is raised in Maharashtra\, and a dish of sweet\
+ , sour and bitter flavors is shared.\nDate from India's official holiday l
+ ist\; some communities observe it a day earlier or later.\nLearn more: htt
+ ps://en.wikipedia.org/w/index.php?search=Ugadi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-puthandu-tamil-new-year-20270414@chess-ics
@@ -544,8 +700,11 @@ DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:🕉 Puthandu (Tamil New Year)
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:First day of the Tamil month of Chithirai. Homes are decorated 
+ with kolam designs\, and families share a feast including mango pachadi.\n
+ Date from India's official holiday list\; some communities observe it a da
+ y earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php?sear
+ ch=Puthandu&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-ram-navami-20270415@chess-ics
@@ -554,8 +713,10 @@ DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:🕉 Ram Navami
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Birth of Lord Rama. Devotees fast\, read the Ramayana\, sing bh
+ ajans and hold processions.\nDate from India's official holiday list\; som
+ e communities observe it a day earlier or later.\nLearn more: https://en.w
+ ikipedia.org/w/index.php?search=Ram+Navami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-vishu-20270415@chess-ics
@@ -564,8 +725,11 @@ DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:🕉 Vishu
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Kerala's New Year. The day starts by viewing the Vishukkani\, a
+ n arrangement of fruit\, gold and flowers for prosperity\; elders give mon
+ ey to children.\nDate from India's official holiday list\; some communitie
+ s observe it a day earlier or later.\nLearn more: https://en.wikipedia.org
+ /w/index.php?search=Vishu&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-rath-yatra-20270705@chess-ics
@@ -574,8 +738,11 @@ DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270706
 SUMMARY:🕉 Rath Yatra
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Chariot festival of Lord Jagannath\, famous in Puri\, Odisha. D
+ evotees pull huge wooden chariots carrying the deities through the streets
+ .\nDate from India's official holiday list\; some communities observe it a
+  day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php?s
+ earch=Rath+Yatra&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-raksha-bandhan-20270817@chess-ics
@@ -584,8 +751,11 @@ DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 SUMMARY:🕉 Raksha Bandhan
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Celebrates the bond between siblings. Sisters tie a rakhi threa
+ d on their brothers' wrists\, and brothers give gifts and promise protecti
+ on.\nDate from India's official holiday list\; some communities observe it
+  a day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php
+ ?search=Raksha+Bandhan&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-krishna-janmashtami-20270825@chess-ics
@@ -594,8 +764,11 @@ DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 SUMMARY:🕉 Krishna Janmashtami
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Birth of Lord Krishna. Devotees fast until midnight\, his hour 
+ of birth\, and sing devotional songs\; in Maharashtra\, human pyramids bre
+ ak a pot of curd (Dahi Handi).\nDate from India's official holiday list\; 
+ some communities observe it a day earlier or later.\nLearn more: https://e
+ n.wikipedia.org/w/index.php?search=Krishna+Janmashtami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-ganesh-chaturthi-20270904@chess-ics
@@ -604,8 +777,11 @@ DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270905
 SUMMARY:🕉 Ganesh Chaturthi
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Birth of Lord Ganesha\, remover of obstacles. Clay idols are wo
+ rshipped at home and in public for up to 10 days\, then immersed in water\
+ ; modak sweets are offered.\nDate from India's official holiday list\; som
+ e communities observe it a day earlier or later.\nLearn more: https://en.w
+ ikipedia.org/w/index.php?search=Ganesh+Chaturthi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-onam-20270912@chess-ics
@@ -614,8 +790,11 @@ DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270913
 SUMMARY:🕉 Onam
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Kerala's harvest festival welcoming the legendary King Mahabali
+ . Celebrated with flower carpets (pookalam)\, a vegetarian feast on banana
+  leaves (sadya) and snake-boat races.\nDate from India's official holiday 
+ list\; some communities observe it a day earlier or later.\nLearn more: ht
+ tps://en.wikipedia.org/w/index.php?search=Onam&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-durga-ashtami-20271007@chess-ics
@@ -624,8 +803,11 @@ DTSTART;VALUE=DATE:20271007
 DTEND;VALUE=DATE:20271008
 SUMMARY:🕉 Durga Ashtami
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Eighth day of Navratri\, honoring Goddess Durga. Many worship y
+ oung girls as forms of the goddess (Kanya Puja)\; a high point of Durga Pu
+ ja in Bengal.\nDate from India's official holiday list\; some communities 
+ observe it a day earlier or later.\nLearn more: https://en.wikipedia.org/w
+ /index.php?search=Durga+Ashtami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-dussehra-vijayadashami-20271009@chess-ics
@@ -634,8 +816,11 @@ DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271010
 SUMMARY:🕉 Dussehra (Vijayadashami)
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Victory of good over evil: Rama's defeat of Ravana and Durga's 
+ victory over Mahishasura. Effigies of Ravana are burned\, and Durga idols 
+ are immersed.\nDate from India's official holiday list\; some communities 
+ observe it a day earlier or later.\nLearn more: https://en.wikipedia.org/w
+ /index.php?search=Vijayadashami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-karwa-chauth-20271018@chess-ics
@@ -644,8 +829,11 @@ DTSTART;VALUE=DATE:20271018
 DTEND;VALUE=DATE:20271019
 SUMMARY:🕉 Karwa Chauth
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Married women\, mainly in North India\, fast from sunrise until
+  moonrise for their husbands' well-being\, breaking the fast after seeing 
+ the moon.\nDate from India's official holiday list\; some communities obse
+ rve it a day earlier or later.\nLearn more: https://en.wikipedia.org/w/ind
+ ex.php?search=Karwa+Chauth&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-naraka-chaturdashi-choti-diwali-20271028@chess-ics
@@ -654,8 +842,11 @@ DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271029
 SUMMARY:🕉 Naraka Chaturdashi (Choti Diwali)
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Day before Diwali\, recalling Krishna's defeat of the demon Nar
+ akasura. Marked with early oil baths\, lamps and firecrackers.\nDate from 
+ India's official holiday list\; some communities observe it a day earlier 
+ or later.\nLearn more: https://en.wikipedia.org/w/index.php?search=Naraka+
+ Chaturdashi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-diwali-20271029@chess-ics
@@ -664,8 +855,12 @@ DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271030
 SUMMARY:🕉 Diwali
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Festival of Lights\, celebrating light over darkness and Rama's
+  return to Ayodhya\, with worship of Lakshmi\, goddess of wealth. Homes gl
+ ow with lamps\, rangoli and fireworks\; families share sweets and gifts.\n
+ Date from India's official holiday list\; some communities observe it a da
+ y earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php?sear
+ ch=Diwali&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-govardhan-puja-20271030@chess-ics
@@ -674,8 +869,11 @@ DTSTART;VALUE=DATE:20271030
 DTEND;VALUE=DATE:20271031
 SUMMARY:🕉 Govardhan Puja
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Day after Diwali\, recalling Krishna lifting Govardhan Hill to 
+ shelter villagers. Devotees offer a 'mountain' of food (Annakut) to Krishn
+ a.\nDate from India's official holiday list\; some communities observe it 
+ a day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php?
+ search=Govardhan+Puja&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-bhai-dooj-20271031@chess-ics
@@ -684,8 +882,11 @@ DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
 SUMMARY:🕉 Bhai Dooj
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Siblings' day after Diwali. Sisters put a tilak on their brothe
+ rs' foreheads and pray for their long life\; brothers give gifts.\nDate fr
+ om India's official holiday list\; some communities observe it a day earli
+ er or later.\nLearn more: https://en.wikipedia.org/w/index.php?search=Bhai
+ +Dooj&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-chhath-puja-20271104@chess-ics
@@ -694,8 +895,11 @@ DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271105
 SUMMARY:🕉 Chhath Puja
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Festival of the sun god\, popular in Bihar and eastern India. D
+ evotees fast\, stand in rivers and offer prayers to the setting and rising
+  sun.\nDate from India's official holiday list\; some communities observe 
+ it a day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.p
+ hp?search=Chhath+Puja&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-makar-sankranti-20280115@chess-ics
@@ -704,8 +908,11 @@ DTSTART;VALUE=DATE:20280115
 DTEND;VALUE=DATE:20280116
 SUMMARY:🕉 Makar Sankranti
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Harvest festival marking the sun's move into Capricorn and long
+ er days. Celebrated with kite flying\, holy river dips and sesame-and-jagg
+ ery sweets.\nDate from India's official holiday list\; some communities ob
+ serve it a day earlier or later.\nLearn more: https://en.wikipedia.org/w/i
+ ndex.php?search=Makar+Sankranti&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-pongal-20280115@chess-ics
@@ -714,8 +921,11 @@ DTSTART;VALUE=DATE:20280115
 DTEND;VALUE=DATE:20280116
 SUMMARY:🕉 Pongal
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Tamil harvest festival thanking the sun. Families boil new rice
+  with milk and jaggery until it overflows\, a sign of abundance.\nDate fro
+ m India's official holiday list\; some communities observe it a day earlie
+ r or later.\nLearn more: https://en.wikipedia.org/w/index.php?search=Ponga
+ l&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-vasant-panchami-20280131@chess-ics
@@ -724,8 +934,11 @@ DTSTART;VALUE=DATE:20280131
 DTEND;VALUE=DATE:20280201
 SUMMARY:🕉 Vasant Panchami
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Welcomes spring and honors Saraswati\, goddess of knowledge and
+  the arts. People wear yellow\, honor books and instruments\, and children
+  often begin learning to write.\nDate from India's official holiday list\;
+  some communities observe it a day earlier or later.\nLearn more: https://
+ en.wikipedia.org/w/index.php?search=Vasant+Panchami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-maha-shivaratri-20280223@chess-ics
@@ -734,8 +947,11 @@ DTSTART;VALUE=DATE:20280223
 DTEND;VALUE=DATE:20280224
 SUMMARY:🕉 Maha Shivaratri
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Great Night of Shiva. Devotees fast\, keep an all-night vigil\,
+  chant and offer milk and bilva leaves to the Shiva lingam.\nDate from Ind
+ ia's official holiday list\; some communities observe it a day earlier or 
+ later.\nLearn more: https://en.wikipedia.org/w/index.php?search=Maha+Shiva
+ ratri&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-holika-dahan-20280310@chess-ics
@@ -744,8 +960,10 @@ DTSTART;VALUE=DATE:20280310
 DTEND;VALUE=DATE:20280311
 SUMMARY:🕉 Holika Dahan
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Bonfire night before Holi\, recalling the burning of the demone
+ ss Holika and the triumph of good over evil.\nDate from India's official h
+ oliday list\; some communities observe it a day earlier or later.\nLearn m
+ ore: https://en.wikipedia.org/w/index.php?search=Holika+Dahan&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-holi-20280311@chess-ics
@@ -754,8 +972,11 @@ DTSTART;VALUE=DATE:20280311
 DTEND;VALUE=DATE:20280312
 SUMMARY:🕉 Holi
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Festival of colors celebrating spring and good over evil. Peopl
+ e throw colored powder and water\, sing\, dance and share sweets like guji
+ ya.\nDate from India's official holiday list\; some communities observe it
+  a day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php
+ ?search=Holi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-ugadi-gudi-padwa-20280327@chess-ics
@@ -764,8 +985,11 @@ DTSTART;VALUE=DATE:20280327
 DTEND;VALUE=DATE:20280328
 SUMMARY:🕉 Ugadi / Gudi Padwa
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:New Year in the Telugu\, Kannada and Marathi calendars. Homes a
+ re decorated\, a gudi flag is raised in Maharashtra\, and a dish of sweet\
+ , sour and bitter flavors is shared.\nDate from India's official holiday l
+ ist\; some communities observe it a day earlier or later.\nLearn more: htt
+ ps://en.wikipedia.org/w/index.php?search=Ugadi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-ram-navami-20280403@chess-ics
@@ -774,8 +998,10 @@ DTSTART;VALUE=DATE:20280403
 DTEND;VALUE=DATE:20280404
 SUMMARY:🕉 Ram Navami
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Birth of Lord Rama. Devotees fast\, read the Ramayana\, sing bh
+ ajans and hold processions.\nDate from India's official holiday list\; som
+ e communities observe it a day earlier or later.\nLearn more: https://en.w
+ ikipedia.org/w/index.php?search=Ram+Navami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-puthandu-tamil-new-year-20280414@chess-ics
@@ -784,8 +1010,11 @@ DTSTART;VALUE=DATE:20280414
 DTEND;VALUE=DATE:20280415
 SUMMARY:🕉 Puthandu (Tamil New Year)
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:First day of the Tamil month of Chithirai. Homes are decorated 
+ with kolam designs\, and families share a feast including mango pachadi.\n
+ Date from India's official holiday list\; some communities observe it a da
+ y earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php?sear
+ ch=Puthandu&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-vishu-20280414@chess-ics
@@ -794,8 +1023,11 @@ DTSTART;VALUE=DATE:20280414
 DTEND;VALUE=DATE:20280415
 SUMMARY:🕉 Vishu
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Kerala's New Year. The day starts by viewing the Vishukkani\, a
+ n arrangement of fruit\, gold and flowers for prosperity\; elders give mon
+ ey to children.\nDate from India's official holiday list\; some communitie
+ s observe it a day earlier or later.\nLearn more: https://en.wikipedia.org
+ /w/index.php?search=Vishu&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-rath-yatra-20280624@chess-ics
@@ -804,8 +1036,11 @@ DTSTART;VALUE=DATE:20280624
 DTEND;VALUE=DATE:20280625
 SUMMARY:🕉 Rath Yatra
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Chariot festival of Lord Jagannath\, famous in Puri\, Odisha. D
+ evotees pull huge wooden chariots carrying the deities through the streets
+ .\nDate from India's official holiday list\; some communities observe it a
+  day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php?s
+ earch=Rath+Yatra&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-raksha-bandhan-20280805@chess-ics
@@ -814,8 +1049,11 @@ DTSTART;VALUE=DATE:20280805
 DTEND;VALUE=DATE:20280806
 SUMMARY:🕉 Raksha Bandhan
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Celebrates the bond between siblings. Sisters tie a rakhi threa
+ d on their brothers' wrists\, and brothers give gifts and promise protecti
+ on.\nDate from India's official holiday list\; some communities observe it
+  a day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php
+ ?search=Raksha+Bandhan&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-krishna-janmashtami-20280813@chess-ics
@@ -824,8 +1062,11 @@ DTSTART;VALUE=DATE:20280813
 DTEND;VALUE=DATE:20280814
 SUMMARY:🕉 Krishna Janmashtami
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Birth of Lord Krishna. Devotees fast until midnight\, his hour 
+ of birth\, and sing devotional songs\; in Maharashtra\, human pyramids bre
+ ak a pot of curd (Dahi Handi).\nDate from India's official holiday list\; 
+ some communities observe it a day earlier or later.\nLearn more: https://e
+ n.wikipedia.org/w/index.php?search=Krishna+Janmashtami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-ganesh-chaturthi-20280823@chess-ics
@@ -834,8 +1075,11 @@ DTSTART;VALUE=DATE:20280823
 DTEND;VALUE=DATE:20280824
 SUMMARY:🕉 Ganesh Chaturthi
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Birth of Lord Ganesha\, remover of obstacles. Clay idols are wo
+ rshipped at home and in public for up to 10 days\, then immersed in water\
+ ; modak sweets are offered.\nDate from India's official holiday list\; som
+ e communities observe it a day earlier or later.\nLearn more: https://en.w
+ ikipedia.org/w/index.php?search=Ganesh+Chaturthi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-onam-20280901@chess-ics
@@ -844,8 +1088,11 @@ DTSTART;VALUE=DATE:20280901
 DTEND;VALUE=DATE:20280902
 SUMMARY:🕉 Onam
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Kerala's harvest festival welcoming the legendary King Mahabali
+ . Celebrated with flower carpets (pookalam)\, a vegetarian feast on banana
+  leaves (sadya) and snake-boat races.\nDate from India's official holiday 
+ list\; some communities observe it a day earlier or later.\nLearn more: ht
+ tps://en.wikipedia.org/w/index.php?search=Onam&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-durga-ashtami-20280926@chess-ics
@@ -854,8 +1101,11 @@ DTSTART;VALUE=DATE:20280926
 DTEND;VALUE=DATE:20280927
 SUMMARY:🕉 Durga Ashtami
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Eighth day of Navratri\, honoring Goddess Durga. Many worship y
+ oung girls as forms of the goddess (Kanya Puja)\; a high point of Durga Pu
+ ja in Bengal.\nDate from India's official holiday list\; some communities 
+ observe it a day earlier or later.\nLearn more: https://en.wikipedia.org/w
+ /index.php?search=Durga+Ashtami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-dussehra-vijayadashami-20280927@chess-ics
@@ -864,8 +1114,11 @@ DTSTART;VALUE=DATE:20280927
 DTEND;VALUE=DATE:20280928
 SUMMARY:🕉 Dussehra (Vijayadashami)
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Victory of good over evil: Rama's defeat of Ravana and Durga's 
+ victory over Mahishasura. Effigies of Ravana are burned\, and Durga idols 
+ are immersed.\nDate from India's official holiday list\; some communities 
+ observe it a day earlier or later.\nLearn more: https://en.wikipedia.org/w
+ /index.php?search=Vijayadashami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-karwa-chauth-20281007@chess-ics
@@ -874,8 +1127,11 @@ DTSTART;VALUE=DATE:20281007
 DTEND;VALUE=DATE:20281008
 SUMMARY:🕉 Karwa Chauth
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Married women\, mainly in North India\, fast from sunrise until
+  moonrise for their husbands' well-being\, breaking the fast after seeing 
+ the moon.\nDate from India's official holiday list\; some communities obse
+ rve it a day earlier or later.\nLearn more: https://en.wikipedia.org/w/ind
+ ex.php?search=Karwa+Chauth&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-diwali-20281017@chess-ics
@@ -884,8 +1140,12 @@ DTSTART;VALUE=DATE:20281017
 DTEND;VALUE=DATE:20281018
 SUMMARY:🕉 Diwali
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Festival of Lights\, celebrating light over darkness and Rama's
+  return to Ayodhya\, with worship of Lakshmi\, goddess of wealth. Homes gl
+ ow with lamps\, rangoli and fireworks\; families share sweets and gifts.\n
+ Date from India's official holiday list\; some communities observe it a da
+ y earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php?sear
+ ch=Diwali&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-naraka-chaturdashi-choti-diwali-20281017@chess-ics
@@ -894,8 +1154,11 @@ DTSTART;VALUE=DATE:20281017
 DTEND;VALUE=DATE:20281018
 SUMMARY:🕉 Naraka Chaturdashi (Choti Diwali)
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Day before Diwali\, recalling Krishna's defeat of the demon Nar
+ akasura. Marked with early oil baths\, lamps and firecrackers.\nDate from 
+ India's official holiday list\; some communities observe it a day earlier 
+ or later.\nLearn more: https://en.wikipedia.org/w/index.php?search=Naraka+
+ Chaturdashi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-govardhan-puja-20281018@chess-ics
@@ -904,8 +1167,11 @@ DTSTART;VALUE=DATE:20281018
 DTEND;VALUE=DATE:20281019
 SUMMARY:🕉 Govardhan Puja
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Day after Diwali\, recalling Krishna lifting Govardhan Hill to 
+ shelter villagers. Devotees offer a 'mountain' of food (Annakut) to Krishn
+ a.\nDate from India's official holiday list\; some communities observe it 
+ a day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php?
+ search=Govardhan+Puja&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-bhai-dooj-20281019@chess-ics
@@ -914,8 +1180,11 @@ DTSTART;VALUE=DATE:20281019
 DTEND;VALUE=DATE:20281020
 SUMMARY:🕉 Bhai Dooj
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Siblings' day after Diwali. Sisters put a tilak on their brothe
+ rs' foreheads and pray for their long life\; brothers give gifts.\nDate fr
+ om India's official holiday list\; some communities observe it a day earli
+ er or later.\nLearn more: https://en.wikipedia.org/w/index.php?search=Bhai
+ +Dooj&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-chhath-puja-20281023@chess-ics
@@ -924,8 +1193,11 @@ DTSTART;VALUE=DATE:20281023
 DTEND;VALUE=DATE:20281024
 SUMMARY:🕉 Chhath Puja
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Festival of the sun god\, popular in Bihar and eastern India. D
+ evotees fast\, stand in rivers and offer prayers to the setting and rising
+  sun.\nDate from India's official holiday list\; some communities observe 
+ it a day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.p
+ hp?search=Chhath+Puja&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-makar-sankranti-20290114@chess-ics
@@ -934,8 +1206,11 @@ DTSTART;VALUE=DATE:20290114
 DTEND;VALUE=DATE:20290115
 SUMMARY:🕉 Makar Sankranti
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Harvest festival marking the sun's move into Capricorn and long
+ er days. Celebrated with kite flying\, holy river dips and sesame-and-jagg
+ ery sweets.\nDate from India's official holiday list\; some communities ob
+ serve it a day earlier or later.\nLearn more: https://en.wikipedia.org/w/i
+ ndex.php?search=Makar+Sankranti&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-pongal-20290114@chess-ics
@@ -944,8 +1219,11 @@ DTSTART;VALUE=DATE:20290114
 DTEND;VALUE=DATE:20290115
 SUMMARY:🕉 Pongal
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Tamil harvest festival thanking the sun. Families boil new rice
+  with milk and jaggery until it overflows\, a sign of abundance.\nDate fro
+ m India's official holiday list\; some communities observe it a day earlie
+ r or later.\nLearn more: https://en.wikipedia.org/w/index.php?search=Ponga
+ l&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-vasant-panchami-20290119@chess-ics
@@ -954,8 +1232,11 @@ DTSTART;VALUE=DATE:20290119
 DTEND;VALUE=DATE:20290120
 SUMMARY:🕉 Vasant Panchami
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Welcomes spring and honors Saraswati\, goddess of knowledge and
+  the arts. People wear yellow\, honor books and instruments\, and children
+  often begin learning to write.\nDate from India's official holiday list\;
+  some communities observe it a day earlier or later.\nLearn more: https://
+ en.wikipedia.org/w/index.php?search=Vasant+Panchami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-maha-shivaratri-20290211@chess-ics
@@ -964,8 +1245,11 @@ DTSTART;VALUE=DATE:20290211
 DTEND;VALUE=DATE:20290212
 SUMMARY:🕉 Maha Shivaratri
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Great Night of Shiva. Devotees fast\, keep an all-night vigil\,
+  chant and offer milk and bilva leaves to the Shiva lingam.\nDate from Ind
+ ia's official holiday list\; some communities observe it a day earlier or 
+ later.\nLearn more: https://en.wikipedia.org/w/index.php?search=Maha+Shiva
+ ratri&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-holika-dahan-20290228@chess-ics
@@ -974,8 +1258,10 @@ DTSTART;VALUE=DATE:20290228
 DTEND;VALUE=DATE:20290301
 SUMMARY:🕉 Holika Dahan
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Bonfire night before Holi\, recalling the burning of the demone
+ ss Holika and the triumph of good over evil.\nDate from India's official h
+ oliday list\; some communities observe it a day earlier or later.\nLearn m
+ ore: https://en.wikipedia.org/w/index.php?search=Holika+Dahan&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-holi-20290301@chess-ics
@@ -984,8 +1270,11 @@ DTSTART;VALUE=DATE:20290301
 DTEND;VALUE=DATE:20290302
 SUMMARY:🕉 Holi
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Festival of colors celebrating spring and good over evil. Peopl
+ e throw colored powder and water\, sing\, dance and share sweets like guji
+ ya.\nDate from India's official holiday list\; some communities observe it
+  a day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php
+ ?search=Holi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-puthandu-tamil-new-year-20290414@chess-ics
@@ -994,8 +1283,11 @@ DTSTART;VALUE=DATE:20290414
 DTEND;VALUE=DATE:20290415
 SUMMARY:🕉 Puthandu (Tamil New Year)
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:First day of the Tamil month of Chithirai. Homes are decorated 
+ with kolam designs\, and families share a feast including mango pachadi.\n
+ Date from India's official holiday list\; some communities observe it a da
+ y earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php?sear
+ ch=Puthandu&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-ugadi-gudi-padwa-20290414@chess-ics
@@ -1004,8 +1296,11 @@ DTSTART;VALUE=DATE:20290414
 DTEND;VALUE=DATE:20290415
 SUMMARY:🕉 Ugadi / Gudi Padwa
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:New Year in the Telugu\, Kannada and Marathi calendars. Homes a
+ re decorated\, a gudi flag is raised in Maharashtra\, and a dish of sweet\
+ , sour and bitter flavors is shared.\nDate from India's official holiday l
+ ist\; some communities observe it a day earlier or later.\nLearn more: htt
+ ps://en.wikipedia.org/w/index.php?search=Ugadi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-vishu-20290414@chess-ics
@@ -1014,8 +1309,11 @@ DTSTART;VALUE=DATE:20290414
 DTEND;VALUE=DATE:20290415
 SUMMARY:🕉 Vishu
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Kerala's New Year. The day starts by viewing the Vishukkani\, a
+ n arrangement of fruit\, gold and flowers for prosperity\; elders give mon
+ ey to children.\nDate from India's official holiday list\; some communitie
+ s observe it a day earlier or later.\nLearn more: https://en.wikipedia.org
+ /w/index.php?search=Vishu&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-ram-navami-20290422@chess-ics
@@ -1024,8 +1322,10 @@ DTSTART;VALUE=DATE:20290422
 DTEND;VALUE=DATE:20290423
 SUMMARY:🕉 Ram Navami
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Birth of Lord Rama. Devotees fast\, read the Ramayana\, sing bh
+ ajans and hold processions.\nDate from India's official holiday list\; som
+ e communities observe it a day earlier or later.\nLearn more: https://en.w
+ ikipedia.org/w/index.php?search=Ram+Navami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-rath-yatra-20290713@chess-ics
@@ -1034,8 +1334,11 @@ DTSTART;VALUE=DATE:20290713
 DTEND;VALUE=DATE:20290714
 SUMMARY:🕉 Rath Yatra
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Chariot festival of Lord Jagannath\, famous in Puri\, Odisha. D
+ evotees pull huge wooden chariots carrying the deities through the streets
+ .\nDate from India's official holiday list\; some communities observe it a
+  day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php?s
+ earch=Rath+Yatra&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-onam-20290822@chess-ics
@@ -1044,8 +1347,11 @@ DTSTART;VALUE=DATE:20290822
 DTEND;VALUE=DATE:20290823
 SUMMARY:🕉 Onam
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Kerala's harvest festival welcoming the legendary King Mahabali
+ . Celebrated with flower carpets (pookalam)\, a vegetarian feast on banana
+  leaves (sadya) and snake-boat races.\nDate from India's official holiday 
+ list\; some communities observe it a day earlier or later.\nLearn more: ht
+ tps://en.wikipedia.org/w/index.php?search=Onam&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-raksha-bandhan-20290823@chess-ics
@@ -1054,8 +1360,11 @@ DTSTART;VALUE=DATE:20290823
 DTEND;VALUE=DATE:20290824
 SUMMARY:🕉 Raksha Bandhan
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Celebrates the bond between siblings. Sisters tie a rakhi threa
+ d on their brothers' wrists\, and brothers give gifts and promise protecti
+ on.\nDate from India's official holiday list\; some communities observe it
+  a day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php
+ ?search=Raksha+Bandhan&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-krishna-janmashtami-20290901@chess-ics
@@ -1064,8 +1373,11 @@ DTSTART;VALUE=DATE:20290901
 DTEND;VALUE=DATE:20290902
 SUMMARY:🕉 Krishna Janmashtami
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Birth of Lord Krishna. Devotees fast until midnight\, his hour 
+ of birth\, and sing devotional songs\; in Maharashtra\, human pyramids bre
+ ak a pot of curd (Dahi Handi).\nDate from India's official holiday list\; 
+ some communities observe it a day earlier or later.\nLearn more: https://e
+ n.wikipedia.org/w/index.php?search=Krishna+Janmashtami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-ganesh-chaturthi-20290911@chess-ics
@@ -1074,8 +1386,11 @@ DTSTART;VALUE=DATE:20290911
 DTEND;VALUE=DATE:20290912
 SUMMARY:🕉 Ganesh Chaturthi
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Birth of Lord Ganesha\, remover of obstacles. Clay idols are wo
+ rshipped at home and in public for up to 10 days\, then immersed in water\
+ ; modak sweets are offered.\nDate from India's official holiday list\; som
+ e communities observe it a day earlier or later.\nLearn more: https://en.w
+ ikipedia.org/w/index.php?search=Ganesh+Chaturthi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-durga-ashtami-20291014@chess-ics
@@ -1084,8 +1399,11 @@ DTSTART;VALUE=DATE:20291014
 DTEND;VALUE=DATE:20291015
 SUMMARY:🕉 Durga Ashtami
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Eighth day of Navratri\, honoring Goddess Durga. Many worship y
+ oung girls as forms of the goddess (Kanya Puja)\; a high point of Durga Pu
+ ja in Bengal.\nDate from India's official holiday list\; some communities 
+ observe it a day earlier or later.\nLearn more: https://en.wikipedia.org/w
+ /index.php?search=Durga+Ashtami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-dussehra-vijayadashami-20291016@chess-ics
@@ -1094,8 +1412,11 @@ DTSTART;VALUE=DATE:20291016
 DTEND;VALUE=DATE:20291017
 SUMMARY:🕉 Dussehra (Vijayadashami)
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Victory of good over evil: Rama's defeat of Ravana and Durga's 
+ victory over Mahishasura. Effigies of Ravana are burned\, and Durga idols 
+ are immersed.\nDate from India's official holiday list\; some communities 
+ observe it a day earlier or later.\nLearn more: https://en.wikipedia.org/w
+ /index.php?search=Vijayadashami&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-karwa-chauth-20291026@chess-ics
@@ -1104,8 +1425,11 @@ DTSTART;VALUE=DATE:20291026
 DTEND;VALUE=DATE:20291027
 SUMMARY:🕉 Karwa Chauth
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Married women\, mainly in North India\, fast from sunrise until
+  moonrise for their husbands' well-being\, breaking the fast after seeing 
+ the moon.\nDate from India's official holiday list\; some communities obse
+ rve it a day earlier or later.\nLearn more: https://en.wikipedia.org/w/ind
+ ex.php?search=Karwa+Chauth&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-diwali-20291105@chess-ics
@@ -1114,8 +1438,12 @@ DTSTART;VALUE=DATE:20291105
 DTEND;VALUE=DATE:20291106
 SUMMARY:🕉 Diwali
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Festival of Lights\, celebrating light over darkness and Rama's
+  return to Ayodhya\, with worship of Lakshmi\, goddess of wealth. Homes gl
+ ow with lamps\, rangoli and fireworks\; families share sweets and gifts.\n
+ Date from India's official holiday list\; some communities observe it a da
+ y earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php?sear
+ ch=Diwali&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-naraka-chaturdashi-choti-diwali-20291105@chess-ics
@@ -1124,8 +1452,11 @@ DTSTART;VALUE=DATE:20291105
 DTEND;VALUE=DATE:20291106
 SUMMARY:🕉 Naraka Chaturdashi (Choti Diwali)
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Day before Diwali\, recalling Krishna's defeat of the demon Nar
+ akasura. Marked with early oil baths\, lamps and firecrackers.\nDate from 
+ India's official holiday list\; some communities observe it a day earlier 
+ or later.\nLearn more: https://en.wikipedia.org/w/index.php?search=Naraka+
+ Chaturdashi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-govardhan-puja-20291106@chess-ics
@@ -1134,8 +1465,11 @@ DTSTART;VALUE=DATE:20291106
 DTEND;VALUE=DATE:20291107
 SUMMARY:🕉 Govardhan Puja
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Day after Diwali\, recalling Krishna lifting Govardhan Hill to 
+ shelter villagers. Devotees offer a 'mountain' of food (Annakut) to Krishn
+ a.\nDate from India's official holiday list\; some communities observe it 
+ a day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.php?
+ search=Govardhan+Puja&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-bhai-dooj-20291107@chess-ics
@@ -1144,8 +1478,11 @@ DTSTART;VALUE=DATE:20291107
 DTEND;VALUE=DATE:20291108
 SUMMARY:🕉 Bhai Dooj
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Siblings' day after Diwali. Sisters put a tilak on their brothe
+ rs' foreheads and pray for their long life\; brothers give gifts.\nDate fr
+ om India's official holiday list\; some communities observe it a day earli
+ er or later.\nLearn more: https://en.wikipedia.org/w/index.php?search=Bhai
+ +Dooj&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:hindu-chhath-puja-20291111@chess-ics
@@ -1154,7 +1491,10 @@ DTSTART;VALUE=DATE:20291111
 DTEND;VALUE=DATE:20291112
 SUMMARY:🕉 Chhath Puja
 TRANSP:TRANSPARENT
-DESCRIPTION:Date from India's official holiday list\; some communities obse
- rve it a day earlier or later.
+DESCRIPTION:Festival of the sun god\, popular in Bihar and eastern India. D
+ evotees fast\, stand in rivers and offer prayers to the setting and rising
+  sun.\nDate from India's official holiday list\; some communities observe 
+ it a day earlier or later.\nLearn more: https://en.wikipedia.org/w/index.p
+ hp?search=Chhath+Puja&go=Go
 END:VEVENT
 END:VCALENDAR

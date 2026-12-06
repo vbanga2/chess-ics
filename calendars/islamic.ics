@@ -13,8 +13,12 @@ DTSTART;VALUE=DATE:20250127
 DTEND;VALUE=DATE:20250128
 SUMMARY:☪ Isra and Mi'raj
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Recalls the Prophet Muhammad's night journey to Jerusalem and a
+ scent to heaven\, when the five daily prayers were given. Observed with pr
+ ayer and retelling the story.\nBegins at sundown the evening before. Based
+  on the Umm al-Qura calendar\; local moon sighting can move it by a day.\n
+ Learn more: https://en.wikipedia.org/w/index.php?search=Isra+and+Mi%27raj&
+ go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-shab-e-barat-20250214@chess-ics
@@ -23,8 +27,11 @@ DTSTART;VALUE=DATE:20250214
 DTEND;VALUE=DATE:20250215
 SUMMARY:☪ Shab-e-Barat
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Night of Forgiveness in mid-Sha'ban\, observed especially in So
+ uth Asia with night prayers\, visits to graves and charity.\nBegins at sun
+ down the evening before. Based on the Umm al-Qura calendar\; local moon si
+ ghting can move it by a day.\nLearn more: https://en.wikipedia.org/w/index
+ .php?search=Shab-e-Barat&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-ramadan-begins-20250301@chess-ics
@@ -33,8 +40,11 @@ DTSTART;VALUE=DATE:20250301
 DTEND;VALUE=DATE:20250302
 SUMMARY:☪ Ramadan begins
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:First day of Ramadan\, the month of fasting from dawn to sunset
+ \, prayer\, Quran reading and charity. Each fast is broken at sunset with 
+ an iftar meal.\nBegins at sundown the evening before. Based on the Umm al-
+ Qura calendar\; local moon sighting can move it by a day.\nLearn more: htt
+ ps://en.wikipedia.org/w/index.php?search=Ramadan+begins&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-laylat-al-qadr-20250327@chess-ics
@@ -43,9 +53,12 @@ DTSTART;VALUE=DATE:20250327
 DTEND;VALUE=DATE:20250328
 SUMMARY:☪ Laylat al-Qadr
 TRANSP:TRANSPARENT
-DESCRIPTION:Commonly observed on the 27th night of Ramadan. Begins at sundo
- wn the evening before. Based on the Umm al-Qura calendar\; local moon sigh
- ting can move it by a day.
+DESCRIPTION:Night of Power\, when the first verses of the Quran were reveal
+ ed\, described as better than a thousand months. Muslims spend it in praye
+ r.\nCommonly observed on the 27th night of Ramadan. Begins at sundown the 
+ evening before. Based on the Umm al-Qura calendar\; local moon sighting ca
+ n move it by a day.\nLearn more: https://en.wikipedia.org/w/index.php?sear
+ ch=Laylat+al-Qadr&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-eid-al-fitr-20250330@chess-ics
@@ -54,8 +67,11 @@ DTSTART;VALUE=DATE:20250330
 DTEND;VALUE=DATE:20250331
 SUMMARY:☪ Eid al-Fitr
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Festival ending Ramadan. Starts with a morning prayer\; familie
+ s give charity (zakat al-fitr)\, wear new clothes\, visit and feast.\nBegi
+ ns at sundown the evening before. Based on the Umm al-Qura calendar\; loca
+ l moon sighting can move it by a day.\nLearn more: https://en.wikipedia.or
+ g/w/index.php?search=Eid+al-Fitr&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-day-of-arafah-20250605@chess-ics
@@ -64,8 +80,11 @@ DTSTART;VALUE=DATE:20250605
 DTEND;VALUE=DATE:20250606
 SUMMARY:☪ Day of Arafah
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Most important day of the Hajj\, when pilgrims gather on the pl
+ ain of Arafat to pray. Muslims not on Hajj often fast.\nBegins at sundown 
+ the evening before. Based on the Umm al-Qura calendar\; local moon sightin
+ g can move it by a day.\nLearn more: https://en.wikipedia.org/w/index.php?
+ search=Day+of+Arafah&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-eid-al-adha-20250606@chess-ics
@@ -74,8 +93,12 @@ DTSTART;VALUE=DATE:20250606
 DTEND;VALUE=DATE:20250607
 SUMMARY:☪ Eid al-Adha
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Festival of Sacrifice honoring Abraham's willingness to sacrifi
+ ce his son. Marked with prayer and an animal sacrifice (qurbani) whose mea
+ t is shared with family and people in need.\nBegins at sundown the evening
+  before. Based on the Umm al-Qura calendar\; local moon sighting can move 
+ it by a day.\nLearn more: https://en.wikipedia.org/w/index.php?search=Eid+
+ al-Adha&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-islamic-new-year-20250626@chess-ics
@@ -84,8 +107,11 @@ DTSTART;VALUE=DATE:20250626
 DTEND;VALUE=DATE:20250627
 SUMMARY:☪ Islamic New Year
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Start of the Hijri year\, counted from the Prophet Muhammad's m
+ igration from Mecca to Medina in 622 CE. Usually a quiet day of reflection
+ .\nBegins at sundown the evening before. Based on the Umm al-Qura calendar
+ \; local moon sighting can move it by a day.\nLearn more: https://en.wikip
+ edia.org/w/index.php?search=Islamic+New+Year&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-ashura-20250705@chess-ics
@@ -94,8 +120,11 @@ DTSTART;VALUE=DATE:20250705
 DTEND;VALUE=DATE:20250706
 SUMMARY:☪ Ashura
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:10th of Muharram. Many Sunni Muslims fast\, recalling Moses' de
+ liverance\; Shia Muslims mourn the martyrdom of Imam Husayn at Karbala wit
+ h gatherings and processions.\nBegins at sundown the evening before. Based
+  on the Umm al-Qura calendar\; local moon sighting can move it by a day.\n
+ Learn more: https://en.wikipedia.org/w/index.php?search=Ashura&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-mawlid-an-nabi-20250904@chess-ics
@@ -104,8 +133,11 @@ DTSTART;VALUE=DATE:20250904
 DTEND;VALUE=DATE:20250905
 SUMMARY:☪ Mawlid an-Nabi
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Celebrates the Prophet Muhammad's birth with gatherings\, poetr
+ y\, sermons and shared food (many Shia mark it on the 17th\; some Muslims 
+ don't observe it).\nBegins at sundown the evening before. Based on the Umm
+  al-Qura calendar\; local moon sighting can move it by a day.\nLearn more:
+  https://en.wikipedia.org/w/index.php?search=Mawlid+an-Nabi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-isra-and-mi-raj-20260116@chess-ics
@@ -114,8 +146,12 @@ DTSTART;VALUE=DATE:20260116
 DTEND;VALUE=DATE:20260117
 SUMMARY:☪ Isra and Mi'raj
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Recalls the Prophet Muhammad's night journey to Jerusalem and a
+ scent to heaven\, when the five daily prayers were given. Observed with pr
+ ayer and retelling the story.\nBegins at sundown the evening before. Based
+  on the Umm al-Qura calendar\; local moon sighting can move it by a day.\n
+ Learn more: https://en.wikipedia.org/w/index.php?search=Isra+and+Mi%27raj&
+ go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-shab-e-barat-20260203@chess-ics
@@ -124,8 +160,11 @@ DTSTART;VALUE=DATE:20260203
 DTEND;VALUE=DATE:20260204
 SUMMARY:☪ Shab-e-Barat
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Night of Forgiveness in mid-Sha'ban\, observed especially in So
+ uth Asia with night prayers\, visits to graves and charity.\nBegins at sun
+ down the evening before. Based on the Umm al-Qura calendar\; local moon si
+ ghting can move it by a day.\nLearn more: https://en.wikipedia.org/w/index
+ .php?search=Shab-e-Barat&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-ramadan-begins-20260218@chess-ics
@@ -134,8 +173,11 @@ DTSTART;VALUE=DATE:20260218
 DTEND;VALUE=DATE:20260219
 SUMMARY:☪ Ramadan begins
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:First day of Ramadan\, the month of fasting from dawn to sunset
+ \, prayer\, Quran reading and charity. Each fast is broken at sunset with 
+ an iftar meal.\nBegins at sundown the evening before. Based on the Umm al-
+ Qura calendar\; local moon sighting can move it by a day.\nLearn more: htt
+ ps://en.wikipedia.org/w/index.php?search=Ramadan+begins&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-laylat-al-qadr-20260316@chess-ics
@@ -144,9 +186,12 @@ DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:☪ Laylat al-Qadr
 TRANSP:TRANSPARENT
-DESCRIPTION:Commonly observed on the 27th night of Ramadan. Begins at sundo
- wn the evening before. Based on the Umm al-Qura calendar\; local moon sigh
- ting can move it by a day.
+DESCRIPTION:Night of Power\, when the first verses of the Quran were reveal
+ ed\, described as better than a thousand months. Muslims spend it in praye
+ r.\nCommonly observed on the 27th night of Ramadan. Begins at sundown the 
+ evening before. Based on the Umm al-Qura calendar\; local moon sighting ca
+ n move it by a day.\nLearn more: https://en.wikipedia.org/w/index.php?sear
+ ch=Laylat+al-Qadr&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-eid-al-fitr-20260320@chess-ics
@@ -155,8 +200,11 @@ DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:☪ Eid al-Fitr
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Festival ending Ramadan. Starts with a morning prayer\; familie
+ s give charity (zakat al-fitr)\, wear new clothes\, visit and feast.\nBegi
+ ns at sundown the evening before. Based on the Umm al-Qura calendar\; loca
+ l moon sighting can move it by a day.\nLearn more: https://en.wikipedia.or
+ g/w/index.php?search=Eid+al-Fitr&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-day-of-arafah-20260526@chess-ics
@@ -165,8 +213,11 @@ DTSTART;VALUE=DATE:20260526
 DTEND;VALUE=DATE:20260527
 SUMMARY:☪ Day of Arafah
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Most important day of the Hajj\, when pilgrims gather on the pl
+ ain of Arafat to pray. Muslims not on Hajj often fast.\nBegins at sundown 
+ the evening before. Based on the Umm al-Qura calendar\; local moon sightin
+ g can move it by a day.\nLearn more: https://en.wikipedia.org/w/index.php?
+ search=Day+of+Arafah&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-eid-al-adha-20260527@chess-ics
@@ -175,8 +226,12 @@ DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
 SUMMARY:☪ Eid al-Adha
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Festival of Sacrifice honoring Abraham's willingness to sacrifi
+ ce his son. Marked with prayer and an animal sacrifice (qurbani) whose mea
+ t is shared with family and people in need.\nBegins at sundown the evening
+  before. Based on the Umm al-Qura calendar\; local moon sighting can move 
+ it by a day.\nLearn more: https://en.wikipedia.org/w/index.php?search=Eid+
+ al-Adha&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-islamic-new-year-20260616@chess-ics
@@ -185,8 +240,11 @@ DTSTART;VALUE=DATE:20260616
 DTEND;VALUE=DATE:20260617
 SUMMARY:☪ Islamic New Year
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Start of the Hijri year\, counted from the Prophet Muhammad's m
+ igration from Mecca to Medina in 622 CE. Usually a quiet day of reflection
+ .\nBegins at sundown the evening before. Based on the Umm al-Qura calendar
+ \; local moon sighting can move it by a day.\nLearn more: https://en.wikip
+ edia.org/w/index.php?search=Islamic+New+Year&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-ashura-20260625@chess-ics
@@ -195,8 +253,11 @@ DTSTART;VALUE=DATE:20260625
 DTEND;VALUE=DATE:20260626
 SUMMARY:☪ Ashura
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:10th of Muharram. Many Sunni Muslims fast\, recalling Moses' de
+ liverance\; Shia Muslims mourn the martyrdom of Imam Husayn at Karbala wit
+ h gatherings and processions.\nBegins at sundown the evening before. Based
+  on the Umm al-Qura calendar\; local moon sighting can move it by a day.\n
+ Learn more: https://en.wikipedia.org/w/index.php?search=Ashura&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-mawlid-an-nabi-20260825@chess-ics
@@ -205,8 +266,11 @@ DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
 SUMMARY:☪ Mawlid an-Nabi
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Celebrates the Prophet Muhammad's birth with gatherings\, poetr
+ y\, sermons and shared food (many Shia mark it on the 17th\; some Muslims 
+ don't observe it).\nBegins at sundown the evening before. Based on the Umm
+  al-Qura calendar\; local moon sighting can move it by a day.\nLearn more:
+  https://en.wikipedia.org/w/index.php?search=Mawlid+an-Nabi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-isra-and-mi-raj-20270105@chess-ics
@@ -215,8 +279,12 @@ DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:☪ Isra and Mi'raj
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Recalls the Prophet Muhammad's night journey to Jerusalem and a
+ scent to heaven\, when the five daily prayers were given. Observed with pr
+ ayer and retelling the story.\nBegins at sundown the evening before. Based
+  on the Umm al-Qura calendar\; local moon sighting can move it by a day.\n
+ Learn more: https://en.wikipedia.org/w/index.php?search=Isra+and+Mi%27raj&
+ go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-shab-e-barat-20270123@chess-ics
@@ -225,8 +293,11 @@ DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:☪ Shab-e-Barat
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Night of Forgiveness in mid-Sha'ban\, observed especially in So
+ uth Asia with night prayers\, visits to graves and charity.\nBegins at sun
+ down the evening before. Based on the Umm al-Qura calendar\; local moon si
+ ghting can move it by a day.\nLearn more: https://en.wikipedia.org/w/index
+ .php?search=Shab-e-Barat&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-ramadan-begins-20270208@chess-ics
@@ -235,8 +306,11 @@ DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:☪ Ramadan begins
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:First day of Ramadan\, the month of fasting from dawn to sunset
+ \, prayer\, Quran reading and charity. Each fast is broken at sunset with 
+ an iftar meal.\nBegins at sundown the evening before. Based on the Umm al-
+ Qura calendar\; local moon sighting can move it by a day.\nLearn more: htt
+ ps://en.wikipedia.org/w/index.php?search=Ramadan+begins&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-laylat-al-qadr-20270306@chess-ics
@@ -245,9 +319,12 @@ DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:☪ Laylat al-Qadr
 TRANSP:TRANSPARENT
-DESCRIPTION:Commonly observed on the 27th night of Ramadan. Begins at sundo
- wn the evening before. Based on the Umm al-Qura calendar\; local moon sigh
- ting can move it by a day.
+DESCRIPTION:Night of Power\, when the first verses of the Quran were reveal
+ ed\, described as better than a thousand months. Muslims spend it in praye
+ r.\nCommonly observed on the 27th night of Ramadan. Begins at sundown the 
+ evening before. Based on the Umm al-Qura calendar\; local moon sighting ca
+ n move it by a day.\nLearn more: https://en.wikipedia.org/w/index.php?sear
+ ch=Laylat+al-Qadr&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-eid-al-fitr-20270309@chess-ics
@@ -256,8 +333,11 @@ DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:☪ Eid al-Fitr
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Festival ending Ramadan. Starts with a morning prayer\; familie
+ s give charity (zakat al-fitr)\, wear new clothes\, visit and feast.\nBegi
+ ns at sundown the evening before. Based on the Umm al-Qura calendar\; loca
+ l moon sighting can move it by a day.\nLearn more: https://en.wikipedia.or
+ g/w/index.php?search=Eid+al-Fitr&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-day-of-arafah-20270515@chess-ics
@@ -266,8 +346,11 @@ DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:☪ Day of Arafah
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Most important day of the Hajj\, when pilgrims gather on the pl
+ ain of Arafat to pray. Muslims not on Hajj often fast.\nBegins at sundown 
+ the evening before. Based on the Umm al-Qura calendar\; local moon sightin
+ g can move it by a day.\nLearn more: https://en.wikipedia.org/w/index.php?
+ search=Day+of+Arafah&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-eid-al-adha-20270516@chess-ics
@@ -276,8 +359,12 @@ DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:☪ Eid al-Adha
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Festival of Sacrifice honoring Abraham's willingness to sacrifi
+ ce his son. Marked with prayer and an animal sacrifice (qurbani) whose mea
+ t is shared with family and people in need.\nBegins at sundown the evening
+  before. Based on the Umm al-Qura calendar\; local moon sighting can move 
+ it by a day.\nLearn more: https://en.wikipedia.org/w/index.php?search=Eid+
+ al-Adha&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-islamic-new-year-20270606@chess-ics
@@ -286,8 +373,11 @@ DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:☪ Islamic New Year
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Start of the Hijri year\, counted from the Prophet Muhammad's m
+ igration from Mecca to Medina in 622 CE. Usually a quiet day of reflection
+ .\nBegins at sundown the evening before. Based on the Umm al-Qura calendar
+ \; local moon sighting can move it by a day.\nLearn more: https://en.wikip
+ edia.org/w/index.php?search=Islamic+New+Year&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-ashura-20270615@chess-ics
@@ -296,8 +386,11 @@ DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:☪ Ashura
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:10th of Muharram. Many Sunni Muslims fast\, recalling Moses' de
+ liverance\; Shia Muslims mourn the martyrdom of Imam Husayn at Karbala wit
+ h gatherings and processions.\nBegins at sundown the evening before. Based
+  on the Umm al-Qura calendar\; local moon sighting can move it by a day.\n
+ Learn more: https://en.wikipedia.org/w/index.php?search=Ashura&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-mawlid-an-nabi-20270814@chess-ics
@@ -306,8 +399,11 @@ DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270815
 SUMMARY:☪ Mawlid an-Nabi
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Celebrates the Prophet Muhammad's birth with gatherings\, poetr
+ y\, sermons and shared food (many Shia mark it on the 17th\; some Muslims 
+ don't observe it).\nBegins at sundown the evening before. Based on the Umm
+  al-Qura calendar\; local moon sighting can move it by a day.\nLearn more:
+  https://en.wikipedia.org/w/index.php?search=Mawlid+an-Nabi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-isra-and-mi-raj-20271225@chess-ics
@@ -316,8 +412,12 @@ DTSTART;VALUE=DATE:20271225
 DTEND;VALUE=DATE:20271226
 SUMMARY:☪ Isra and Mi'raj
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Recalls the Prophet Muhammad's night journey to Jerusalem and a
+ scent to heaven\, when the five daily prayers were given. Observed with pr
+ ayer and retelling the story.\nBegins at sundown the evening before. Based
+  on the Umm al-Qura calendar\; local moon sighting can move it by a day.\n
+ Learn more: https://en.wikipedia.org/w/index.php?search=Isra+and+Mi%27raj&
+ go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-shab-e-barat-20280112@chess-ics
@@ -326,8 +426,11 @@ DTSTART;VALUE=DATE:20280112
 DTEND;VALUE=DATE:20280113
 SUMMARY:☪ Shab-e-Barat
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Night of Forgiveness in mid-Sha'ban\, observed especially in So
+ uth Asia with night prayers\, visits to graves and charity.\nBegins at sun
+ down the evening before. Based on the Umm al-Qura calendar\; local moon si
+ ghting can move it by a day.\nLearn more: https://en.wikipedia.org/w/index
+ .php?search=Shab-e-Barat&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-ramadan-begins-20280128@chess-ics
@@ -336,8 +439,11 @@ DTSTART;VALUE=DATE:20280128
 DTEND;VALUE=DATE:20280129
 SUMMARY:☪ Ramadan begins
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:First day of Ramadan\, the month of fasting from dawn to sunset
+ \, prayer\, Quran reading and charity. Each fast is broken at sunset with 
+ an iftar meal.\nBegins at sundown the evening before. Based on the Umm al-
+ Qura calendar\; local moon sighting can move it by a day.\nLearn more: htt
+ ps://en.wikipedia.org/w/index.php?search=Ramadan+begins&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-laylat-al-qadr-20280223@chess-ics
@@ -346,9 +452,12 @@ DTSTART;VALUE=DATE:20280223
 DTEND;VALUE=DATE:20280224
 SUMMARY:☪ Laylat al-Qadr
 TRANSP:TRANSPARENT
-DESCRIPTION:Commonly observed on the 27th night of Ramadan. Begins at sundo
- wn the evening before. Based on the Umm al-Qura calendar\; local moon sigh
- ting can move it by a day.
+DESCRIPTION:Night of Power\, when the first verses of the Quran were reveal
+ ed\, described as better than a thousand months. Muslims spend it in praye
+ r.\nCommonly observed on the 27th night of Ramadan. Begins at sundown the 
+ evening before. Based on the Umm al-Qura calendar\; local moon sighting ca
+ n move it by a day.\nLearn more: https://en.wikipedia.org/w/index.php?sear
+ ch=Laylat+al-Qadr&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-eid-al-fitr-20280226@chess-ics
@@ -357,8 +466,11 @@ DTSTART;VALUE=DATE:20280226
 DTEND;VALUE=DATE:20280227
 SUMMARY:☪ Eid al-Fitr
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Festival ending Ramadan. Starts with a morning prayer\; familie
+ s give charity (zakat al-fitr)\, wear new clothes\, visit and feast.\nBegi
+ ns at sundown the evening before. Based on the Umm al-Qura calendar\; loca
+ l moon sighting can move it by a day.\nLearn more: https://en.wikipedia.or
+ g/w/index.php?search=Eid+al-Fitr&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-day-of-arafah-20280504@chess-ics
@@ -367,8 +479,11 @@ DTSTART;VALUE=DATE:20280504
 DTEND;VALUE=DATE:20280505
 SUMMARY:☪ Day of Arafah
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Most important day of the Hajj\, when pilgrims gather on the pl
+ ain of Arafat to pray. Muslims not on Hajj often fast.\nBegins at sundown 
+ the evening before. Based on the Umm al-Qura calendar\; local moon sightin
+ g can move it by a day.\nLearn more: https://en.wikipedia.org/w/index.php?
+ search=Day+of+Arafah&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-eid-al-adha-20280505@chess-ics
@@ -377,8 +492,12 @@ DTSTART;VALUE=DATE:20280505
 DTEND;VALUE=DATE:20280506
 SUMMARY:☪ Eid al-Adha
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Festival of Sacrifice honoring Abraham's willingness to sacrifi
+ ce his son. Marked with prayer and an animal sacrifice (qurbani) whose mea
+ t is shared with family and people in need.\nBegins at sundown the evening
+  before. Based on the Umm al-Qura calendar\; local moon sighting can move 
+ it by a day.\nLearn more: https://en.wikipedia.org/w/index.php?search=Eid+
+ al-Adha&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-islamic-new-year-20280525@chess-ics
@@ -387,8 +506,11 @@ DTSTART;VALUE=DATE:20280525
 DTEND;VALUE=DATE:20280526
 SUMMARY:☪ Islamic New Year
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Start of the Hijri year\, counted from the Prophet Muhammad's m
+ igration from Mecca to Medina in 622 CE. Usually a quiet day of reflection
+ .\nBegins at sundown the evening before. Based on the Umm al-Qura calendar
+ \; local moon sighting can move it by a day.\nLearn more: https://en.wikip
+ edia.org/w/index.php?search=Islamic+New+Year&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-ashura-20280603@chess-ics
@@ -397,8 +519,11 @@ DTSTART;VALUE=DATE:20280603
 DTEND;VALUE=DATE:20280604
 SUMMARY:☪ Ashura
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:10th of Muharram. Many Sunni Muslims fast\, recalling Moses' de
+ liverance\; Shia Muslims mourn the martyrdom of Imam Husayn at Karbala wit
+ h gatherings and processions.\nBegins at sundown the evening before. Based
+  on the Umm al-Qura calendar\; local moon sighting can move it by a day.\n
+ Learn more: https://en.wikipedia.org/w/index.php?search=Ashura&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-mawlid-an-nabi-20280803@chess-ics
@@ -407,8 +532,11 @@ DTSTART;VALUE=DATE:20280803
 DTEND;VALUE=DATE:20280804
 SUMMARY:☪ Mawlid an-Nabi
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Celebrates the Prophet Muhammad's birth with gatherings\, poetr
+ y\, sermons and shared food (many Shia mark it on the 17th\; some Muslims 
+ don't observe it).\nBegins at sundown the evening before. Based on the Umm
+  al-Qura calendar\; local moon sighting can move it by a day.\nLearn more:
+  https://en.wikipedia.org/w/index.php?search=Mawlid+an-Nabi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-isra-and-mi-raj-20281214@chess-ics
@@ -417,8 +545,12 @@ DTSTART;VALUE=DATE:20281214
 DTEND;VALUE=DATE:20281215
 SUMMARY:☪ Isra and Mi'raj
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Recalls the Prophet Muhammad's night journey to Jerusalem and a
+ scent to heaven\, when the five daily prayers were given. Observed with pr
+ ayer and retelling the story.\nBegins at sundown the evening before. Based
+  on the Umm al-Qura calendar\; local moon sighting can move it by a day.\n
+ Learn more: https://en.wikipedia.org/w/index.php?search=Isra+and+Mi%27raj&
+ go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-shab-e-barat-20281231@chess-ics
@@ -427,8 +559,11 @@ DTSTART;VALUE=DATE:20281231
 DTEND;VALUE=DATE:20290101
 SUMMARY:☪ Shab-e-Barat
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Night of Forgiveness in mid-Sha'ban\, observed especially in So
+ uth Asia with night prayers\, visits to graves and charity.\nBegins at sun
+ down the evening before. Based on the Umm al-Qura calendar\; local moon si
+ ghting can move it by a day.\nLearn more: https://en.wikipedia.org/w/index
+ .php?search=Shab-e-Barat&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-ramadan-begins-20290116@chess-ics
@@ -437,8 +572,11 @@ DTSTART;VALUE=DATE:20290116
 DTEND;VALUE=DATE:20290117
 SUMMARY:☪ Ramadan begins
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:First day of Ramadan\, the month of fasting from dawn to sunset
+ \, prayer\, Quran reading and charity. Each fast is broken at sunset with 
+ an iftar meal.\nBegins at sundown the evening before. Based on the Umm al-
+ Qura calendar\; local moon sighting can move it by a day.\nLearn more: htt
+ ps://en.wikipedia.org/w/index.php?search=Ramadan+begins&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-laylat-al-qadr-20290211@chess-ics
@@ -447,9 +585,12 @@ DTSTART;VALUE=DATE:20290211
 DTEND;VALUE=DATE:20290212
 SUMMARY:☪ Laylat al-Qadr
 TRANSP:TRANSPARENT
-DESCRIPTION:Commonly observed on the 27th night of Ramadan. Begins at sundo
- wn the evening before. Based on the Umm al-Qura calendar\; local moon sigh
- ting can move it by a day.
+DESCRIPTION:Night of Power\, when the first verses of the Quran were reveal
+ ed\, described as better than a thousand months. Muslims spend it in praye
+ r.\nCommonly observed on the 27th night of Ramadan. Begins at sundown the 
+ evening before. Based on the Umm al-Qura calendar\; local moon sighting ca
+ n move it by a day.\nLearn more: https://en.wikipedia.org/w/index.php?sear
+ ch=Laylat+al-Qadr&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-eid-al-fitr-20290214@chess-ics
@@ -458,8 +599,11 @@ DTSTART;VALUE=DATE:20290214
 DTEND;VALUE=DATE:20290215
 SUMMARY:☪ Eid al-Fitr
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Festival ending Ramadan. Starts with a morning prayer\; familie
+ s give charity (zakat al-fitr)\, wear new clothes\, visit and feast.\nBegi
+ ns at sundown the evening before. Based on the Umm al-Qura calendar\; loca
+ l moon sighting can move it by a day.\nLearn more: https://en.wikipedia.or
+ g/w/index.php?search=Eid+al-Fitr&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-day-of-arafah-20290423@chess-ics
@@ -468,8 +612,11 @@ DTSTART;VALUE=DATE:20290423
 DTEND;VALUE=DATE:20290424
 SUMMARY:☪ Day of Arafah
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Most important day of the Hajj\, when pilgrims gather on the pl
+ ain of Arafat to pray. Muslims not on Hajj often fast.\nBegins at sundown 
+ the evening before. Based on the Umm al-Qura calendar\; local moon sightin
+ g can move it by a day.\nLearn more: https://en.wikipedia.org/w/index.php?
+ search=Day+of+Arafah&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-eid-al-adha-20290424@chess-ics
@@ -478,8 +625,12 @@ DTSTART;VALUE=DATE:20290424
 DTEND;VALUE=DATE:20290425
 SUMMARY:☪ Eid al-Adha
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Festival of Sacrifice honoring Abraham's willingness to sacrifi
+ ce his son. Marked with prayer and an animal sacrifice (qurbani) whose mea
+ t is shared with family and people in need.\nBegins at sundown the evening
+  before. Based on the Umm al-Qura calendar\; local moon sighting can move 
+ it by a day.\nLearn more: https://en.wikipedia.org/w/index.php?search=Eid+
+ al-Adha&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-islamic-new-year-20290514@chess-ics
@@ -488,8 +639,11 @@ DTSTART;VALUE=DATE:20290514
 DTEND;VALUE=DATE:20290515
 SUMMARY:☪ Islamic New Year
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Start of the Hijri year\, counted from the Prophet Muhammad's m
+ igration from Mecca to Medina in 622 CE. Usually a quiet day of reflection
+ .\nBegins at sundown the evening before. Based on the Umm al-Qura calendar
+ \; local moon sighting can move it by a day.\nLearn more: https://en.wikip
+ edia.org/w/index.php?search=Islamic+New+Year&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-ashura-20290523@chess-ics
@@ -498,8 +652,11 @@ DTSTART;VALUE=DATE:20290523
 DTEND;VALUE=DATE:20290524
 SUMMARY:☪ Ashura
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:10th of Muharram. Many Sunni Muslims fast\, recalling Moses' de
+ liverance\; Shia Muslims mourn the martyrdom of Imam Husayn at Karbala wit
+ h gatherings and processions.\nBegins at sundown the evening before. Based
+  on the Umm al-Qura calendar\; local moon sighting can move it by a day.\n
+ Learn more: https://en.wikipedia.org/w/index.php?search=Ashura&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-mawlid-an-nabi-20290724@chess-ics
@@ -508,8 +665,11 @@ DTSTART;VALUE=DATE:20290724
 DTEND;VALUE=DATE:20290725
 SUMMARY:☪ Mawlid an-Nabi
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Celebrates the Prophet Muhammad's birth with gatherings\, poetr
+ y\, sermons and shared food (many Shia mark it on the 17th\; some Muslims 
+ don't observe it).\nBegins at sundown the evening before. Based on the Umm
+  al-Qura calendar\; local moon sighting can move it by a day.\nLearn more:
+  https://en.wikipedia.org/w/index.php?search=Mawlid+an-Nabi&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-isra-and-mi-raj-20291203@chess-ics
@@ -518,8 +678,12 @@ DTSTART;VALUE=DATE:20291203
 DTEND;VALUE=DATE:20291204
 SUMMARY:☪ Isra and Mi'raj
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Recalls the Prophet Muhammad's night journey to Jerusalem and a
+ scent to heaven\, when the five daily prayers were given. Observed with pr
+ ayer and retelling the story.\nBegins at sundown the evening before. Based
+  on the Umm al-Qura calendar\; local moon sighting can move it by a day.\n
+ Learn more: https://en.wikipedia.org/w/index.php?search=Isra+and+Mi%27raj&
+ go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:islamic-shab-e-barat-20291221@chess-ics
@@ -528,7 +692,10 @@ DTSTART;VALUE=DATE:20291221
 DTEND;VALUE=DATE:20291222
 SUMMARY:☪ Shab-e-Barat
 TRANSP:TRANSPARENT
-DESCRIPTION:Begins at sundown the evening before. Based on the Umm al-Qura 
- calendar\; local moon sighting can move it by a day.
+DESCRIPTION:Night of Forgiveness in mid-Sha'ban\, observed especially in So
+ uth Asia with night prayers\, visits to graves and charity.\nBegins at sun
+ down the evening before. Based on the Umm al-Qura calendar\; local moon si
+ ghting can move it by a day.\nLearn more: https://en.wikipedia.org/w/index
+ .php?search=Shab-e-Barat&go=Go
 END:VEVENT
 END:VCALENDAR

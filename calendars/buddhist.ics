@@ -13,8 +13,11 @@ DTSTART;VALUE=DATE:20250212
 DTEND;VALUE=DATE:20250213
 SUMMARY:☸ Magha Puja (Sangha Day)
 TRANSP:TRANSPARENT
-DESCRIPTION:Theravada date (Thailand's calendar)\; other countries can diff
- er.
+DESCRIPTION:Recalls 1\,250 enlightened monks gathering\, unplanned\, to hea
+ r the Buddha teach. Buddhists visit temples\, make merit and walk candleli
+ t processions.\nTheravada date (Thailand's calendar)\; other countries can
+  differ.\nLearn more: https://en.wikipedia.org/w/index.php?search=Magha+Pu
+ ja&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-buddha-s-birthday-east-asian-20250505@chess-ics
@@ -23,7 +26,10 @@ DTSTART;VALUE=DATE:20250505
 DTEND;VALUE=DATE:20250506
 SUMMARY:☸ Buddha's Birthday (East Asian)
 TRANSP:TRANSPARENT
-DESCRIPTION:8th day of the 4th lunar month.
+DESCRIPTION:Celebrates the Buddha's birth in China\, Korea\, Taiwan and bey
+ ond. Temples hang lanterns\, and people pour water over statues of the inf
+ ant Buddha.\n8th day of the 4th lunar month.\nLearn more: https://en.wikip
+ edia.org/w/index.php?search=Buddha%27s+Birthday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-vesak-buddha-day-20250511@chess-ics
@@ -32,8 +38,11 @@ DTSTART;VALUE=DATE:20250511
 DTEND;VALUE=DATE:20250512
 SUMMARY:☸ Vesak (Buddha Day)
 TRANSP:TRANSPARENT
-DESCRIPTION:Theravada date (Thailand's calendar)\; other countries can diff
- er.
+DESCRIPTION:Holiest Buddhist day\, marking the Buddha's birth\, enlightenme
+ nt and passing. Observed with temple visits\, lanterns\, meditation and ac
+ ts of generosity.\nTheravada date (Thailand's calendar)\; other countries 
+ can differ.\nLearn more: https://en.wikipedia.org/w/index.php?search=Vesak
+ &go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-asalha-puja-dharma-day-20250710@chess-ics
@@ -42,8 +51,10 @@ DTSTART;VALUE=DATE:20250710
 DTEND;VALUE=DATE:20250711
 SUMMARY:☸ Asalha Puja (Dharma Day)
 TRANSP:TRANSPARENT
-DESCRIPTION:Theravada date (Thailand's calendar)\; other countries can diff
- er.
+DESCRIPTION:Marks the Buddha's first sermon. The next day monks begin the t
+ hree-month rains retreat (Vassa).\nTheravada date (Thailand's calendar)\; 
+ other countries can differ.\nLearn more: https://en.wikipedia.org/w/index.
+ php?search=Asalha+Puja&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-bodhi-day-20251208@chess-ics
@@ -52,6 +63,10 @@ DTSTART;VALUE=DATE:20251208
 DTEND;VALUE=DATE:20251209
 SUMMARY:☸ Bodhi Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Marks the Buddha's enlightenment under the Bodhi tree\, observe
+ d by many Mahayana Buddhists (Rohatsu in Japan) with meditation and chanti
+ ng.\nLearn more: https://en.wikipedia.org/w/index.php?search=Bodhi+Day&go=
+ Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-magha-puja-sangha-day-20260303@chess-ics
@@ -60,8 +75,11 @@ DTSTART;VALUE=DATE:20260303
 DTEND;VALUE=DATE:20260304
 SUMMARY:☸ Magha Puja (Sangha Day)
 TRANSP:TRANSPARENT
-DESCRIPTION:Theravada date (Thailand's calendar)\; other countries can diff
- er.
+DESCRIPTION:Recalls 1\,250 enlightened monks gathering\, unplanned\, to hea
+ r the Buddha teach. Buddhists visit temples\, make merit and walk candleli
+ t processions.\nTheravada date (Thailand's calendar)\; other countries can
+  differ.\nLearn more: https://en.wikipedia.org/w/index.php?search=Magha+Pu
+ ja&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-buddha-s-birthday-east-asian-20260524@chess-ics
@@ -70,7 +88,10 @@ DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
 SUMMARY:☸ Buddha's Birthday (East Asian)
 TRANSP:TRANSPARENT
-DESCRIPTION:8th day of the 4th lunar month.
+DESCRIPTION:Celebrates the Buddha's birth in China\, Korea\, Taiwan and bey
+ ond. Temples hang lanterns\, and people pour water over statues of the inf
+ ant Buddha.\n8th day of the 4th lunar month.\nLearn more: https://en.wikip
+ edia.org/w/index.php?search=Buddha%27s+Birthday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-vesak-buddha-day-20260531@chess-ics
@@ -79,8 +100,11 @@ DTSTART;VALUE=DATE:20260531
 DTEND;VALUE=DATE:20260601
 SUMMARY:☸ Vesak (Buddha Day)
 TRANSP:TRANSPARENT
-DESCRIPTION:Theravada date (Thailand's calendar)\; other countries can diff
- er.
+DESCRIPTION:Holiest Buddhist day\, marking the Buddha's birth\, enlightenme
+ nt and passing. Observed with temple visits\, lanterns\, meditation and ac
+ ts of generosity.\nTheravada date (Thailand's calendar)\; other countries 
+ can differ.\nLearn more: https://en.wikipedia.org/w/index.php?search=Vesak
+ &go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-asalha-puja-dharma-day-20260729@chess-ics
@@ -89,8 +113,10 @@ DTSTART;VALUE=DATE:20260729
 DTEND;VALUE=DATE:20260730
 SUMMARY:☸ Asalha Puja (Dharma Day)
 TRANSP:TRANSPARENT
-DESCRIPTION:Theravada date (Thailand's calendar)\; other countries can diff
- er.
+DESCRIPTION:Marks the Buddha's first sermon. The next day monks begin the t
+ hree-month rains retreat (Vassa).\nTheravada date (Thailand's calendar)\; 
+ other countries can differ.\nLearn more: https://en.wikipedia.org/w/index.
+ php?search=Asalha+Puja&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-bodhi-day-20261208@chess-ics
@@ -99,6 +125,10 @@ DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:☸ Bodhi Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Marks the Buddha's enlightenment under the Bodhi tree\, observe
+ d by many Mahayana Buddhists (Rohatsu in Japan) with meditation and chanti
+ ng.\nLearn more: https://en.wikipedia.org/w/index.php?search=Bodhi+Day&go=
+ Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-magha-puja-sangha-day-20270221@chess-ics
@@ -107,8 +137,11 @@ DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:☸ Magha Puja (Sangha Day)
 TRANSP:TRANSPARENT
-DESCRIPTION:Theravada date (Thailand's calendar)\; other countries can diff
- er.
+DESCRIPTION:Recalls 1\,250 enlightened monks gathering\, unplanned\, to hea
+ r the Buddha teach. Buddhists visit temples\, make merit and walk candleli
+ t processions.\nTheravada date (Thailand's calendar)\; other countries can
+  differ.\nLearn more: https://en.wikipedia.org/w/index.php?search=Magha+Pu
+ ja&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-buddha-s-birthday-east-asian-20270513@chess-ics
@@ -117,7 +150,10 @@ DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:☸ Buddha's Birthday (East Asian)
 TRANSP:TRANSPARENT
-DESCRIPTION:8th day of the 4th lunar month.
+DESCRIPTION:Celebrates the Buddha's birth in China\, Korea\, Taiwan and bey
+ ond. Temples hang lanterns\, and people pour water over statues of the inf
+ ant Buddha.\n8th day of the 4th lunar month.\nLearn more: https://en.wikip
+ edia.org/w/index.php?search=Buddha%27s+Birthday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-vesak-buddha-day-20270520@chess-ics
@@ -126,8 +162,11 @@ DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:☸ Vesak (Buddha Day)
 TRANSP:TRANSPARENT
-DESCRIPTION:Theravada date (Thailand's calendar)\; other countries can diff
- er.
+DESCRIPTION:Holiest Buddhist day\, marking the Buddha's birth\, enlightenme
+ nt and passing. Observed with temple visits\, lanterns\, meditation and ac
+ ts of generosity.\nTheravada date (Thailand's calendar)\; other countries 
+ can differ.\nLearn more: https://en.wikipedia.org/w/index.php?search=Vesak
+ &go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-asalha-puja-dharma-day-20270718@chess-ics
@@ -136,8 +175,10 @@ DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
 SUMMARY:☸ Asalha Puja (Dharma Day)
 TRANSP:TRANSPARENT
-DESCRIPTION:Theravada date (Thailand's calendar)\; other countries can diff
- er.
+DESCRIPTION:Marks the Buddha's first sermon. The next day monks begin the t
+ hree-month rains retreat (Vassa).\nTheravada date (Thailand's calendar)\; 
+ other countries can differ.\nLearn more: https://en.wikipedia.org/w/index.
+ php?search=Asalha+Puja&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-bodhi-day-20271208@chess-ics
@@ -146,6 +187,10 @@ DTSTART;VALUE=DATE:20271208
 DTEND;VALUE=DATE:20271209
 SUMMARY:☸ Bodhi Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Marks the Buddha's enlightenment under the Bodhi tree\, observe
+ d by many Mahayana Buddhists (Rohatsu in Japan) with meditation and chanti
+ ng.\nLearn more: https://en.wikipedia.org/w/index.php?search=Bodhi+Day&go=
+ Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-magha-puja-sangha-day-20280210@chess-ics
@@ -154,8 +199,11 @@ DTSTART;VALUE=DATE:20280210
 DTEND;VALUE=DATE:20280211
 SUMMARY:☸ Magha Puja (Sangha Day)
 TRANSP:TRANSPARENT
-DESCRIPTION:Theravada date (Thailand's calendar)\; other countries can diff
- er.
+DESCRIPTION:Recalls 1\,250 enlightened monks gathering\, unplanned\, to hea
+ r the Buddha teach. Buddhists visit temples\, make merit and walk candleli
+ t processions.\nTheravada date (Thailand's calendar)\; other countries can
+  differ.\nLearn more: https://en.wikipedia.org/w/index.php?search=Magha+Pu
+ ja&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-buddha-s-birthday-east-asian-20280502@chess-ics
@@ -164,7 +212,10 @@ DTSTART;VALUE=DATE:20280502
 DTEND;VALUE=DATE:20280503
 SUMMARY:☸ Buddha's Birthday (East Asian)
 TRANSP:TRANSPARENT
-DESCRIPTION:8th day of the 4th lunar month.
+DESCRIPTION:Celebrates the Buddha's birth in China\, Korea\, Taiwan and bey
+ ond. Temples hang lanterns\, and people pour water over statues of the inf
+ ant Buddha.\n8th day of the 4th lunar month.\nLearn more: https://en.wikip
+ edia.org/w/index.php?search=Buddha%27s+Birthday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-vesak-buddha-day-20280508@chess-ics
@@ -173,8 +224,11 @@ DTSTART;VALUE=DATE:20280508
 DTEND;VALUE=DATE:20280509
 SUMMARY:☸ Vesak (Buddha Day)
 TRANSP:TRANSPARENT
-DESCRIPTION:Theravada date (Thailand's calendar)\; other countries can diff
- er.
+DESCRIPTION:Holiest Buddhist day\, marking the Buddha's birth\, enlightenme
+ nt and passing. Observed with temple visits\, lanterns\, meditation and ac
+ ts of generosity.\nTheravada date (Thailand's calendar)\; other countries 
+ can differ.\nLearn more: https://en.wikipedia.org/w/index.php?search=Vesak
+ &go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-asalha-puja-dharma-day-20280706@chess-ics
@@ -183,8 +237,10 @@ DTSTART;VALUE=DATE:20280706
 DTEND;VALUE=DATE:20280707
 SUMMARY:☸ Asalha Puja (Dharma Day)
 TRANSP:TRANSPARENT
-DESCRIPTION:Theravada date (Thailand's calendar)\; other countries can diff
- er.
+DESCRIPTION:Marks the Buddha's first sermon. The next day monks begin the t
+ hree-month rains retreat (Vassa).\nTheravada date (Thailand's calendar)\; 
+ other countries can differ.\nLearn more: https://en.wikipedia.org/w/index.
+ php?search=Asalha+Puja&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-bodhi-day-20281208@chess-ics
@@ -193,6 +249,10 @@ DTSTART;VALUE=DATE:20281208
 DTEND;VALUE=DATE:20281209
 SUMMARY:☸ Bodhi Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Marks the Buddha's enlightenment under the Bodhi tree\, observe
+ d by many Mahayana Buddhists (Rohatsu in Japan) with meditation and chanti
+ ng.\nLearn more: https://en.wikipedia.org/w/index.php?search=Bodhi+Day&go=
+ Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-magha-puja-sangha-day-20290227@chess-ics
@@ -201,8 +261,11 @@ DTSTART;VALUE=DATE:20290227
 DTEND;VALUE=DATE:20290228
 SUMMARY:☸ Magha Puja (Sangha Day)
 TRANSP:TRANSPARENT
-DESCRIPTION:Theravada date (Thailand's calendar)\; other countries can diff
- er.
+DESCRIPTION:Recalls 1\,250 enlightened monks gathering\, unplanned\, to hea
+ r the Buddha teach. Buddhists visit temples\, make merit and walk candleli
+ t processions.\nTheravada date (Thailand's calendar)\; other countries can
+  differ.\nLearn more: https://en.wikipedia.org/w/index.php?search=Magha+Pu
+ ja&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-buddha-s-birthday-east-asian-20290520@chess-ics
@@ -211,7 +274,10 @@ DTSTART;VALUE=DATE:20290520
 DTEND;VALUE=DATE:20290521
 SUMMARY:☸ Buddha's Birthday (East Asian)
 TRANSP:TRANSPARENT
-DESCRIPTION:8th day of the 4th lunar month.
+DESCRIPTION:Celebrates the Buddha's birth in China\, Korea\, Taiwan and bey
+ ond. Temples hang lanterns\, and people pour water over statues of the inf
+ ant Buddha.\n8th day of the 4th lunar month.\nLearn more: https://en.wikip
+ edia.org/w/index.php?search=Buddha%27s+Birthday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-vesak-buddha-day-20290527@chess-ics
@@ -220,8 +286,11 @@ DTSTART;VALUE=DATE:20290527
 DTEND;VALUE=DATE:20290528
 SUMMARY:☸ Vesak (Buddha Day)
 TRANSP:TRANSPARENT
-DESCRIPTION:Theravada date (Thailand's calendar)\; other countries can diff
- er.
+DESCRIPTION:Holiest Buddhist day\, marking the Buddha's birth\, enlightenme
+ nt and passing. Observed with temple visits\, lanterns\, meditation and ac
+ ts of generosity.\nTheravada date (Thailand's calendar)\; other countries 
+ can differ.\nLearn more: https://en.wikipedia.org/w/index.php?search=Vesak
+ &go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-asalha-puja-dharma-day-20290725@chess-ics
@@ -230,8 +299,10 @@ DTSTART;VALUE=DATE:20290725
 DTEND;VALUE=DATE:20290726
 SUMMARY:☸ Asalha Puja (Dharma Day)
 TRANSP:TRANSPARENT
-DESCRIPTION:Theravada date (Thailand's calendar)\; other countries can diff
- er.
+DESCRIPTION:Marks the Buddha's first sermon. The next day monks begin the t
+ hree-month rains retreat (Vassa).\nTheravada date (Thailand's calendar)\; 
+ other countries can differ.\nLearn more: https://en.wikipedia.org/w/index.
+ php?search=Asalha+Puja&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhist-bodhi-day-20291208@chess-ics
@@ -240,5 +311,9 @@ DTSTART;VALUE=DATE:20291208
 DTEND;VALUE=DATE:20291209
 SUMMARY:☸ Bodhi Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Marks the Buddha's enlightenment under the Bodhi tree\, observe
+ d by many Mahayana Buddhists (Rohatsu in Japan) with meditation and chanti
+ ng.\nLearn more: https://en.wikipedia.org/w/index.php?search=Bodhi+Day&go=
+ Go
 END:VEVENT
 END:VCALENDAR

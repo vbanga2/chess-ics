@@ -13,7 +13,10 @@ DTSTART;VALUE=DATE:20250309
 DTEND;VALUE=DATE:20250310
 SUMMARY:Daylight Saving Time begins
 TRANSP:TRANSPARENT
-DESCRIPTION:Clocks go forward one hour at 2 AM.
+DESCRIPTION:Clocks move forward an hour\, giving later sunsets through summ
+ er. Many people use it as a reminder to test smoke-alarm batteries.\nClock
+ s go forward one hour at 2 AM.\nLearn more: https://en.wikipedia.org/w/ind
+ ex.php?search=Daylight+saving+time+in+the+United+States&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-cesar-chavez-day-20250331@chess-ics
@@ -22,7 +25,11 @@ DTSTART;VALUE=DATE:20250331
 DTEND;VALUE=DATE:20250401
 SUMMARY:Cesar Chavez Day
 TRANSP:TRANSPARENT
-DESCRIPTION:California state holiday.
+DESCRIPTION:Honors labor leader Cesar Chavez\, co-founder of the United Far
+ m Workers\, on his birthday. Marked in California with service projects\, 
+ marches and lessons on farmworkers' rights.\nCalifornia state holiday.\nLe
+ arn more: https://en.wikipedia.org/w/index.php?search=Cesar+Chavez+Day&go=
+ Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-tax-day-20250415@chess-ics
@@ -31,7 +38,10 @@ DTSTART;VALUE=DATE:20250415
 DTEND;VALUE=DATE:20250416
 SUMMARY:Tax Day
 TRANSP:TRANSPARENT
-DESCRIPTION:Federal income tax filing deadline.
+DESCRIPTION:Deadline to file federal income tax returns\, pay tax owed\, or
+  request an extension. California's state return is usually due the same d
+ ay.\nFederal income tax filing deadline.\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Tax+Day+%28United+States%29&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-flag-day-20250614@chess-ics
@@ -40,6 +50,9 @@ DTSTART;VALUE=DATE:20250614
 DTEND;VALUE=DATE:20250615
 SUMMARY:Flag Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Marks the adoption of the Stars and Stripes on June 14\, 1777. 
+ Many people fly the flag\; it is also the U.S. Army's birthday.\nLearn mor
+ e: https://en.wikipedia.org/w/index.php?search=Flag+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-juneteenth-20250619@chess-ics
@@ -48,7 +61,11 @@ DTSTART;VALUE=DATE:20250619
 DTEND;VALUE=DATE:20250620
 SUMMARY:Juneteenth
 TRANSP:TRANSPARENT
-DESCRIPTION:Federal holiday.
+DESCRIPTION:Commemorates June 19\, 1865\, when Union troops brought word of
+  emancipation to enslaved people in Galveston\, Texas. Celebrated with coo
+ kouts\, parades\, music and reflection\; a federal holiday since 2021.\nFe
+ deral holiday.\nLearn more: https://en.wikipedia.org/w/index.php?search=Ju
+ neteenth&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-patriot-day-20250911@chess-ics
@@ -57,6 +74,10 @@ DTSTART;VALUE=DATE:20250911
 DTEND;VALUE=DATE:20250912
 SUMMARY:Patriot Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Remembers the nearly 3\,000 people killed in the September 11\,
+  2001 attacks. Observed with moments of silence\, memorial services and vo
+ lunteering as a National Day of Service.\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Patriot+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-native-american-day-20250926@chess-ics
@@ -65,7 +86,10 @@ DTSTART;VALUE=DATE:20250926
 DTEND;VALUE=DATE:20250927
 SUMMARY:Native American Day
 TRANSP:TRANSPARENT
-DESCRIPTION:California observance.
+DESCRIPTION:California's day honoring Native American cultures and contribu
+ tions. Marked with powwows\, cultural events and education.\nCalifornia ob
+ servance.\nLearn more: https://en.wikipedia.org/w/index.php?search=Native+
+ American+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-daylight-saving-time-ends-20251102@chess-ics
@@ -74,7 +98,10 @@ DTSTART;VALUE=DATE:20251102
 DTEND;VALUE=DATE:20251103
 SUMMARY:Daylight Saving Time ends
 TRANSP:TRANSPARENT
-DESCRIPTION:Clocks go back one hour at 2 AM.
+DESCRIPTION:Clocks fall back an hour to standard time: lighter mornings\, d
+ arker evenings.\nClocks go back one hour at 2 AM.\nLearn more: https://en.
+ wikipedia.org/w/index.php?search=Daylight+saving+time+in+the+United+States
+ &go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-pearl-harbor-remembrance-day-20251207@chess-ics
@@ -83,6 +110,10 @@ DTSTART;VALUE=DATE:20251207
 DTEND;VALUE=DATE:20251208
 SUMMARY:Pearl Harbor Remembrance Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Remembers the more than 2\,400 Americans killed in the December
+  7\, 1941 attack that brought the U.S. into World War II. Flags fly at hal
+ f-staff.\nLearn more: https://en.wikipedia.org/w/index.php?search=Pearl+Ha
+ rbor+Remembrance+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-daylight-saving-time-begins-20260308@chess-ics
@@ -91,7 +122,10 @@ DTSTART;VALUE=DATE:20260308
 DTEND;VALUE=DATE:20260309
 SUMMARY:Daylight Saving Time begins
 TRANSP:TRANSPARENT
-DESCRIPTION:Clocks go forward one hour at 2 AM.
+DESCRIPTION:Clocks move forward an hour\, giving later sunsets through summ
+ er. Many people use it as a reminder to test smoke-alarm batteries.\nClock
+ s go forward one hour at 2 AM.\nLearn more: https://en.wikipedia.org/w/ind
+ ex.php?search=Daylight+saving+time+in+the+United+States&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-cesar-chavez-day-20260331@chess-ics
@@ -100,7 +134,11 @@ DTSTART;VALUE=DATE:20260331
 DTEND;VALUE=DATE:20260401
 SUMMARY:Cesar Chavez Day
 TRANSP:TRANSPARENT
-DESCRIPTION:California state holiday.
+DESCRIPTION:Honors labor leader Cesar Chavez\, co-founder of the United Far
+ m Workers\, on his birthday. Marked in California with service projects\, 
+ marches and lessons on farmworkers' rights.\nCalifornia state holiday.\nLe
+ arn more: https://en.wikipedia.org/w/index.php?search=Cesar+Chavez+Day&go=
+ Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-tax-day-20260415@chess-ics
@@ -109,7 +147,10 @@ DTSTART;VALUE=DATE:20260415
 DTEND;VALUE=DATE:20260416
 SUMMARY:Tax Day
 TRANSP:TRANSPARENT
-DESCRIPTION:Federal income tax filing deadline.
+DESCRIPTION:Deadline to file federal income tax returns\, pay tax owed\, or
+  request an extension. California's state return is usually due the same d
+ ay.\nFederal income tax filing deadline.\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Tax+Day+%28United+States%29&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-flag-day-20260614@chess-ics
@@ -118,6 +159,9 @@ DTSTART;VALUE=DATE:20260614
 DTEND;VALUE=DATE:20260615
 SUMMARY:Flag Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Marks the adoption of the Stars and Stripes on June 14\, 1777. 
+ Many people fly the flag\; it is also the U.S. Army's birthday.\nLearn mor
+ e: https://en.wikipedia.org/w/index.php?search=Flag+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-juneteenth-20260619@chess-ics
@@ -126,7 +170,11 @@ DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:Juneteenth
 TRANSP:TRANSPARENT
-DESCRIPTION:Federal holiday.
+DESCRIPTION:Commemorates June 19\, 1865\, when Union troops brought word of
+  emancipation to enslaved people in Galveston\, Texas. Celebrated with coo
+ kouts\, parades\, music and reflection\; a federal holiday since 2021.\nFe
+ deral holiday.\nLearn more: https://en.wikipedia.org/w/index.php?search=Ju
+ neteenth&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-patriot-day-20260911@chess-ics
@@ -135,6 +183,10 @@ DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:Patriot Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Remembers the nearly 3\,000 people killed in the September 11\,
+  2001 attacks. Observed with moments of silence\, memorial services and vo
+ lunteering as a National Day of Service.\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Patriot+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-native-american-day-20260925@chess-ics
@@ -143,7 +195,10 @@ DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
 SUMMARY:Native American Day
 TRANSP:TRANSPARENT
-DESCRIPTION:California observance.
+DESCRIPTION:California's day honoring Native American cultures and contribu
+ tions. Marked with powwows\, cultural events and education.\nCalifornia ob
+ servance.\nLearn more: https://en.wikipedia.org/w/index.php?search=Native+
+ American+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-daylight-saving-time-ends-20261101@chess-ics
@@ -152,7 +207,10 @@ DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Daylight Saving Time ends
 TRANSP:TRANSPARENT
-DESCRIPTION:Clocks go back one hour at 2 AM.
+DESCRIPTION:Clocks fall back an hour to standard time: lighter mornings\, d
+ arker evenings.\nClocks go back one hour at 2 AM.\nLearn more: https://en.
+ wikipedia.org/w/index.php?search=Daylight+saving+time+in+the+United+States
+ &go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-pearl-harbor-remembrance-day-20261207@chess-ics
@@ -161,6 +219,10 @@ DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Pearl Harbor Remembrance Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Remembers the more than 2\,400 Americans killed in the December
+  7\, 1941 attack that brought the U.S. into World War II. Flags fly at hal
+ f-staff.\nLearn more: https://en.wikipedia.org/w/index.php?search=Pearl+Ha
+ rbor+Remembrance+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-daylight-saving-time-begins-20270314@chess-ics
@@ -169,7 +231,10 @@ DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Daylight Saving Time begins
 TRANSP:TRANSPARENT
-DESCRIPTION:Clocks go forward one hour at 2 AM.
+DESCRIPTION:Clocks move forward an hour\, giving later sunsets through summ
+ er. Many people use it as a reminder to test smoke-alarm batteries.\nClock
+ s go forward one hour at 2 AM.\nLearn more: https://en.wikipedia.org/w/ind
+ ex.php?search=Daylight+saving+time+in+the+United+States&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-cesar-chavez-day-20270331@chess-ics
@@ -178,7 +243,11 @@ DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Cesar Chavez Day
 TRANSP:TRANSPARENT
-DESCRIPTION:California state holiday.
+DESCRIPTION:Honors labor leader Cesar Chavez\, co-founder of the United Far
+ m Workers\, on his birthday. Marked in California with service projects\, 
+ marches and lessons on farmworkers' rights.\nCalifornia state holiday.\nLe
+ arn more: https://en.wikipedia.org/w/index.php?search=Cesar+Chavez+Day&go=
+ Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-tax-day-20270415@chess-ics
@@ -187,7 +256,10 @@ DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Tax Day
 TRANSP:TRANSPARENT
-DESCRIPTION:Federal income tax filing deadline.
+DESCRIPTION:Deadline to file federal income tax returns\, pay tax owed\, or
+  request an extension. California's state return is usually due the same d
+ ay.\nFederal income tax filing deadline.\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Tax+Day+%28United+States%29&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-flag-day-20270614@chess-ics
@@ -196,6 +268,9 @@ DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:Flag Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Marks the adoption of the Stars and Stripes on June 14\, 1777. 
+ Many people fly the flag\; it is also the U.S. Army's birthday.\nLearn mor
+ e: https://en.wikipedia.org/w/index.php?search=Flag+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-juneteenth-20270619@chess-ics
@@ -204,7 +279,11 @@ DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:Juneteenth
 TRANSP:TRANSPARENT
-DESCRIPTION:Federal holiday.
+DESCRIPTION:Commemorates June 19\, 1865\, when Union troops brought word of
+  emancipation to enslaved people in Galveston\, Texas. Celebrated with coo
+ kouts\, parades\, music and reflection\; a federal holiday since 2021.\nFe
+ deral holiday.\nLearn more: https://en.wikipedia.org/w/index.php?search=Ju
+ neteenth&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-patriot-day-20270911@chess-ics
@@ -213,6 +292,10 @@ DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
 SUMMARY:Patriot Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Remembers the nearly 3\,000 people killed in the September 11\,
+  2001 attacks. Observed with moments of silence\, memorial services and vo
+ lunteering as a National Day of Service.\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Patriot+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-native-american-day-20270924@chess-ics
@@ -221,7 +304,10 @@ DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270925
 SUMMARY:Native American Day
 TRANSP:TRANSPARENT
-DESCRIPTION:California observance.
+DESCRIPTION:California's day honoring Native American cultures and contribu
+ tions. Marked with powwows\, cultural events and education.\nCalifornia ob
+ servance.\nLearn more: https://en.wikipedia.org/w/index.php?search=Native+
+ American+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-daylight-saving-time-ends-20271107@chess-ics
@@ -230,7 +316,10 @@ DTSTART;VALUE=DATE:20271107
 DTEND;VALUE=DATE:20271108
 SUMMARY:Daylight Saving Time ends
 TRANSP:TRANSPARENT
-DESCRIPTION:Clocks go back one hour at 2 AM.
+DESCRIPTION:Clocks fall back an hour to standard time: lighter mornings\, d
+ arker evenings.\nClocks go back one hour at 2 AM.\nLearn more: https://en.
+ wikipedia.org/w/index.php?search=Daylight+saving+time+in+the+United+States
+ &go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-pearl-harbor-remembrance-day-20271207@chess-ics
@@ -239,6 +328,10 @@ DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271208
 SUMMARY:Pearl Harbor Remembrance Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Remembers the more than 2\,400 Americans killed in the December
+  7\, 1941 attack that brought the U.S. into World War II. Flags fly at hal
+ f-staff.\nLearn more: https://en.wikipedia.org/w/index.php?search=Pearl+Ha
+ rbor+Remembrance+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-daylight-saving-time-begins-20280312@chess-ics
@@ -247,7 +340,10 @@ DTSTART;VALUE=DATE:20280312
 DTEND;VALUE=DATE:20280313
 SUMMARY:Daylight Saving Time begins
 TRANSP:TRANSPARENT
-DESCRIPTION:Clocks go forward one hour at 2 AM.
+DESCRIPTION:Clocks move forward an hour\, giving later sunsets through summ
+ er. Many people use it as a reminder to test smoke-alarm batteries.\nClock
+ s go forward one hour at 2 AM.\nLearn more: https://en.wikipedia.org/w/ind
+ ex.php?search=Daylight+saving+time+in+the+United+States&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-cesar-chavez-day-20280331@chess-ics
@@ -256,7 +352,11 @@ DTSTART;VALUE=DATE:20280331
 DTEND;VALUE=DATE:20280401
 SUMMARY:Cesar Chavez Day
 TRANSP:TRANSPARENT
-DESCRIPTION:California state holiday.
+DESCRIPTION:Honors labor leader Cesar Chavez\, co-founder of the United Far
+ m Workers\, on his birthday. Marked in California with service projects\, 
+ marches and lessons on farmworkers' rights.\nCalifornia state holiday.\nLe
+ arn more: https://en.wikipedia.org/w/index.php?search=Cesar+Chavez+Day&go=
+ Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-tax-day-20280418@chess-ics
@@ -265,7 +365,10 @@ DTSTART;VALUE=DATE:20280418
 DTEND;VALUE=DATE:20280419
 SUMMARY:Tax Day
 TRANSP:TRANSPARENT
-DESCRIPTION:Federal income tax filing deadline.
+DESCRIPTION:Deadline to file federal income tax returns\, pay tax owed\, or
+  request an extension. California's state return is usually due the same d
+ ay.\nFederal income tax filing deadline.\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Tax+Day+%28United+States%29&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-flag-day-20280614@chess-ics
@@ -274,6 +377,9 @@ DTSTART;VALUE=DATE:20280614
 DTEND;VALUE=DATE:20280615
 SUMMARY:Flag Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Marks the adoption of the Stars and Stripes on June 14\, 1777. 
+ Many people fly the flag\; it is also the U.S. Army's birthday.\nLearn mor
+ e: https://en.wikipedia.org/w/index.php?search=Flag+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-juneteenth-20280619@chess-ics
@@ -282,7 +388,11 @@ DTSTART;VALUE=DATE:20280619
 DTEND;VALUE=DATE:20280620
 SUMMARY:Juneteenth
 TRANSP:TRANSPARENT
-DESCRIPTION:Federal holiday.
+DESCRIPTION:Commemorates June 19\, 1865\, when Union troops brought word of
+  emancipation to enslaved people in Galveston\, Texas. Celebrated with coo
+ kouts\, parades\, music and reflection\; a federal holiday since 2021.\nFe
+ deral holiday.\nLearn more: https://en.wikipedia.org/w/index.php?search=Ju
+ neteenth&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-patriot-day-20280911@chess-ics
@@ -291,6 +401,10 @@ DTSTART;VALUE=DATE:20280911
 DTEND;VALUE=DATE:20280912
 SUMMARY:Patriot Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Remembers the nearly 3\,000 people killed in the September 11\,
+  2001 attacks. Observed with moments of silence\, memorial services and vo
+ lunteering as a National Day of Service.\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Patriot+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-native-american-day-20280922@chess-ics
@@ -299,7 +413,10 @@ DTSTART;VALUE=DATE:20280922
 DTEND;VALUE=DATE:20280923
 SUMMARY:Native American Day
 TRANSP:TRANSPARENT
-DESCRIPTION:California observance.
+DESCRIPTION:California's day honoring Native American cultures and contribu
+ tions. Marked with powwows\, cultural events and education.\nCalifornia ob
+ servance.\nLearn more: https://en.wikipedia.org/w/index.php?search=Native+
+ American+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-daylight-saving-time-ends-20281105@chess-ics
@@ -308,7 +425,10 @@ DTSTART;VALUE=DATE:20281105
 DTEND;VALUE=DATE:20281106
 SUMMARY:Daylight Saving Time ends
 TRANSP:TRANSPARENT
-DESCRIPTION:Clocks go back one hour at 2 AM.
+DESCRIPTION:Clocks fall back an hour to standard time: lighter mornings\, d
+ arker evenings.\nClocks go back one hour at 2 AM.\nLearn more: https://en.
+ wikipedia.org/w/index.php?search=Daylight+saving+time+in+the+United+States
+ &go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-pearl-harbor-remembrance-day-20281207@chess-ics
@@ -317,6 +437,10 @@ DTSTART;VALUE=DATE:20281207
 DTEND;VALUE=DATE:20281208
 SUMMARY:Pearl Harbor Remembrance Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Remembers the more than 2\,400 Americans killed in the December
+  7\, 1941 attack that brought the U.S. into World War II. Flags fly at hal
+ f-staff.\nLearn more: https://en.wikipedia.org/w/index.php?search=Pearl+Ha
+ rbor+Remembrance+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-daylight-saving-time-begins-20290311@chess-ics
@@ -325,7 +449,10 @@ DTSTART;VALUE=DATE:20290311
 DTEND;VALUE=DATE:20290312
 SUMMARY:Daylight Saving Time begins
 TRANSP:TRANSPARENT
-DESCRIPTION:Clocks go forward one hour at 2 AM.
+DESCRIPTION:Clocks move forward an hour\, giving later sunsets through summ
+ er. Many people use it as a reminder to test smoke-alarm batteries.\nClock
+ s go forward one hour at 2 AM.\nLearn more: https://en.wikipedia.org/w/ind
+ ex.php?search=Daylight+saving+time+in+the+United+States&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-cesar-chavez-day-20290331@chess-ics
@@ -334,7 +461,11 @@ DTSTART;VALUE=DATE:20290331
 DTEND;VALUE=DATE:20290401
 SUMMARY:Cesar Chavez Day
 TRANSP:TRANSPARENT
-DESCRIPTION:California state holiday.
+DESCRIPTION:Honors labor leader Cesar Chavez\, co-founder of the United Far
+ m Workers\, on his birthday. Marked in California with service projects\, 
+ marches and lessons on farmworkers' rights.\nCalifornia state holiday.\nLe
+ arn more: https://en.wikipedia.org/w/index.php?search=Cesar+Chavez+Day&go=
+ Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-tax-day-20290417@chess-ics
@@ -343,7 +474,10 @@ DTSTART;VALUE=DATE:20290417
 DTEND;VALUE=DATE:20290418
 SUMMARY:Tax Day
 TRANSP:TRANSPARENT
-DESCRIPTION:Federal income tax filing deadline.
+DESCRIPTION:Deadline to file federal income tax returns\, pay tax owed\, or
+  request an extension. California's state return is usually due the same d
+ ay.\nFederal income tax filing deadline.\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Tax+Day+%28United+States%29&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-flag-day-20290614@chess-ics
@@ -352,6 +486,9 @@ DTSTART;VALUE=DATE:20290614
 DTEND;VALUE=DATE:20290615
 SUMMARY:Flag Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Marks the adoption of the Stars and Stripes on June 14\, 1777. 
+ Many people fly the flag\; it is also the U.S. Army's birthday.\nLearn mor
+ e: https://en.wikipedia.org/w/index.php?search=Flag+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-juneteenth-20290619@chess-ics
@@ -360,7 +497,11 @@ DTSTART;VALUE=DATE:20290619
 DTEND;VALUE=DATE:20290620
 SUMMARY:Juneteenth
 TRANSP:TRANSPARENT
-DESCRIPTION:Federal holiday.
+DESCRIPTION:Commemorates June 19\, 1865\, when Union troops brought word of
+  emancipation to enslaved people in Galveston\, Texas. Celebrated with coo
+ kouts\, parades\, music and reflection\; a federal holiday since 2021.\nFe
+ deral holiday.\nLearn more: https://en.wikipedia.org/w/index.php?search=Ju
+ neteenth&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-patriot-day-20290911@chess-ics
@@ -369,6 +510,10 @@ DTSTART;VALUE=DATE:20290911
 DTEND;VALUE=DATE:20290912
 SUMMARY:Patriot Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Remembers the nearly 3\,000 people killed in the September 11\,
+  2001 attacks. Observed with moments of silence\, memorial services and vo
+ lunteering as a National Day of Service.\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Patriot+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-native-american-day-20290928@chess-ics
@@ -377,7 +522,10 @@ DTSTART;VALUE=DATE:20290928
 DTEND;VALUE=DATE:20290929
 SUMMARY:Native American Day
 TRANSP:TRANSPARENT
-DESCRIPTION:California observance.
+DESCRIPTION:California's day honoring Native American cultures and contribu
+ tions. Marked with powwows\, cultural events and education.\nCalifornia ob
+ servance.\nLearn more: https://en.wikipedia.org/w/index.php?search=Native+
+ American+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-daylight-saving-time-ends-20291104@chess-ics
@@ -386,7 +534,10 @@ DTSTART;VALUE=DATE:20291104
 DTEND;VALUE=DATE:20291105
 SUMMARY:Daylight Saving Time ends
 TRANSP:TRANSPARENT
-DESCRIPTION:Clocks go back one hour at 2 AM.
+DESCRIPTION:Clocks fall back an hour to standard time: lighter mornings\, d
+ arker evenings.\nClocks go back one hour at 2 AM.\nLearn more: https://en.
+ wikipedia.org/w/index.php?search=Daylight+saving+time+in+the+United+States
+ &go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:us-california-pearl-harbor-remembrance-day-20291207@chess-ics
@@ -395,5 +546,9 @@ DTSTART;VALUE=DATE:20291207
 DTEND;VALUE=DATE:20291208
 SUMMARY:Pearl Harbor Remembrance Day
 TRANSP:TRANSPARENT
+DESCRIPTION:Remembers the more than 2\,400 Americans killed in the December
+  7\, 1941 attack that brought the U.S. into World War II. Flags fly at hal
+ f-staff.\nLearn more: https://en.wikipedia.org/w/index.php?search=Pearl+Ha
+ rbor+Remembrance+Day&go=Go
 END:VEVENT
 END:VCALENDAR
