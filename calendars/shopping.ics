@@ -14,9 +14,9 @@ DTEND;VALUE=DATE:20250331
 SUMMARY:🛍 National Doctors' Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Thanks physicians\; the date marks Dr. Crawford Long's first us
- e of ether anesthesia in 1842. The red carnation is its symbol.\nLearn mor
- e: https://en.wikipedia.org/w/index.php?search=National+Doctors%27+Day&go=
- Go
+ e of ether anesthesia in 1842.\n\nThe red carnation is its symbol.\n\nLear
+ n more: https://en.wikipedia.org/w/index.php?search=National+Doctors%27+Da
+ y&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-administrative-professionals-day-20250423@chess-ics
@@ -25,9 +25,9 @@ DTSTART;VALUE=DATE:20250423
 DTEND;VALUE=DATE:20250424
 SUMMARY:🛍 Administrative Professionals Day
 TRANSP:TRANSPARENT
-DESCRIPTION:Recognizes administrative and office staff. Common gestures: ca
- rds\, flowers\, a team lunch or gift cards.\nLearn more: https://en.wikipe
- dia.org/w/index.php?search=Administrative+Professionals+Day&go=Go
+DESCRIPTION:Recognizes administrative and office staff.\n\nCommon gestures:
+  cards\, flowers\, a team lunch or gift cards.\n\nLearn more: https://en.w
+ ikipedia.org/w/index.php?search=Administrative+Professionals+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-national-nurses-day-20250506@chess-ics
@@ -37,8 +37,8 @@ DTEND;VALUE=DATE:20250507
 SUMMARY:🛍 National Nurses Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Opens National Nurses Week (May 6-12)\, which ends on Florence 
- Nightingale's birthday.\nLearn more: https://en.wikipedia.org/w/index.php?
- search=National+Nurses+Day&go=Go
+ Nightingale's birthday.\n\nLearn more: https://en.wikipedia.org/w/index.ph
+ p?search=National+Nurses+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-teacher-appreciation-day-20250506@chess-ics
@@ -47,10 +47,10 @@ DTSTART;VALUE=DATE:20250506
 DTEND;VALUE=DATE:20250507
 SUMMARY:🛍 Teacher Appreciation Day
 TRANSP:TRANSPARENT
-DESCRIPTION:Falls during Teacher Appreciation Week in May. Students and fam
- ilies thank teachers with notes\, small gifts or treats.\nDuring Teacher A
- ppreciation Week.\nLearn more: https://en.wikipedia.org/w/index.php?search
- =Teacher+Appreciation+Day&go=Go
+DESCRIPTION:Falls during Teacher Appreciation Week in May.\n\nStudents and 
+ families thank teachers with notes\, small gifts or treats.\n\nTiming: Dur
+ ing Teacher Appreciation Week.\n\nLearn more: https://en.wikipedia.org/w/i
+ ndex.php?search=Teacher+Appreciation+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-back-to-school-shopping-season-20250801@chess-ics
@@ -60,8 +60,9 @@ DTEND;VALUE=DATE:20250802
 SUMMARY:🛍 Back-to-school shopping season
 TRANSP:TRANSPARENT
 DESCRIPTION:One of retail's biggest seasons\, for clothing\, school supplie
- s and electronics.\nMost schools start in mid to late August.\nLearn more:
-  https://en.wikipedia.org/w/index.php?search=Back-to-school&go=Go
+ s and electronics.\n\nTiming: Most schools start in mid to late August.\n\
+ nLearn more: https://en.wikipedia.org/w/index.php?search=Back-to-school&go
+ =Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-grandparents-day-20250907@chess-ics
@@ -70,9 +71,9 @@ DTSTART;VALUE=DATE:20250907
 DTEND;VALUE=DATE:20250908
 SUMMARY:🛍 Grandparents Day
 TRANSP:TRANSPARENT
-DESCRIPTION:Honors grandparents on the first Sunday after Labor Day. Its of
- ficial flower is the forget-me-not.\nLearn more: https://en.wikipedia.org/
- w/index.php?search=Grandparents+Day&go=Go
+DESCRIPTION:Honors grandparents on the first Sunday after Labor Day.\n\nIts
+  official flower is the forget-me-not.\n\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Grandparents+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-boss-s-day-20251016@chess-ics
@@ -82,8 +83,8 @@ DTEND;VALUE=DATE:20251017
 SUMMARY:🛍 Boss's Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Employees show appreciation for their managers\, usually with a
-  card or treats.\nLearn more: https://en.wikipedia.org/w/index.php?search=
- Boss%27s+Day&go=Go
+  card or treats.\n\nLearn more: https://en.wikipedia.org/w/index.php?searc
+ h=Boss%27s+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-singles-day-20251111@chess-ics
@@ -93,8 +94,8 @@ DTEND;VALUE=DATE:20251112
 SUMMARY:🛍 Singles' Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Began in China as a day for single people (11/11 looks like fou
- r ones) and grew into the world's biggest online shopping day.\nLearn more
- : https://en.wikipedia.org/w/index.php?search=Singles%27+Day&go=Go
+ r ones) and grew into the world's biggest online shopping day.\n\nLearn mo
+ re: https://en.wikipedia.org/w/index.php?search=Singles%27+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-black-friday-20251128@chess-ics
@@ -104,8 +105,8 @@ DTEND;VALUE=DATE:20251129
 SUMMARY:🛍 Black Friday
 TRANSP:TRANSPARENT
 DESCRIPTION:Day after Thanksgiving and the traditional start of holiday sho
- pping\, known for deep discounts and early store openings.\nLearn more: ht
- tps://en.wikipedia.org/w/index.php?search=Black+Friday&go=Go
+ pping\, known for deep discounts and early store openings.\n\nLearn more: 
+ https://en.wikipedia.org/w/index.php?search=Black+Friday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-small-business-saturday-20251129@chess-ics
@@ -115,8 +116,8 @@ DTEND;VALUE=DATE:20251130
 SUMMARY:🛍 Small Business Saturday
 TRANSP:TRANSPARENT
 DESCRIPTION:Encourages shopping at local\, independent businesses\; started
-  by American Express in 2010.\nLearn more: https://en.wikipedia.org/w/inde
- x.php?search=Small+Business+Saturday&go=Go
+  by American Express in 2010.\n\nLearn more: https://en.wikipedia.org/w/in
+ dex.php?search=Small+Business+Saturday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-cyber-monday-20251201@chess-ics
@@ -126,8 +127,8 @@ DTEND;VALUE=DATE:20251202
 SUMMARY:🛍 Cyber Monday
 TRANSP:TRANSPARENT
 DESCRIPTION:Online counterpart to Black Friday\, named in 2005\; one of the
-  year's biggest online sales days.\nLearn more: https://en.wikipedia.org/w
- /index.php?search=Cyber+Monday&go=Go
+  year's biggest online sales days.\n\nLearn more: https://en.wikipedia.org
+ /w/index.php?search=Cyber+Monday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-giving-tuesday-20251202@chess-ics
@@ -137,8 +138,8 @@ DTEND;VALUE=DATE:20251203
 SUMMARY:🛍 Giving Tuesday
 TRANSP:TRANSPARENT
 DESCRIPTION:Global day of giving to charities after the Thanksgiving shoppi
- ng days\, started in 2012. Many donations are matched.\nLearn more: https:
- //en.wikipedia.org/w/index.php?search=Giving+Tuesday&go=Go
+ ng days\, started in 2012.\n\nMany donations are matched.\n\nLearn more: h
+ ttps://en.wikipedia.org/w/index.php?search=Giving+Tuesday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-green-monday-20251208@chess-ics
@@ -148,8 +149,8 @@ DTEND;VALUE=DATE:20251209
 SUMMARY:🛍 Green Monday
 TRANSP:TRANSPARENT
 DESCRIPTION:One of December's biggest online shopping days\, a name coined 
- by eBay.\nLearn more: https://en.wikipedia.org/w/index.php?search=Green+Mo
- nday&go=Go
+ by eBay.\n\nLearn more: https://en.wikipedia.org/w/index.php?search=Green+
+ Monday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-super-saturday-20251220@chess-ics
@@ -159,8 +160,9 @@ DTEND;VALUE=DATE:20251221
 SUMMARY:🛍 Super Saturday
 TRANSP:TRANSPARENT
 DESCRIPTION:Last Saturday before Christmas and one of the busiest in-store 
- shopping days of the year.\nLast Saturday before Christmas.\nLearn more: h
- ttps://en.wikipedia.org/w/index.php?search=Super+Saturday&go=Go
+ shopping days of the year.\n\nTiming: Last Saturday before Christmas.\n\nL
+ earn more: https://en.wikipedia.org/w/index.php?search=Super+Saturday&go=G
+ o
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-boxing-day-20251226@chess-ics
@@ -171,8 +173,8 @@ SUMMARY:🛍 Boxing Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Holiday in the UK\, Canada\, Australia and elsewhere\, once for
   giving gifts to workers\; now a big sales day\, and a busy day for return
- s in the U.S.\nLearn more: https://en.wikipedia.org/w/index.php?search=Box
- ing+Day&go=Go
+ s in the U.S.\n\nLearn more: https://en.wikipedia.org/w/index.php?search=B
+ oxing+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-new-year-s-eve-20251231@chess-ics
@@ -182,8 +184,8 @@ DTEND;VALUE=DATE:20260101
 SUMMARY:🛍 New Year's Eve
 TRANSP:TRANSPARENT
 DESCRIPTION:Last day of the year\, celebrated with parties\, countdowns\, f
- ireworks and the Times Square ball drop.\nLearn more: https://en.wikipedia
- .org/w/index.php?search=New+Year%27s+Eve&go=Go
+ ireworks and the Times Square ball drop.\n\nLearn more: https://en.wikiped
+ ia.org/w/index.php?search=New+Year%27s+Eve&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-national-doctors-day-20260330@chess-ics
@@ -193,9 +195,9 @@ DTEND;VALUE=DATE:20260331
 SUMMARY:🛍 National Doctors' Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Thanks physicians\; the date marks Dr. Crawford Long's first us
- e of ether anesthesia in 1842. The red carnation is its symbol.\nLearn mor
- e: https://en.wikipedia.org/w/index.php?search=National+Doctors%27+Day&go=
- Go
+ e of ether anesthesia in 1842.\n\nThe red carnation is its symbol.\n\nLear
+ n more: https://en.wikipedia.org/w/index.php?search=National+Doctors%27+Da
+ y&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-administrative-professionals-day-20260422@chess-ics
@@ -204,9 +206,9 @@ DTSTART;VALUE=DATE:20260422
 DTEND;VALUE=DATE:20260423
 SUMMARY:🛍 Administrative Professionals Day
 TRANSP:TRANSPARENT
-DESCRIPTION:Recognizes administrative and office staff. Common gestures: ca
- rds\, flowers\, a team lunch or gift cards.\nLearn more: https://en.wikipe
- dia.org/w/index.php?search=Administrative+Professionals+Day&go=Go
+DESCRIPTION:Recognizes administrative and office staff.\n\nCommon gestures:
+  cards\, flowers\, a team lunch or gift cards.\n\nLearn more: https://en.w
+ ikipedia.org/w/index.php?search=Administrative+Professionals+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-teacher-appreciation-day-20260505@chess-ics
@@ -215,10 +217,10 @@ DTSTART;VALUE=DATE:20260505
 DTEND;VALUE=DATE:20260506
 SUMMARY:🛍 Teacher Appreciation Day
 TRANSP:TRANSPARENT
-DESCRIPTION:Falls during Teacher Appreciation Week in May. Students and fam
- ilies thank teachers with notes\, small gifts or treats.\nDuring Teacher A
- ppreciation Week.\nLearn more: https://en.wikipedia.org/w/index.php?search
- =Teacher+Appreciation+Day&go=Go
+DESCRIPTION:Falls during Teacher Appreciation Week in May.\n\nStudents and 
+ families thank teachers with notes\, small gifts or treats.\n\nTiming: Dur
+ ing Teacher Appreciation Week.\n\nLearn more: https://en.wikipedia.org/w/i
+ ndex.php?search=Teacher+Appreciation+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-national-nurses-day-20260506@chess-ics
@@ -228,8 +230,8 @@ DTEND;VALUE=DATE:20260507
 SUMMARY:🛍 National Nurses Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Opens National Nurses Week (May 6-12)\, which ends on Florence 
- Nightingale's birthday.\nLearn more: https://en.wikipedia.org/w/index.php?
- search=National+Nurses+Day&go=Go
+ Nightingale's birthday.\n\nLearn more: https://en.wikipedia.org/w/index.ph
+ p?search=National+Nurses+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-back-to-school-shopping-season-20260801@chess-ics
@@ -239,8 +241,9 @@ DTEND;VALUE=DATE:20260802
 SUMMARY:🛍 Back-to-school shopping season
 TRANSP:TRANSPARENT
 DESCRIPTION:One of retail's biggest seasons\, for clothing\, school supplie
- s and electronics.\nMost schools start in mid to late August.\nLearn more:
-  https://en.wikipedia.org/w/index.php?search=Back-to-school&go=Go
+ s and electronics.\n\nTiming: Most schools start in mid to late August.\n\
+ nLearn more: https://en.wikipedia.org/w/index.php?search=Back-to-school&go
+ =Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-grandparents-day-20260913@chess-ics
@@ -249,9 +252,9 @@ DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:🛍 Grandparents Day
 TRANSP:TRANSPARENT
-DESCRIPTION:Honors grandparents on the first Sunday after Labor Day. Its of
- ficial flower is the forget-me-not.\nLearn more: https://en.wikipedia.org/
- w/index.php?search=Grandparents+Day&go=Go
+DESCRIPTION:Honors grandparents on the first Sunday after Labor Day.\n\nIts
+  official flower is the forget-me-not.\n\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Grandparents+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-boss-s-day-20261016@chess-ics
@@ -261,8 +264,8 @@ DTEND;VALUE=DATE:20261017
 SUMMARY:🛍 Boss's Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Employees show appreciation for their managers\, usually with a
-  card or treats.\nLearn more: https://en.wikipedia.org/w/index.php?search=
- Boss%27s+Day&go=Go
+  card or treats.\n\nLearn more: https://en.wikipedia.org/w/index.php?searc
+ h=Boss%27s+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-singles-day-20261111@chess-ics
@@ -272,8 +275,8 @@ DTEND;VALUE=DATE:20261112
 SUMMARY:🛍 Singles' Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Began in China as a day for single people (11/11 looks like fou
- r ones) and grew into the world's biggest online shopping day.\nLearn more
- : https://en.wikipedia.org/w/index.php?search=Singles%27+Day&go=Go
+ r ones) and grew into the world's biggest online shopping day.\n\nLearn mo
+ re: https://en.wikipedia.org/w/index.php?search=Singles%27+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-black-friday-20261127@chess-ics
@@ -283,8 +286,8 @@ DTEND;VALUE=DATE:20261128
 SUMMARY:🛍 Black Friday
 TRANSP:TRANSPARENT
 DESCRIPTION:Day after Thanksgiving and the traditional start of holiday sho
- pping\, known for deep discounts and early store openings.\nLearn more: ht
- tps://en.wikipedia.org/w/index.php?search=Black+Friday&go=Go
+ pping\, known for deep discounts and early store openings.\n\nLearn more: 
+ https://en.wikipedia.org/w/index.php?search=Black+Friday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-small-business-saturday-20261128@chess-ics
@@ -294,8 +297,8 @@ DTEND;VALUE=DATE:20261129
 SUMMARY:🛍 Small Business Saturday
 TRANSP:TRANSPARENT
 DESCRIPTION:Encourages shopping at local\, independent businesses\; started
-  by American Express in 2010.\nLearn more: https://en.wikipedia.org/w/inde
- x.php?search=Small+Business+Saturday&go=Go
+  by American Express in 2010.\n\nLearn more: https://en.wikipedia.org/w/in
+ dex.php?search=Small+Business+Saturday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-cyber-monday-20261130@chess-ics
@@ -305,8 +308,8 @@ DTEND;VALUE=DATE:20261201
 SUMMARY:🛍 Cyber Monday
 TRANSP:TRANSPARENT
 DESCRIPTION:Online counterpart to Black Friday\, named in 2005\; one of the
-  year's biggest online sales days.\nLearn more: https://en.wikipedia.org/w
- /index.php?search=Cyber+Monday&go=Go
+  year's biggest online sales days.\n\nLearn more: https://en.wikipedia.org
+ /w/index.php?search=Cyber+Monday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-giving-tuesday-20261201@chess-ics
@@ -316,8 +319,8 @@ DTEND;VALUE=DATE:20261202
 SUMMARY:🛍 Giving Tuesday
 TRANSP:TRANSPARENT
 DESCRIPTION:Global day of giving to charities after the Thanksgiving shoppi
- ng days\, started in 2012. Many donations are matched.\nLearn more: https:
- //en.wikipedia.org/w/index.php?search=Giving+Tuesday&go=Go
+ ng days\, started in 2012.\n\nMany donations are matched.\n\nLearn more: h
+ ttps://en.wikipedia.org/w/index.php?search=Giving+Tuesday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-green-monday-20261214@chess-ics
@@ -327,8 +330,8 @@ DTEND;VALUE=DATE:20261215
 SUMMARY:🛍 Green Monday
 TRANSP:TRANSPARENT
 DESCRIPTION:One of December's biggest online shopping days\, a name coined 
- by eBay.\nLearn more: https://en.wikipedia.org/w/index.php?search=Green+Mo
- nday&go=Go
+ by eBay.\n\nLearn more: https://en.wikipedia.org/w/index.php?search=Green+
+ Monday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-super-saturday-20261219@chess-ics
@@ -338,8 +341,9 @@ DTEND;VALUE=DATE:20261220
 SUMMARY:🛍 Super Saturday
 TRANSP:TRANSPARENT
 DESCRIPTION:Last Saturday before Christmas and one of the busiest in-store 
- shopping days of the year.\nLast Saturday before Christmas.\nLearn more: h
- ttps://en.wikipedia.org/w/index.php?search=Super+Saturday&go=Go
+ shopping days of the year.\n\nTiming: Last Saturday before Christmas.\n\nL
+ earn more: https://en.wikipedia.org/w/index.php?search=Super+Saturday&go=G
+ o
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-boxing-day-20261226@chess-ics
@@ -350,8 +354,8 @@ SUMMARY:🛍 Boxing Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Holiday in the UK\, Canada\, Australia and elsewhere\, once for
   giving gifts to workers\; now a big sales day\, and a busy day for return
- s in the U.S.\nLearn more: https://en.wikipedia.org/w/index.php?search=Box
- ing+Day&go=Go
+ s in the U.S.\n\nLearn more: https://en.wikipedia.org/w/index.php?search=B
+ oxing+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-new-year-s-eve-20261231@chess-ics
@@ -361,8 +365,8 @@ DTEND;VALUE=DATE:20270101
 SUMMARY:🛍 New Year's Eve
 TRANSP:TRANSPARENT
 DESCRIPTION:Last day of the year\, celebrated with parties\, countdowns\, f
- ireworks and the Times Square ball drop.\nLearn more: https://en.wikipedia
- .org/w/index.php?search=New+Year%27s+Eve&go=Go
+ ireworks and the Times Square ball drop.\n\nLearn more: https://en.wikiped
+ ia.org/w/index.php?search=New+Year%27s+Eve&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-national-doctors-day-20270330@chess-ics
@@ -372,9 +376,9 @@ DTEND;VALUE=DATE:20270331
 SUMMARY:🛍 National Doctors' Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Thanks physicians\; the date marks Dr. Crawford Long's first us
- e of ether anesthesia in 1842. The red carnation is its symbol.\nLearn mor
- e: https://en.wikipedia.org/w/index.php?search=National+Doctors%27+Day&go=
- Go
+ e of ether anesthesia in 1842.\n\nThe red carnation is its symbol.\n\nLear
+ n more: https://en.wikipedia.org/w/index.php?search=National+Doctors%27+Da
+ y&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-administrative-professionals-day-20270421@chess-ics
@@ -383,9 +387,9 @@ DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:🛍 Administrative Professionals Day
 TRANSP:TRANSPARENT
-DESCRIPTION:Recognizes administrative and office staff. Common gestures: ca
- rds\, flowers\, a team lunch or gift cards.\nLearn more: https://en.wikipe
- dia.org/w/index.php?search=Administrative+Professionals+Day&go=Go
+DESCRIPTION:Recognizes administrative and office staff.\n\nCommon gestures:
+  cards\, flowers\, a team lunch or gift cards.\n\nLearn more: https://en.w
+ ikipedia.org/w/index.php?search=Administrative+Professionals+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-teacher-appreciation-day-20270504@chess-ics
@@ -394,10 +398,10 @@ DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:🛍 Teacher Appreciation Day
 TRANSP:TRANSPARENT
-DESCRIPTION:Falls during Teacher Appreciation Week in May. Students and fam
- ilies thank teachers with notes\, small gifts or treats.\nDuring Teacher A
- ppreciation Week.\nLearn more: https://en.wikipedia.org/w/index.php?search
- =Teacher+Appreciation+Day&go=Go
+DESCRIPTION:Falls during Teacher Appreciation Week in May.\n\nStudents and 
+ families thank teachers with notes\, small gifts or treats.\n\nTiming: Dur
+ ing Teacher Appreciation Week.\n\nLearn more: https://en.wikipedia.org/w/i
+ ndex.php?search=Teacher+Appreciation+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-national-nurses-day-20270506@chess-ics
@@ -407,8 +411,8 @@ DTEND;VALUE=DATE:20270507
 SUMMARY:🛍 National Nurses Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Opens National Nurses Week (May 6-12)\, which ends on Florence 
- Nightingale's birthday.\nLearn more: https://en.wikipedia.org/w/index.php?
- search=National+Nurses+Day&go=Go
+ Nightingale's birthday.\n\nLearn more: https://en.wikipedia.org/w/index.ph
+ p?search=National+Nurses+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-back-to-school-shopping-season-20270801@chess-ics
@@ -418,8 +422,9 @@ DTEND;VALUE=DATE:20270802
 SUMMARY:🛍 Back-to-school shopping season
 TRANSP:TRANSPARENT
 DESCRIPTION:One of retail's biggest seasons\, for clothing\, school supplie
- s and electronics.\nMost schools start in mid to late August.\nLearn more:
-  https://en.wikipedia.org/w/index.php?search=Back-to-school&go=Go
+ s and electronics.\n\nTiming: Most schools start in mid to late August.\n\
+ nLearn more: https://en.wikipedia.org/w/index.php?search=Back-to-school&go
+ =Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-grandparents-day-20270912@chess-ics
@@ -428,9 +433,9 @@ DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270913
 SUMMARY:🛍 Grandparents Day
 TRANSP:TRANSPARENT
-DESCRIPTION:Honors grandparents on the first Sunday after Labor Day. Its of
- ficial flower is the forget-me-not.\nLearn more: https://en.wikipedia.org/
- w/index.php?search=Grandparents+Day&go=Go
+DESCRIPTION:Honors grandparents on the first Sunday after Labor Day.\n\nIts
+  official flower is the forget-me-not.\n\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Grandparents+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-boss-s-day-20271016@chess-ics
@@ -440,8 +445,8 @@ DTEND;VALUE=DATE:20271017
 SUMMARY:🛍 Boss's Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Employees show appreciation for their managers\, usually with a
-  card or treats.\nLearn more: https://en.wikipedia.org/w/index.php?search=
- Boss%27s+Day&go=Go
+  card or treats.\n\nLearn more: https://en.wikipedia.org/w/index.php?searc
+ h=Boss%27s+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-singles-day-20271111@chess-ics
@@ -451,8 +456,8 @@ DTEND;VALUE=DATE:20271112
 SUMMARY:🛍 Singles' Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Began in China as a day for single people (11/11 looks like fou
- r ones) and grew into the world's biggest online shopping day.\nLearn more
- : https://en.wikipedia.org/w/index.php?search=Singles%27+Day&go=Go
+ r ones) and grew into the world's biggest online shopping day.\n\nLearn mo
+ re: https://en.wikipedia.org/w/index.php?search=Singles%27+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-black-friday-20271126@chess-ics
@@ -462,8 +467,8 @@ DTEND;VALUE=DATE:20271127
 SUMMARY:🛍 Black Friday
 TRANSP:TRANSPARENT
 DESCRIPTION:Day after Thanksgiving and the traditional start of holiday sho
- pping\, known for deep discounts and early store openings.\nLearn more: ht
- tps://en.wikipedia.org/w/index.php?search=Black+Friday&go=Go
+ pping\, known for deep discounts and early store openings.\n\nLearn more: 
+ https://en.wikipedia.org/w/index.php?search=Black+Friday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-small-business-saturday-20271127@chess-ics
@@ -473,8 +478,8 @@ DTEND;VALUE=DATE:20271128
 SUMMARY:🛍 Small Business Saturday
 TRANSP:TRANSPARENT
 DESCRIPTION:Encourages shopping at local\, independent businesses\; started
-  by American Express in 2010.\nLearn more: https://en.wikipedia.org/w/inde
- x.php?search=Small+Business+Saturday&go=Go
+  by American Express in 2010.\n\nLearn more: https://en.wikipedia.org/w/in
+ dex.php?search=Small+Business+Saturday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-cyber-monday-20271129@chess-ics
@@ -484,8 +489,8 @@ DTEND;VALUE=DATE:20271130
 SUMMARY:🛍 Cyber Monday
 TRANSP:TRANSPARENT
 DESCRIPTION:Online counterpart to Black Friday\, named in 2005\; one of the
-  year's biggest online sales days.\nLearn more: https://en.wikipedia.org/w
- /index.php?search=Cyber+Monday&go=Go
+  year's biggest online sales days.\n\nLearn more: https://en.wikipedia.org
+ /w/index.php?search=Cyber+Monday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-giving-tuesday-20271130@chess-ics
@@ -495,8 +500,8 @@ DTEND;VALUE=DATE:20271201
 SUMMARY:🛍 Giving Tuesday
 TRANSP:TRANSPARENT
 DESCRIPTION:Global day of giving to charities after the Thanksgiving shoppi
- ng days\, started in 2012. Many donations are matched.\nLearn more: https:
- //en.wikipedia.org/w/index.php?search=Giving+Tuesday&go=Go
+ ng days\, started in 2012.\n\nMany donations are matched.\n\nLearn more: h
+ ttps://en.wikipedia.org/w/index.php?search=Giving+Tuesday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-green-monday-20271213@chess-ics
@@ -506,8 +511,8 @@ DTEND;VALUE=DATE:20271214
 SUMMARY:🛍 Green Monday
 TRANSP:TRANSPARENT
 DESCRIPTION:One of December's biggest online shopping days\, a name coined 
- by eBay.\nLearn more: https://en.wikipedia.org/w/index.php?search=Green+Mo
- nday&go=Go
+ by eBay.\n\nLearn more: https://en.wikipedia.org/w/index.php?search=Green+
+ Monday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-super-saturday-20271218@chess-ics
@@ -517,8 +522,9 @@ DTEND;VALUE=DATE:20271219
 SUMMARY:🛍 Super Saturday
 TRANSP:TRANSPARENT
 DESCRIPTION:Last Saturday before Christmas and one of the busiest in-store 
- shopping days of the year.\nLast Saturday before Christmas.\nLearn more: h
- ttps://en.wikipedia.org/w/index.php?search=Super+Saturday&go=Go
+ shopping days of the year.\n\nTiming: Last Saturday before Christmas.\n\nL
+ earn more: https://en.wikipedia.org/w/index.php?search=Super+Saturday&go=G
+ o
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-boxing-day-20271226@chess-ics
@@ -529,8 +535,8 @@ SUMMARY:🛍 Boxing Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Holiday in the UK\, Canada\, Australia and elsewhere\, once for
   giving gifts to workers\; now a big sales day\, and a busy day for return
- s in the U.S.\nLearn more: https://en.wikipedia.org/w/index.php?search=Box
- ing+Day&go=Go
+ s in the U.S.\n\nLearn more: https://en.wikipedia.org/w/index.php?search=B
+ oxing+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-new-year-s-eve-20271231@chess-ics
@@ -540,8 +546,8 @@ DTEND;VALUE=DATE:20280101
 SUMMARY:🛍 New Year's Eve
 TRANSP:TRANSPARENT
 DESCRIPTION:Last day of the year\, celebrated with parties\, countdowns\, f
- ireworks and the Times Square ball drop.\nLearn more: https://en.wikipedia
- .org/w/index.php?search=New+Year%27s+Eve&go=Go
+ ireworks and the Times Square ball drop.\n\nLearn more: https://en.wikiped
+ ia.org/w/index.php?search=New+Year%27s+Eve&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-national-doctors-day-20280330@chess-ics
@@ -551,9 +557,9 @@ DTEND;VALUE=DATE:20280331
 SUMMARY:🛍 National Doctors' Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Thanks physicians\; the date marks Dr. Crawford Long's first us
- e of ether anesthesia in 1842. The red carnation is its symbol.\nLearn mor
- e: https://en.wikipedia.org/w/index.php?search=National+Doctors%27+Day&go=
- Go
+ e of ether anesthesia in 1842.\n\nThe red carnation is its symbol.\n\nLear
+ n more: https://en.wikipedia.org/w/index.php?search=National+Doctors%27+Da
+ y&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-administrative-professionals-day-20280426@chess-ics
@@ -562,9 +568,9 @@ DTSTART;VALUE=DATE:20280426
 DTEND;VALUE=DATE:20280427
 SUMMARY:🛍 Administrative Professionals Day
 TRANSP:TRANSPARENT
-DESCRIPTION:Recognizes administrative and office staff. Common gestures: ca
- rds\, flowers\, a team lunch or gift cards.\nLearn more: https://en.wikipe
- dia.org/w/index.php?search=Administrative+Professionals+Day&go=Go
+DESCRIPTION:Recognizes administrative and office staff.\n\nCommon gestures:
+  cards\, flowers\, a team lunch or gift cards.\n\nLearn more: https://en.w
+ ikipedia.org/w/index.php?search=Administrative+Professionals+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-national-nurses-day-20280506@chess-ics
@@ -574,8 +580,8 @@ DTEND;VALUE=DATE:20280507
 SUMMARY:🛍 National Nurses Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Opens National Nurses Week (May 6-12)\, which ends on Florence 
- Nightingale's birthday.\nLearn more: https://en.wikipedia.org/w/index.php?
- search=National+Nurses+Day&go=Go
+ Nightingale's birthday.\n\nLearn more: https://en.wikipedia.org/w/index.ph
+ p?search=National+Nurses+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-teacher-appreciation-day-20280509@chess-ics
@@ -584,10 +590,10 @@ DTSTART;VALUE=DATE:20280509
 DTEND;VALUE=DATE:20280510
 SUMMARY:🛍 Teacher Appreciation Day
 TRANSP:TRANSPARENT
-DESCRIPTION:Falls during Teacher Appreciation Week in May. Students and fam
- ilies thank teachers with notes\, small gifts or treats.\nDuring Teacher A
- ppreciation Week.\nLearn more: https://en.wikipedia.org/w/index.php?search
- =Teacher+Appreciation+Day&go=Go
+DESCRIPTION:Falls during Teacher Appreciation Week in May.\n\nStudents and 
+ families thank teachers with notes\, small gifts or treats.\n\nTiming: Dur
+ ing Teacher Appreciation Week.\n\nLearn more: https://en.wikipedia.org/w/i
+ ndex.php?search=Teacher+Appreciation+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-back-to-school-shopping-season-20280801@chess-ics
@@ -597,8 +603,9 @@ DTEND;VALUE=DATE:20280802
 SUMMARY:🛍 Back-to-school shopping season
 TRANSP:TRANSPARENT
 DESCRIPTION:One of retail's biggest seasons\, for clothing\, school supplie
- s and electronics.\nMost schools start in mid to late August.\nLearn more:
-  https://en.wikipedia.org/w/index.php?search=Back-to-school&go=Go
+ s and electronics.\n\nTiming: Most schools start in mid to late August.\n\
+ nLearn more: https://en.wikipedia.org/w/index.php?search=Back-to-school&go
+ =Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-grandparents-day-20280910@chess-ics
@@ -607,9 +614,9 @@ DTSTART;VALUE=DATE:20280910
 DTEND;VALUE=DATE:20280911
 SUMMARY:🛍 Grandparents Day
 TRANSP:TRANSPARENT
-DESCRIPTION:Honors grandparents on the first Sunday after Labor Day. Its of
- ficial flower is the forget-me-not.\nLearn more: https://en.wikipedia.org/
- w/index.php?search=Grandparents+Day&go=Go
+DESCRIPTION:Honors grandparents on the first Sunday after Labor Day.\n\nIts
+  official flower is the forget-me-not.\n\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Grandparents+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-boss-s-day-20281016@chess-ics
@@ -619,8 +626,8 @@ DTEND;VALUE=DATE:20281017
 SUMMARY:🛍 Boss's Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Employees show appreciation for their managers\, usually with a
-  card or treats.\nLearn more: https://en.wikipedia.org/w/index.php?search=
- Boss%27s+Day&go=Go
+  card or treats.\n\nLearn more: https://en.wikipedia.org/w/index.php?searc
+ h=Boss%27s+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-singles-day-20281111@chess-ics
@@ -630,8 +637,8 @@ DTEND;VALUE=DATE:20281112
 SUMMARY:🛍 Singles' Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Began in China as a day for single people (11/11 looks like fou
- r ones) and grew into the world's biggest online shopping day.\nLearn more
- : https://en.wikipedia.org/w/index.php?search=Singles%27+Day&go=Go
+ r ones) and grew into the world's biggest online shopping day.\n\nLearn mo
+ re: https://en.wikipedia.org/w/index.php?search=Singles%27+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-black-friday-20281124@chess-ics
@@ -641,8 +648,8 @@ DTEND;VALUE=DATE:20281125
 SUMMARY:🛍 Black Friday
 TRANSP:TRANSPARENT
 DESCRIPTION:Day after Thanksgiving and the traditional start of holiday sho
- pping\, known for deep discounts and early store openings.\nLearn more: ht
- tps://en.wikipedia.org/w/index.php?search=Black+Friday&go=Go
+ pping\, known for deep discounts and early store openings.\n\nLearn more: 
+ https://en.wikipedia.org/w/index.php?search=Black+Friday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-small-business-saturday-20281125@chess-ics
@@ -652,8 +659,8 @@ DTEND;VALUE=DATE:20281126
 SUMMARY:🛍 Small Business Saturday
 TRANSP:TRANSPARENT
 DESCRIPTION:Encourages shopping at local\, independent businesses\; started
-  by American Express in 2010.\nLearn more: https://en.wikipedia.org/w/inde
- x.php?search=Small+Business+Saturday&go=Go
+  by American Express in 2010.\n\nLearn more: https://en.wikipedia.org/w/in
+ dex.php?search=Small+Business+Saturday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-cyber-monday-20281127@chess-ics
@@ -663,8 +670,8 @@ DTEND;VALUE=DATE:20281128
 SUMMARY:🛍 Cyber Monday
 TRANSP:TRANSPARENT
 DESCRIPTION:Online counterpart to Black Friday\, named in 2005\; one of the
-  year's biggest online sales days.\nLearn more: https://en.wikipedia.org/w
- /index.php?search=Cyber+Monday&go=Go
+  year's biggest online sales days.\n\nLearn more: https://en.wikipedia.org
+ /w/index.php?search=Cyber+Monday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-giving-tuesday-20281128@chess-ics
@@ -674,8 +681,8 @@ DTEND;VALUE=DATE:20281129
 SUMMARY:🛍 Giving Tuesday
 TRANSP:TRANSPARENT
 DESCRIPTION:Global day of giving to charities after the Thanksgiving shoppi
- ng days\, started in 2012. Many donations are matched.\nLearn more: https:
- //en.wikipedia.org/w/index.php?search=Giving+Tuesday&go=Go
+ ng days\, started in 2012.\n\nMany donations are matched.\n\nLearn more: h
+ ttps://en.wikipedia.org/w/index.php?search=Giving+Tuesday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-green-monday-20281211@chess-ics
@@ -685,8 +692,8 @@ DTEND;VALUE=DATE:20281212
 SUMMARY:🛍 Green Monday
 TRANSP:TRANSPARENT
 DESCRIPTION:One of December's biggest online shopping days\, a name coined 
- by eBay.\nLearn more: https://en.wikipedia.org/w/index.php?search=Green+Mo
- nday&go=Go
+ by eBay.\n\nLearn more: https://en.wikipedia.org/w/index.php?search=Green+
+ Monday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-super-saturday-20281223@chess-ics
@@ -696,8 +703,9 @@ DTEND;VALUE=DATE:20281224
 SUMMARY:🛍 Super Saturday
 TRANSP:TRANSPARENT
 DESCRIPTION:Last Saturday before Christmas and one of the busiest in-store 
- shopping days of the year.\nLast Saturday before Christmas.\nLearn more: h
- ttps://en.wikipedia.org/w/index.php?search=Super+Saturday&go=Go
+ shopping days of the year.\n\nTiming: Last Saturday before Christmas.\n\nL
+ earn more: https://en.wikipedia.org/w/index.php?search=Super+Saturday&go=G
+ o
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-boxing-day-20281226@chess-ics
@@ -708,8 +716,8 @@ SUMMARY:🛍 Boxing Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Holiday in the UK\, Canada\, Australia and elsewhere\, once for
   giving gifts to workers\; now a big sales day\, and a busy day for return
- s in the U.S.\nLearn more: https://en.wikipedia.org/w/index.php?search=Box
- ing+Day&go=Go
+ s in the U.S.\n\nLearn more: https://en.wikipedia.org/w/index.php?search=B
+ oxing+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-new-year-s-eve-20281231@chess-ics
@@ -719,8 +727,8 @@ DTEND;VALUE=DATE:20290101
 SUMMARY:🛍 New Year's Eve
 TRANSP:TRANSPARENT
 DESCRIPTION:Last day of the year\, celebrated with parties\, countdowns\, f
- ireworks and the Times Square ball drop.\nLearn more: https://en.wikipedia
- .org/w/index.php?search=New+Year%27s+Eve&go=Go
+ ireworks and the Times Square ball drop.\n\nLearn more: https://en.wikiped
+ ia.org/w/index.php?search=New+Year%27s+Eve&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-national-doctors-day-20290330@chess-ics
@@ -730,9 +738,9 @@ DTEND;VALUE=DATE:20290331
 SUMMARY:🛍 National Doctors' Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Thanks physicians\; the date marks Dr. Crawford Long's first us
- e of ether anesthesia in 1842. The red carnation is its symbol.\nLearn mor
- e: https://en.wikipedia.org/w/index.php?search=National+Doctors%27+Day&go=
- Go
+ e of ether anesthesia in 1842.\n\nThe red carnation is its symbol.\n\nLear
+ n more: https://en.wikipedia.org/w/index.php?search=National+Doctors%27+Da
+ y&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-administrative-professionals-day-20290425@chess-ics
@@ -741,9 +749,9 @@ DTSTART;VALUE=DATE:20290425
 DTEND;VALUE=DATE:20290426
 SUMMARY:🛍 Administrative Professionals Day
 TRANSP:TRANSPARENT
-DESCRIPTION:Recognizes administrative and office staff. Common gestures: ca
- rds\, flowers\, a team lunch or gift cards.\nLearn more: https://en.wikipe
- dia.org/w/index.php?search=Administrative+Professionals+Day&go=Go
+DESCRIPTION:Recognizes administrative and office staff.\n\nCommon gestures:
+  cards\, flowers\, a team lunch or gift cards.\n\nLearn more: https://en.w
+ ikipedia.org/w/index.php?search=Administrative+Professionals+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-national-nurses-day-20290506@chess-ics
@@ -753,8 +761,8 @@ DTEND;VALUE=DATE:20290507
 SUMMARY:🛍 National Nurses Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Opens National Nurses Week (May 6-12)\, which ends on Florence 
- Nightingale's birthday.\nLearn more: https://en.wikipedia.org/w/index.php?
- search=National+Nurses+Day&go=Go
+ Nightingale's birthday.\n\nLearn more: https://en.wikipedia.org/w/index.ph
+ p?search=National+Nurses+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-teacher-appreciation-day-20290508@chess-ics
@@ -763,10 +771,10 @@ DTSTART;VALUE=DATE:20290508
 DTEND;VALUE=DATE:20290509
 SUMMARY:🛍 Teacher Appreciation Day
 TRANSP:TRANSPARENT
-DESCRIPTION:Falls during Teacher Appreciation Week in May. Students and fam
- ilies thank teachers with notes\, small gifts or treats.\nDuring Teacher A
- ppreciation Week.\nLearn more: https://en.wikipedia.org/w/index.php?search
- =Teacher+Appreciation+Day&go=Go
+DESCRIPTION:Falls during Teacher Appreciation Week in May.\n\nStudents and 
+ families thank teachers with notes\, small gifts or treats.\n\nTiming: Dur
+ ing Teacher Appreciation Week.\n\nLearn more: https://en.wikipedia.org/w/i
+ ndex.php?search=Teacher+Appreciation+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-back-to-school-shopping-season-20290801@chess-ics
@@ -776,8 +784,9 @@ DTEND;VALUE=DATE:20290802
 SUMMARY:🛍 Back-to-school shopping season
 TRANSP:TRANSPARENT
 DESCRIPTION:One of retail's biggest seasons\, for clothing\, school supplie
- s and electronics.\nMost schools start in mid to late August.\nLearn more:
-  https://en.wikipedia.org/w/index.php?search=Back-to-school&go=Go
+ s and electronics.\n\nTiming: Most schools start in mid to late August.\n\
+ nLearn more: https://en.wikipedia.org/w/index.php?search=Back-to-school&go
+ =Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-grandparents-day-20290909@chess-ics
@@ -786,9 +795,9 @@ DTSTART;VALUE=DATE:20290909
 DTEND;VALUE=DATE:20290910
 SUMMARY:🛍 Grandparents Day
 TRANSP:TRANSPARENT
-DESCRIPTION:Honors grandparents on the first Sunday after Labor Day. Its of
- ficial flower is the forget-me-not.\nLearn more: https://en.wikipedia.org/
- w/index.php?search=Grandparents+Day&go=Go
+DESCRIPTION:Honors grandparents on the first Sunday after Labor Day.\n\nIts
+  official flower is the forget-me-not.\n\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Grandparents+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-boss-s-day-20291016@chess-ics
@@ -798,8 +807,8 @@ DTEND;VALUE=DATE:20291017
 SUMMARY:🛍 Boss's Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Employees show appreciation for their managers\, usually with a
-  card or treats.\nLearn more: https://en.wikipedia.org/w/index.php?search=
- Boss%27s+Day&go=Go
+  card or treats.\n\nLearn more: https://en.wikipedia.org/w/index.php?searc
+ h=Boss%27s+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-singles-day-20291111@chess-ics
@@ -809,8 +818,8 @@ DTEND;VALUE=DATE:20291112
 SUMMARY:🛍 Singles' Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Began in China as a day for single people (11/11 looks like fou
- r ones) and grew into the world's biggest online shopping day.\nLearn more
- : https://en.wikipedia.org/w/index.php?search=Singles%27+Day&go=Go
+ r ones) and grew into the world's biggest online shopping day.\n\nLearn mo
+ re: https://en.wikipedia.org/w/index.php?search=Singles%27+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-black-friday-20291123@chess-ics
@@ -820,8 +829,8 @@ DTEND;VALUE=DATE:20291124
 SUMMARY:🛍 Black Friday
 TRANSP:TRANSPARENT
 DESCRIPTION:Day after Thanksgiving and the traditional start of holiday sho
- pping\, known for deep discounts and early store openings.\nLearn more: ht
- tps://en.wikipedia.org/w/index.php?search=Black+Friday&go=Go
+ pping\, known for deep discounts and early store openings.\n\nLearn more: 
+ https://en.wikipedia.org/w/index.php?search=Black+Friday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-small-business-saturday-20291124@chess-ics
@@ -831,8 +840,8 @@ DTEND;VALUE=DATE:20291125
 SUMMARY:🛍 Small Business Saturday
 TRANSP:TRANSPARENT
 DESCRIPTION:Encourages shopping at local\, independent businesses\; started
-  by American Express in 2010.\nLearn more: https://en.wikipedia.org/w/inde
- x.php?search=Small+Business+Saturday&go=Go
+  by American Express in 2010.\n\nLearn more: https://en.wikipedia.org/w/in
+ dex.php?search=Small+Business+Saturday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-cyber-monday-20291126@chess-ics
@@ -842,8 +851,8 @@ DTEND;VALUE=DATE:20291127
 SUMMARY:🛍 Cyber Monday
 TRANSP:TRANSPARENT
 DESCRIPTION:Online counterpart to Black Friday\, named in 2005\; one of the
-  year's biggest online sales days.\nLearn more: https://en.wikipedia.org/w
- /index.php?search=Cyber+Monday&go=Go
+  year's biggest online sales days.\n\nLearn more: https://en.wikipedia.org
+ /w/index.php?search=Cyber+Monday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-giving-tuesday-20291127@chess-ics
@@ -853,8 +862,8 @@ DTEND;VALUE=DATE:20291128
 SUMMARY:🛍 Giving Tuesday
 TRANSP:TRANSPARENT
 DESCRIPTION:Global day of giving to charities after the Thanksgiving shoppi
- ng days\, started in 2012. Many donations are matched.\nLearn more: https:
- //en.wikipedia.org/w/index.php?search=Giving+Tuesday&go=Go
+ ng days\, started in 2012.\n\nMany donations are matched.\n\nLearn more: h
+ ttps://en.wikipedia.org/w/index.php?search=Giving+Tuesday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-green-monday-20291210@chess-ics
@@ -864,8 +873,8 @@ DTEND;VALUE=DATE:20291211
 SUMMARY:🛍 Green Monday
 TRANSP:TRANSPARENT
 DESCRIPTION:One of December's biggest online shopping days\, a name coined 
- by eBay.\nLearn more: https://en.wikipedia.org/w/index.php?search=Green+Mo
- nday&go=Go
+ by eBay.\n\nLearn more: https://en.wikipedia.org/w/index.php?search=Green+
+ Monday&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-super-saturday-20291222@chess-ics
@@ -875,8 +884,9 @@ DTEND;VALUE=DATE:20291223
 SUMMARY:🛍 Super Saturday
 TRANSP:TRANSPARENT
 DESCRIPTION:Last Saturday before Christmas and one of the busiest in-store 
- shopping days of the year.\nLast Saturday before Christmas.\nLearn more: h
- ttps://en.wikipedia.org/w/index.php?search=Super+Saturday&go=Go
+ shopping days of the year.\n\nTiming: Last Saturday before Christmas.\n\nL
+ earn more: https://en.wikipedia.org/w/index.php?search=Super+Saturday&go=G
+ o
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-boxing-day-20291226@chess-ics
@@ -887,8 +897,8 @@ SUMMARY:🛍 Boxing Day
 TRANSP:TRANSPARENT
 DESCRIPTION:Holiday in the UK\, Canada\, Australia and elsewhere\, once for
   giving gifts to workers\; now a big sales day\, and a busy day for return
- s in the U.S.\nLearn more: https://en.wikipedia.org/w/index.php?search=Box
- ing+Day&go=Go
+ s in the U.S.\n\nLearn more: https://en.wikipedia.org/w/index.php?search=B
+ oxing+Day&go=Go
 END:VEVENT
 BEGIN:VEVENT
 UID:shopping-new-year-s-eve-20291231@chess-ics
@@ -898,7 +908,7 @@ DTEND;VALUE=DATE:20300101
 SUMMARY:🛍 New Year's Eve
 TRANSP:TRANSPARENT
 DESCRIPTION:Last day of the year\, celebrated with parties\, countdowns\, f
- ireworks and the Times Square ball drop.\nLearn more: https://en.wikipedia
- .org/w/index.php?search=New+Year%27s+Eve&go=Go
+ ireworks and the Times Square ball drop.\n\nLearn more: https://en.wikiped
+ ia.org/w/index.php?search=New+Year%27s+Eve&go=Go
 END:VEVENT
 END:VCALENDAR

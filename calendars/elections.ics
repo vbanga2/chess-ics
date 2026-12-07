@@ -15,10 +15,9 @@ DTEND;VALUE=DATE:20260505
 SUMMARY:California Statewide Primary: mail ballots go out
 TRANSP:TRANSPARENT
 DESCRIPTION:Every active registered California voter is mailed a ballot sta
- rting today\; official drop boxes open.\nCheck your registration: https://
- voterstatus.sos.ca.gov\nRegister: https://registertovote.ca.gov\nTrack you
- r mail ballot: https://wheresmyballot.sos.ca.gov\nSacramento County vote c
- enters\, drop boxes and sample ballot: https://elections.saccounty.gov
+ rting today\, and official drop boxes open.\n\nTrack your ballot: https://
+ wheresmyballot.sos.ca.gov\nVote centers\, drop boxes and sample ballot: ht
+ tps://elections.saccounty.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-california-statewide-primary-registration-deadline-20260518@c
@@ -28,12 +27,10 @@ DTSTART;VALUE=DATE:20260518
 DTEND;VALUE=DATE:20260519
 SUMMARY:California Statewide Primary: registration deadline
 TRANSP:TRANSPARENT
-DESCRIPTION:Last day to register online or by mail. After today you can sti
- ll register and vote in person at a vote center (same-day registration).\n
- Check your registration: https://voterstatus.sos.ca.gov\nRegister: https:/
- /registertovote.ca.gov\nTrack your mail ballot: https://wheresmyballot.sos
- .ca.gov\nSacramento County vote centers\, drop boxes and sample ballot: ht
- tps://elections.saccounty.gov
+DESCRIPTION:Last day to register online or by mail.\n\nAfter today you can 
+ still register and vote in person at any vote center (same-day registratio
+ n).\n\nCheck your registration: https://voterstatus.sos.ca.gov\nRegister t
+ o vote: https://registertovote.ca.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-california-statewide-primary-early-vote-centers-open-20260523
@@ -43,12 +40,10 @@ DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:California Statewide Primary: early vote centers open
 TRANSP:TRANSPARENT
-DESCRIPTION:Sacramento County's 11-day vote centers open today\; all vote c
- enters open 3 days before Election Day. You can vote at any vote center in
-  the county.\nCheck your registration: https://voterstatus.sos.ca.gov\nReg
- ister: https://registertovote.ca.gov\nTrack your mail ballot: https://wher
- esmyballot.sos.ca.gov\nSacramento County vote centers\, drop boxes and sam
- ple ballot: https://elections.saccounty.gov
+DESCRIPTION:Sacramento County's 11-day vote centers open today\; every vote
+  center opens 3 days before Election Day.\n\nYou can vote at any vote cent
+ er in the county.\n\nVote centers\, drop boxes and sample ballot: https://
+ elections.saccounty.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-california-statewide-primary-20260602@chess-ics
@@ -58,15 +53,14 @@ DTEND;VALUE=DATE:20260603
 SUMMARY:California Statewide Primary
 TRANSP:TRANSPARENT
 DESCRIPTION:Top-two primary: for state and congressional offices\, the two 
- leading candidates advance to November regardless of party.\nOn the ballot
- : Governor and the other statewide offices\; all U.S. House seats\; all St
- ate Assembly seats and half of the State Senate\; local offices and measur
- es (see your sample ballot).\nPolls and vote centers close at 8 PM\; mail 
- ballots must be postmarked by today or dropped off by 8 PM.\nResults: http
- s://electionresults.sos.ca.gov\nCheck your registration: https://voterstat
- us.sos.ca.gov\nRegister: https://registertovote.ca.gov\nTrack your mail ba
- llot: https://wheresmyballot.sos.ca.gov\nSacramento County vote centers\, 
- drop boxes and sample ballot: https://elections.saccounty.gov
+ leading candidates advance to November\, whatever their party.\n\nOn the b
+ allot\n• Governor and the other statewide offices\n• All U.S. House se
+ ats\n• All State Assembly seats and half of the State Senate\n• Local 
+ offices and measures (see your sample ballot)\n\nPolls and vote centers cl
+ ose at 8 PM. Mail ballots must be postmarked today or dropped off by 8 PM.
+ \n\nResults: https://electionresults.sos.ca.gov\nVote centers\, drop boxes
+  and sample ballot: https://elections.saccounty.gov\nTrack your ballot: ht
+ tps://wheresmyballot.sos.ca.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-midterm-general-election-mail-ballots-go-out-20261005@chess-i
@@ -77,10 +71,9 @@ DTEND;VALUE=DATE:20261006
 SUMMARY:Midterm General Election: mail ballots go out
 TRANSP:TRANSPARENT
 DESCRIPTION:Every active registered California voter is mailed a ballot sta
- rting today\; official drop boxes open.\nCheck your registration: https://
- voterstatus.sos.ca.gov\nRegister: https://registertovote.ca.gov\nTrack you
- r mail ballot: https://wheresmyballot.sos.ca.gov\nSacramento County vote c
- enters\, drop boxes and sample ballot: https://elections.saccounty.gov
+ rting today\, and official drop boxes open.\n\nTrack your ballot: https://
+ wheresmyballot.sos.ca.gov\nVote centers\, drop boxes and sample ballot: ht
+ tps://elections.saccounty.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-midterm-general-election-registration-deadline-20261019@chess
@@ -90,12 +83,10 @@ DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:Midterm General Election: registration deadline
 TRANSP:TRANSPARENT
-DESCRIPTION:Last day to register online or by mail. After today you can sti
- ll register and vote in person at a vote center (same-day registration).\n
- Check your registration: https://voterstatus.sos.ca.gov\nRegister: https:/
- /registertovote.ca.gov\nTrack your mail ballot: https://wheresmyballot.sos
- .ca.gov\nSacramento County vote centers\, drop boxes and sample ballot: ht
- tps://elections.saccounty.gov
+DESCRIPTION:Last day to register online or by mail.\n\nAfter today you can 
+ still register and vote in person at any vote center (same-day registratio
+ n).\n\nCheck your registration: https://voterstatus.sos.ca.gov\nRegister t
+ o vote: https://registertovote.ca.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-midterm-general-election-early-vote-centers-open-20261024@che
@@ -105,12 +96,10 @@ DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Midterm General Election: early vote centers open
 TRANSP:TRANSPARENT
-DESCRIPTION:Sacramento County's 11-day vote centers open today\; all vote c
- enters open 3 days before Election Day. You can vote at any vote center in
-  the county.\nCheck your registration: https://voterstatus.sos.ca.gov\nReg
- ister: https://registertovote.ca.gov\nTrack your mail ballot: https://wher
- esmyballot.sos.ca.gov\nSacramento County vote centers\, drop boxes and sam
- ple ballot: https://elections.saccounty.gov
+DESCRIPTION:Sacramento County's 11-day vote centers open today\; every vote
+  center opens 3 days before Election Day.\n\nYou can vote at any vote cent
+ er in the county.\n\nVote centers\, drop boxes and sample ballot: https://
+ elections.saccounty.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-midterm-general-election-20261103@chess-ics
@@ -120,15 +109,13 @@ DTEND;VALUE=DATE:20261104
 SUMMARY:Midterm General Election
 TRANSP:TRANSPARENT
 DESCRIPTION:Federal\, state and local general election. Midterm: halfway th
- rough the President's term.\nOn the ballot: Governor and the other statewi
- de offices\; all U.S. House seats\; all State Assembly seats and half of t
- he State Senate\; local offices and measures (see your sample ballot).\nPo
- lls and vote centers close at 8 PM\; mail ballots must be postmarked by to
- day or dropped off by 8 PM.\nResults: https://electionresults.sos.ca.gov\n
- Check your registration: https://voterstatus.sos.ca.gov\nRegister: https:/
- /registertovote.ca.gov\nTrack your mail ballot: https://wheresmyballot.sos
- .ca.gov\nSacramento County vote centers\, drop boxes and sample ballot: ht
- tps://elections.saccounty.gov
+ rough the President's term.\n\nOn the ballot\n• Governor and the other s
+ tatewide offices\n• All U.S. House seats\n• All State Assembly seats a
+ nd half of the State Senate\n• Local offices and measures (see your samp
+ le ballot)\n\nPolls and vote centers close at 8 PM. Mail ballots must be p
+ ostmarked today or dropped off by 8 PM.\n\nResults: https://electionresult
+ s.sos.ca.gov\nVote centers\, drop boxes and sample ballot: https://electio
+ ns.saccounty.gov\nTrack your ballot: https://wheresmyballot.sos.ca.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-california-presidential-primary-mail-ballots-go-out-20280207@
@@ -139,10 +126,9 @@ DTEND;VALUE=DATE:20280208
 SUMMARY:California Presidential Primary: mail ballots go out
 TRANSP:TRANSPARENT
 DESCRIPTION:Every active registered California voter is mailed a ballot sta
- rting today\; official drop boxes open.\nCheck your registration: https://
- voterstatus.sos.ca.gov\nRegister: https://registertovote.ca.gov\nTrack you
- r mail ballot: https://wheresmyballot.sos.ca.gov\nSacramento County vote c
- enters\, drop boxes and sample ballot: https://elections.saccounty.gov
+ rting today\, and official drop boxes open.\n\nTrack your ballot: https://
+ wheresmyballot.sos.ca.gov\nVote centers\, drop boxes and sample ballot: ht
+ tps://elections.saccounty.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-california-presidential-primary-registration-deadline-2028022
@@ -152,12 +138,10 @@ DTSTART;VALUE=DATE:20280221
 DTEND;VALUE=DATE:20280222
 SUMMARY:California Presidential Primary: registration deadline
 TRANSP:TRANSPARENT
-DESCRIPTION:Last day to register online or by mail. After today you can sti
- ll register and vote in person at a vote center (same-day registration).\n
- Check your registration: https://voterstatus.sos.ca.gov\nRegister: https:/
- /registertovote.ca.gov\nTrack your mail ballot: https://wheresmyballot.sos
- .ca.gov\nSacramento County vote centers\, drop boxes and sample ballot: ht
- tps://elections.saccounty.gov
+DESCRIPTION:Last day to register online or by mail.\n\nAfter today you can 
+ still register and vote in person at any vote center (same-day registratio
+ n).\n\nCheck your registration: https://voterstatus.sos.ca.gov\nRegister t
+ o vote: https://registertovote.ca.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-california-presidential-primary-early-vote-centers-open-20280
@@ -167,12 +151,10 @@ DTSTART;VALUE=DATE:20280226
 DTEND;VALUE=DATE:20280227
 SUMMARY:California Presidential Primary: early vote centers open
 TRANSP:TRANSPARENT
-DESCRIPTION:Sacramento County's 11-day vote centers open today\; all vote c
- enters open 3 days before Election Day. You can vote at any vote center in
-  the county.\nCheck your registration: https://voterstatus.sos.ca.gov\nReg
- ister: https://registertovote.ca.gov\nTrack your mail ballot: https://wher
- esmyballot.sos.ca.gov\nSacramento County vote centers\, drop boxes and sam
- ple ballot: https://elections.saccounty.gov
+DESCRIPTION:Sacramento County's 11-day vote centers open today\; every vote
+  center opens 3 days before Election Day.\n\nYou can vote at any vote cent
+ er in the county.\n\nVote centers\, drop boxes and sample ballot: https://
+ elections.saccounty.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-california-presidential-primary-20280307@chess-ics
@@ -182,16 +164,15 @@ DTEND;VALUE=DATE:20280308
 SUMMARY:California Presidential Primary
 TRANSP:TRANSPARENT
 DESCRIPTION:Top-two primary: for state and congressional offices\, the two 
- leading candidates advance to November regardless of party. Parties also h
- old their presidential primaries.\nOn the ballot: President (party primari
- es)\; one of California's U.S. Senate seats\; all U.S. House seats\; all S
- tate Assembly seats and half of the State Senate\; local offices and measu
- res (see your sample ballot).\nPolls and vote centers close at 8 PM\; mail
-  ballots must be postmarked by today or dropped off by 8 PM.\nResults: htt
- ps://electionresults.sos.ca.gov\nCheck your registration: https://votersta
- tus.sos.ca.gov\nRegister: https://registertovote.ca.gov\nTrack your mail b
- allot: https://wheresmyballot.sos.ca.gov\nSacramento County vote centers\,
-  drop boxes and sample ballot: https://elections.saccounty.gov
+ leading candidates advance to November\, whatever their party. Parties als
+ o hold their presidential primaries.\n\nOn the ballot\n• President (part
+ y primaries)\n• One of California's U.S. Senate seats\n• All U.S. Hous
+ e seats\n• All State Assembly seats and half of the State Senate\n• Lo
+ cal offices and measures (see your sample ballot)\n\nPolls and vote center
+ s close at 8 PM. Mail ballots must be postmarked today or dropped off by 8
+  PM.\n\nResults: https://electionresults.sos.ca.gov\nVote centers\, drop b
+ oxes and sample ballot: https://elections.saccounty.gov\nTrack your ballot
+ : https://wheresmyballot.sos.ca.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-presidential-general-election-mail-ballots-go-out-20281009@ch
@@ -202,10 +183,9 @@ DTEND;VALUE=DATE:20281010
 SUMMARY:Presidential General Election: mail ballots go out
 TRANSP:TRANSPARENT
 DESCRIPTION:Every active registered California voter is mailed a ballot sta
- rting today\; official drop boxes open.\nCheck your registration: https://
- voterstatus.sos.ca.gov\nRegister: https://registertovote.ca.gov\nTrack you
- r mail ballot: https://wheresmyballot.sos.ca.gov\nSacramento County vote c
- enters\, drop boxes and sample ballot: https://elections.saccounty.gov
+ rting today\, and official drop boxes open.\n\nTrack your ballot: https://
+ wheresmyballot.sos.ca.gov\nVote centers\, drop boxes and sample ballot: ht
+ tps://elections.saccounty.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-presidential-general-election-registration-deadline-20281023@
@@ -215,12 +195,10 @@ DTSTART;VALUE=DATE:20281023
 DTEND;VALUE=DATE:20281024
 SUMMARY:Presidential General Election: registration deadline
 TRANSP:TRANSPARENT
-DESCRIPTION:Last day to register online or by mail. After today you can sti
- ll register and vote in person at a vote center (same-day registration).\n
- Check your registration: https://voterstatus.sos.ca.gov\nRegister: https:/
- /registertovote.ca.gov\nTrack your mail ballot: https://wheresmyballot.sos
- .ca.gov\nSacramento County vote centers\, drop boxes and sample ballot: ht
- tps://elections.saccounty.gov
+DESCRIPTION:Last day to register online or by mail.\n\nAfter today you can 
+ still register and vote in person at any vote center (same-day registratio
+ n).\n\nCheck your registration: https://voterstatus.sos.ca.gov\nRegister t
+ o vote: https://registertovote.ca.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-presidential-general-election-early-vote-centers-open-2028102
@@ -230,12 +208,10 @@ DTSTART;VALUE=DATE:20281028
 DTEND;VALUE=DATE:20281029
 SUMMARY:Presidential General Election: early vote centers open
 TRANSP:TRANSPARENT
-DESCRIPTION:Sacramento County's 11-day vote centers open today\; all vote c
- enters open 3 days before Election Day. You can vote at any vote center in
-  the county.\nCheck your registration: https://voterstatus.sos.ca.gov\nReg
- ister: https://registertovote.ca.gov\nTrack your mail ballot: https://wher
- esmyballot.sos.ca.gov\nSacramento County vote centers\, drop boxes and sam
- ple ballot: https://elections.saccounty.gov
+DESCRIPTION:Sacramento County's 11-day vote centers open today\; every vote
+  center opens 3 days before Election Day.\n\nYou can vote at any vote cent
+ er in the county.\n\nVote centers\, drop boxes and sample ballot: https://
+ elections.saccounty.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-presidential-general-election-20281107@chess-ics
@@ -245,15 +221,14 @@ DTEND;VALUE=DATE:20281108
 SUMMARY:Presidential General Election
 TRANSP:TRANSPARENT
 DESCRIPTION:Federal\, state and local general election. Americans choose th
- e President.\nOn the ballot: President and Vice President\; one of Califor
- nia's U.S. Senate seats\; all U.S. House seats\; all State Assembly seats 
- and half of the State Senate\; local offices and measures (see your sample
-  ballot).\nPolls and vote centers close at 8 PM\; mail ballots must be pos
- tmarked by today or dropped off by 8 PM.\nResults: https://electionresults
- .sos.ca.gov\nCheck your registration: https://voterstatus.sos.ca.gov\nRegi
- ster: https://registertovote.ca.gov\nTrack your mail ballot: https://where
- smyballot.sos.ca.gov\nSacramento County vote centers\, drop boxes and samp
- le ballot: https://elections.saccounty.gov
+ e President.\n\nOn the ballot\n• President and Vice President\n• One o
+ f California's U.S. Senate seats\n• All U.S. House seats\n• All State 
+ Assembly seats and half of the State Senate\n• Local offices and measure
+ s (see your sample ballot)\n\nPolls and vote centers close at 8 PM. Mail b
+ allots must be postmarked today or dropped off by 8 PM.\n\nResults: https:
+ //electionresults.sos.ca.gov\nVote centers\, drop boxes and sample ballot:
+  https://elections.saccounty.gov\nTrack your ballot: https://wheresmyballo
+ t.sos.ca.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-presidential-inauguration-day-20290120@chess-ics
@@ -263,8 +238,9 @@ DTEND;VALUE=DATE:20290121
 SUMMARY:Presidential Inauguration Day
 TRANSP:TRANSPARENT
 DESCRIPTION:The President-elect and Vice President-elect are sworn in at no
- on Eastern time\, beginning a four-year term.\nLearn more: https://en.wiki
- pedia.org/w/index.php?search=United+States+presidential+inauguration&go=Go
+ on Eastern time\, beginning a four-year term.\n\nLearn more: https://en.wi
+ kipedia.org/w/index.php?search=United+States+presidential+inauguration&go=
+ Go
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-california-statewide-primary-mail-ballots-go-out-20300506@che
@@ -275,10 +251,9 @@ DTEND;VALUE=DATE:20300507
 SUMMARY:California Statewide Primary: mail ballots go out
 TRANSP:TRANSPARENT
 DESCRIPTION:Every active registered California voter is mailed a ballot sta
- rting today\; official drop boxes open.\nCheck your registration: https://
- voterstatus.sos.ca.gov\nRegister: https://registertovote.ca.gov\nTrack you
- r mail ballot: https://wheresmyballot.sos.ca.gov\nSacramento County vote c
- enters\, drop boxes and sample ballot: https://elections.saccounty.gov
+ rting today\, and official drop boxes open.\n\nTrack your ballot: https://
+ wheresmyballot.sos.ca.gov\nVote centers\, drop boxes and sample ballot: ht
+ tps://elections.saccounty.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-california-statewide-primary-registration-deadline-20300520@c
@@ -288,12 +263,10 @@ DTSTART;VALUE=DATE:20300520
 DTEND;VALUE=DATE:20300521
 SUMMARY:California Statewide Primary: registration deadline
 TRANSP:TRANSPARENT
-DESCRIPTION:Last day to register online or by mail. After today you can sti
- ll register and vote in person at a vote center (same-day registration).\n
- Check your registration: https://voterstatus.sos.ca.gov\nRegister: https:/
- /registertovote.ca.gov\nTrack your mail ballot: https://wheresmyballot.sos
- .ca.gov\nSacramento County vote centers\, drop boxes and sample ballot: ht
- tps://elections.saccounty.gov
+DESCRIPTION:Last day to register online or by mail.\n\nAfter today you can 
+ still register and vote in person at any vote center (same-day registratio
+ n).\n\nCheck your registration: https://voterstatus.sos.ca.gov\nRegister t
+ o vote: https://registertovote.ca.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-california-statewide-primary-early-vote-centers-open-20300525
@@ -303,12 +276,10 @@ DTSTART;VALUE=DATE:20300525
 DTEND;VALUE=DATE:20300526
 SUMMARY:California Statewide Primary: early vote centers open
 TRANSP:TRANSPARENT
-DESCRIPTION:Sacramento County's 11-day vote centers open today\; all vote c
- enters open 3 days before Election Day. You can vote at any vote center in
-  the county.\nCheck your registration: https://voterstatus.sos.ca.gov\nReg
- ister: https://registertovote.ca.gov\nTrack your mail ballot: https://wher
- esmyballot.sos.ca.gov\nSacramento County vote centers\, drop boxes and sam
- ple ballot: https://elections.saccounty.gov
+DESCRIPTION:Sacramento County's 11-day vote centers open today\; every vote
+  center opens 3 days before Election Day.\n\nYou can vote at any vote cent
+ er in the county.\n\nVote centers\, drop boxes and sample ballot: https://
+ elections.saccounty.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-california-statewide-primary-20300604@chess-ics
@@ -318,16 +289,14 @@ DTEND;VALUE=DATE:20300605
 SUMMARY:California Statewide Primary
 TRANSP:TRANSPARENT
 DESCRIPTION:Top-two primary: for state and congressional offices\, the two 
- leading candidates advance to November regardless of party.\nOn the ballot
- : one of California's U.S. Senate seats\; Governor and the other statewide
-  offices\; all U.S. House seats\; all State Assembly seats and half of the
-  State Senate\; local offices and measures (see your sample ballot).\nPoll
- s and vote centers close at 8 PM\; mail ballots must be postmarked by toda
- y or dropped off by 8 PM.\nResults: https://electionresults.sos.ca.gov\nCh
- eck your registration: https://voterstatus.sos.ca.gov\nRegister: https://r
- egistertovote.ca.gov\nTrack your mail ballot: https://wheresmyballot.sos.c
- a.gov\nSacramento County vote centers\, drop boxes and sample ballot: http
- s://elections.saccounty.gov
+ leading candidates advance to November\, whatever their party.\n\nOn the b
+ allot\n• One of California's U.S. Senate seats\n• Governor and the oth
+ er statewide offices\n• All U.S. House seats\n• All State Assembly sea
+ ts and half of the State Senate\n• Local offices and measures (see your 
+ sample ballot)\n\nPolls and vote centers close at 8 PM. Mail ballots must 
+ be postmarked today or dropped off by 8 PM.\n\nResults: https://electionre
+ sults.sos.ca.gov\nVote centers\, drop boxes and sample ballot: https://ele
+ ctions.saccounty.gov\nTrack your ballot: https://wheresmyballot.sos.ca.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-midterm-general-election-mail-ballots-go-out-20301007@chess-i
@@ -338,10 +307,9 @@ DTEND;VALUE=DATE:20301008
 SUMMARY:Midterm General Election: mail ballots go out
 TRANSP:TRANSPARENT
 DESCRIPTION:Every active registered California voter is mailed a ballot sta
- rting today\; official drop boxes open.\nCheck your registration: https://
- voterstatus.sos.ca.gov\nRegister: https://registertovote.ca.gov\nTrack you
- r mail ballot: https://wheresmyballot.sos.ca.gov\nSacramento County vote c
- enters\, drop boxes and sample ballot: https://elections.saccounty.gov
+ rting today\, and official drop boxes open.\n\nTrack your ballot: https://
+ wheresmyballot.sos.ca.gov\nVote centers\, drop boxes and sample ballot: ht
+ tps://elections.saccounty.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-midterm-general-election-registration-deadline-20301021@chess
@@ -351,12 +319,10 @@ DTSTART;VALUE=DATE:20301021
 DTEND;VALUE=DATE:20301022
 SUMMARY:Midterm General Election: registration deadline
 TRANSP:TRANSPARENT
-DESCRIPTION:Last day to register online or by mail. After today you can sti
- ll register and vote in person at a vote center (same-day registration).\n
- Check your registration: https://voterstatus.sos.ca.gov\nRegister: https:/
- /registertovote.ca.gov\nTrack your mail ballot: https://wheresmyballot.sos
- .ca.gov\nSacramento County vote centers\, drop boxes and sample ballot: ht
- tps://elections.saccounty.gov
+DESCRIPTION:Last day to register online or by mail.\n\nAfter today you can 
+ still register and vote in person at any vote center (same-day registratio
+ n).\n\nCheck your registration: https://voterstatus.sos.ca.gov\nRegister t
+ o vote: https://registertovote.ca.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-midterm-general-election-early-vote-centers-open-20301026@che
@@ -366,12 +332,10 @@ DTSTART;VALUE=DATE:20301026
 DTEND;VALUE=DATE:20301027
 SUMMARY:Midterm General Election: early vote centers open
 TRANSP:TRANSPARENT
-DESCRIPTION:Sacramento County's 11-day vote centers open today\; all vote c
- enters open 3 days before Election Day. You can vote at any vote center in
-  the county.\nCheck your registration: https://voterstatus.sos.ca.gov\nReg
- ister: https://registertovote.ca.gov\nTrack your mail ballot: https://wher
- esmyballot.sos.ca.gov\nSacramento County vote centers\, drop boxes and sam
- ple ballot: https://elections.saccounty.gov
+DESCRIPTION:Sacramento County's 11-day vote centers open today\; every vote
+  center opens 3 days before Election Day.\n\nYou can vote at any vote cent
+ er in the county.\n\nVote centers\, drop boxes and sample ballot: https://
+ elections.saccounty.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:elections-midterm-general-election-20301105@chess-ics
@@ -381,14 +345,13 @@ DTEND;VALUE=DATE:20301106
 SUMMARY:Midterm General Election
 TRANSP:TRANSPARENT
 DESCRIPTION:Federal\, state and local general election. Midterm: halfway th
- rough the President's term.\nOn the ballot: one of California's U.S. Senat
- e seats\; Governor and the other statewide offices\; all U.S. House seats\
- ; all State Assembly seats and half of the State Senate\; local offices an
- d measures (see your sample ballot).\nPolls and vote centers close at 8 PM
- \; mail ballots must be postmarked by today or dropped off by 8 PM.\nResul
- ts: https://electionresults.sos.ca.gov\nCheck your registration: https://v
- oterstatus.sos.ca.gov\nRegister: https://registertovote.ca.gov\nTrack your
-  mail ballot: https://wheresmyballot.sos.ca.gov\nSacramento County vote ce
- nters\, drop boxes and sample ballot: https://elections.saccounty.gov
+ rough the President's term.\n\nOn the ballot\n• One of California's U.S.
+  Senate seats\n• Governor and the other statewide offices\n• All U.S. 
+ House seats\n• All State Assembly seats and half of the State Senate\n
+ • Local offices and measures (see your sample ballot)\n\nPolls and vote 
+ centers close at 8 PM. Mail ballots must be postmarked today or dropped of
+ f by 8 PM.\n\nResults: https://electionresults.sos.ca.gov\nVote centers\, 
+ drop boxes and sample ballot: https://elections.saccounty.gov\nTrack your 
+ ballot: https://wheresmyballot.sos.ca.gov
 END:VEVENT
 END:VCALENDAR
