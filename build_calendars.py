@@ -642,10 +642,10 @@ def persian_days(year):
     while last_wed.weekday() != 2:
         last_wed -= DAY
     return [
-        ev(last_wed - DAY, "Chaharshanbe Suri", "Fire festival, celebrated this evening."),
+        ev(last_wed - DAY, "Chaharshanbe Suri", "Celebrated this evening, the eve of the last Wednesday before Nowruz."),
         ev(nr, "Nowruz (Persian New Year)"),
         ev(nr + dt.timedelta(days=12), "Sizdah Bedar", "13th day of the new year, spent outdoors."),
-        ev(D(*persian.to_gregorian(year - 621, 9, 30)), "Shab-e Yalda", "Longest night of the year, celebrated this evening."),
+        ev(D(*persian.to_gregorian(year - 621, 9, 30)), "Shab-e Yalda", "Celebrated this evening, the longest night of the year."),
     ]
 
 
@@ -748,15 +748,32 @@ def slug(text):
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
 
 
+# Notes layout (same rules in every calendar): why it matters, then how it's marked, then any
+# timing note, then the link. One blank line between sections; nothing that repeats the title or date.
+SENTENCE_END = re.compile(r"(?<!\bSt)(?<!\bMt)(?<!\bDr)(?<!\bMr)(?<!\bMs)(?<!\bJr)(?<!\bSr)(?<!\bvs)"
+                          r"(?<!\.[A-Z])(?<!\s[A-Z])[.!?]\s+(?=[A-Z\"\u201c])")
+
+
+def notes(*sections):
+    """Join sections with one blank line between them, skipping empty ones."""
+    return "\n\n".join(x.strip() for x in sections if x and x.strip())
+
+
+def split_first_sentence(text):
+    m = SENTENCE_END.search(text or "")
+    if not m:
+        return text or "", ""
+    return text[:m.start() + 1].strip(), text[m.end():].strip()
+
+
 def describe(e):
-    """About the day + any date note + a link to learn more."""
+    """Why the day matters / how it's marked / timing / link to learn more."""
     name = e["name"]
     base = name.split(" (")[0] if name not in ABOUT else name
-    parts = [ABOUT.get(name) or ABOUT.get(base) or "", e["note"]]
+    why, how = split_first_sentence(ABOUT.get(name) or ABOUT.get(base) or "")
     term = WIKI.get(name) or WIKI.get(base) or re.sub(r"\s*\(.*?\)", "", name)
-    parts.append("Learn more: https://en.wikipedia.org/w/index.php?" +
-                 urllib.parse.urlencode({"search": term, "go": "Go"}))
-    return "\n".join(p for p in parts if p)
+    link = "Learn more: https://en.wikipedia.org/w/index.php?" + urllib.parse.urlencode({"search": term, "go": "Go"})
+    return notes(why, how, ("Timing: " + e["note"]) if e["note"] else "", link)
 
 
 def build_ics(key, events):
