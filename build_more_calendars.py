@@ -7,7 +7,8 @@ More calendars for Clarity  ->  calendars/*.ics
   calendars/movies.ics        the most popular upcoming movies in US theaters      (needs TMDB key)
   calendars/tv.ics            premieres of the most popular TV shows               (needs TMDB key)
   calendars/games.ics         the most anticipated video game releases             (needs Twitch/IGDB keys)
-  calendars/local-events.ics  the top concerts, comedy and shows around Sacramento  (needs Ticketmaster key)
+  calendars/local-events.ics  the top concerts, comedy and shows around Sacramento  (needs SeatGeek and/or
+                              Ticketmaster key)
 
 Keys are read from GitHub secrets (never written in this file). A calendar whose key isn't set
 yet is simply left empty. Uses only Python's built-in tools.
@@ -40,6 +41,8 @@ CALENDARS = {
 }
 
 # Local events: centre point and radius (downtown Sacramento, 25 miles).
+# Events come from SeatGeek (SEATGEEK_CLIENT_ID secret) and, if you add it later, Ticketmaster
+# (TICKETMASTER_API_KEY secret). Either one is enough; with both, duplicates are merged.
 LOCAL_LATLONG = "38.5816,-121.4944"
 LOCAL_RADIUS_MILES = 25
 LOCAL_DAYS_AHEAD = 90
@@ -74,6 +77,7 @@ TMDB_BASE = os.environ.get("TMDB_BASE", "https://api.themoviedb.org/3")
 TWITCH_TOKEN_URL = os.environ.get("TWITCH_TOKEN_URL", "https://id.twitch.tv/oauth2/token")
 IGDB_BASE = os.environ.get("IGDB_BASE", "https://api.igdb.com/v4")
 TICKETMASTER_BASE = os.environ.get("TICKETMASTER_BASE", "https://app.ticketmaster.com/discovery/v2")
+SEATGEEK_BASE = os.environ.get("SEATGEEK_BASE", "https://api.seatgeek.com/2")
 CIVIC_BASE = os.environ.get("CIVIC_BASE", "https://www.googleapis.com/civicinfo/v2")
 
 TITLES = {
@@ -612,20 +616,52 @@ def build_games(today):
 
 
 # --------------------------------------------------------------- 4. local events
+# Two possible sources. Either one is enough; with both, shows listed on both appear once.
+#   SeatGeek      free key from any SeatGeek account (personal email is fine)  -> SEATGEEK_CLIENT_ID
+#   Ticketmaster  optional, add later if you get a key                          -> TICKETMASTER_API_KEY
 
 BIG_VENUES = {"golden 1 center": 3, "memorial auditorium": 2, "safe credit union": 2, "sutter health park": 2,
               "cal expo": 1, "crest theatre": 1, "channel 24": 1, "ace of spades": 1, "punch line": 1,
               "harris center": 1, "mondavi center": 1, "hard rock live": 2}
 JUNK = re.compile(r"parking|suite|upgrade|vip package|add-on|addon|voucher|gift card|locker|shuttle|camping|"
                   r"merchandise|fast lane|premium seat", re.I)
-SEGMENT_ICON = {"Music": "\U0001f3b5 ", "Arts & Theatre": "\U0001f3ad ", "Family": "\U0001f3aa ",
-                "Sports": "\U0001f3df ", "Film": "\U0001f3ac "}
+ICONS = {"music": "\U0001f3b5 ", "comedy": "\U0001f3a4 ", "theater": "\U0001f3ad ", "family": "\U0001f3aa ",
+         "sports": "\U0001f3df ", "film": "\U0001f3ac ", "other": "\U0001f39f "}
+SHOW_HOURS = {"theater": 2.0, "comedy": 2.0}  # everything else is blocked as 3 hours
+SAME_SHOW = dt.timedelta(minutes=15)
+
+TM_GROUP = {"Music": "music", "Arts & Theatre": "theater", "Family": "family", "Sports": "sports", "Film": "film"}
+SG_KIND = {"concert": ("music", "Concert"), "music_festival": ("music", "Music festival"),
+           "classical": ("music", "Classical music"), "classical_orchestral_instrumental": ("music", "Classical music"),
+           "classical_opera": ("theater", "Opera"), "opera": ("theater", "Opera"), "comedy": ("comedy", "Comedy"),
+           "theater": ("theater", "Theater"), "broadway_tickets_national": ("theater", "Broadway show"),
+           "musical": ("theater", "Musical"), "dance_performance_tour": ("theater", "Dance"),
+           "family": ("family", "Family show"), "circus": ("family", "Circus"), "film": ("film", "Film"),
+           "literary": ("other", "Talk")}
+SG_SPORTS = re.compile(r"(?:^|_)(?:sports|nba|nfl|mlb|nhl|mls|wnba|nwsl|ncaa|minor_league|baseball|basketball|"
+                       r"football|hockey|soccer|wrestling|boxing|mma|ufc|motorsports?|racing|rodeo|monster_truck|"
+                       r"tennis|golf|volleyball|lacrosse)(?:_|$)", re.I)
 
 
-def build_local_events(today):
+def norm(text):
+    t = re.sub(r"[^a-z0-9]+", " ", (text or "").lower()).strip()
+    return re.sub(r"^the ", "", t)
+
+
+def venue_bonus(name):
+    return max([v for k, v in BIG_VENUES.items() if k in (name or "").lower()] or [0])
+
+
+def show(name, day, timed, score, group, kind, venue, address, lineup, url, source,
+         status="", act="", price_lo=None, price_hi=None):
+    return {"name": name, "day": day, "timed": timed, "score": score, "group": group, "kind": kind,
+            "venue": venue, "venue_n": norm(venue), "address": address, "lineup": lineup, "status": status,
+            "act": norm(act or name), "price_lo": price_lo, "price_hi": price_hi,
+            "links": [(source, url)] if url else [], "sources": [source], "also": []}
+
+
+def from_ticketmaster(now, endt):
     key = secret("TICKETMASTER_API_KEY")
-    now = dt.datetime.now(UTC).replace(microsecond=0)
-    endt = now + dt.timedelta(days=LOCAL_DAYS_AHEAD)
     events = []
     for page in range(5):  # Ticketmaster returns at most 1,000 results per search
         params = {"apikey": key, "latlong": LOCAL_LATLONG, "radius": LOCAL_RADIUS_MILES, "unit": "miles",
@@ -637,7 +673,7 @@ def build_local_events(today):
             break
         time.sleep(0.3)
 
-    by_day = {}
+    items = []
     for e in events:
         name = (e.get("name") or "").strip()
         dates = e.get("dates") or {}
@@ -647,70 +683,196 @@ def build_local_events(today):
         genre = (cls.get("genre") or {}).get("name", "")
         if not name or JUNK.search(name) or status in ("cancelled", "canceled"):
             continue
-        if segment == "Sports" and not INCLUDE_SPORTS_GAMES_IN_LOCAL_EVENTS:
-            continue
         start = dates.get("start") or {}
         try:
             local_day = D.fromisoformat(start.get("localDate", ""))
         except ValueError:
             continue
-        venue = ((e.get("_embedded") or {}).get("venues") or [{}])[0]
-        venue_name = venue.get("name", "")
-        attractions = (e.get("_embedded") or {}).get("attractions") or []
-        upcoming = max([(a.get("upcomingEvents") or {}).get("_total", 0) or 0 for a in attractions] or [0])
-        bonus = max([v for k, v in BIG_VENUES.items() if k in venue_name.lower()] or [0])
-        score = 2 * math.log10(1 + upcoming) + bonus
         timed = None
         if start.get("dateTime") and not start.get("timeTBA") and not start.get("noSpecificTime"):
             try:
                 timed = dt.datetime.strptime(start["dateTime"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=UTC)
             except ValueError:
                 timed = None
-        key_name = (attractions[0].get("name") if attractions else name).lower()
-        item = {"name": name, "day": local_day, "timed": timed, "score": score, "segment": segment, "genre": genre,
-                "venue": venue_name, "address": ", ".join(x for x in [(venue.get("address") or {}).get("line1", ""),
-                                                                      (venue.get("city") or {}).get("name", "")] if x),
-                "lineup": [a.get("name") for a in attractions if a.get("name")], "price": (e.get("priceRanges") or [{}])[0],
-                "url": e.get("url", ""), "status": status, "key": key_name, "also": []}
-        bucket = by_day.setdefault(local_day, {})
-        same = bucket.get(key_name)
-        if same:  # several shows by the same act on one day: keep one entry, list the other times
-            first, other = (same, item) if (same["timed"] or now) <= (item["timed"] or now) else (item, same)
-            if other["timed"]:
-                first["also"].append(other["timed"])
-            first["also"] += other["also"]
-            bucket[key_name] = first
+        venue = ((e.get("_embedded") or {}).get("venues") or [{}])[0]
+        venue_name = venue.get("name", "")
+        attractions = (e.get("_embedded") or {}).get("attractions") or []
+        upcoming = max([(a.get("upcomingEvents") or {}).get("_total", 0) or 0 for a in attractions] or [0])
+        group = "comedy" if genre == "Comedy" else TM_GROUP.get(segment, "other")
+        kind = genre if genre and genre not in ("Undefined", "Other") else segment
+        price = (e.get("priceRanges") or [{}])[0]
+        address = ", ".join(x for x in [(venue.get("address") or {}).get("line1", ""),
+                                        (venue.get("city") or {}).get("name", "")] if x)
+        items.append(show(name, local_day, timed, 2 * math.log10(1 + upcoming) + venue_bonus(venue_name), group, kind,
+                          venue_name, address, [a.get("name") for a in attractions if a.get("name")],
+                          e.get("url", ""), "Ticketmaster", status=status,
+                          act=attractions[0].get("name") if attractions else name,
+                          price_lo=price.get("min"), price_hi=price.get("max") or price.get("min")))
+    return items
+
+
+def seatgeek_kind(e):
+    typ = (e.get("type") or "").lower()
+    taxes = [str(t.get("name") or "").lower() for t in e.get("taxonomies") or []]
+    if SG_SPORTS.search(typ) or any(SG_SPORTS.search(t) for t in taxes):
+        return "sports", "Sports"
+    for t in [typ] + taxes:
+        if t in SG_KIND:
+            return SG_KIND[t]
+    if "comedy" in typ:
+        return "comedy", "Comedy"
+    return "other", typ.replace("_", " ").capitalize()
+
+
+def from_seatgeek(now, endt):
+    lat, lon = [x.strip() for x in LOCAL_LATLONG.split(",")]
+    per_page, events = 100, []
+    for page in range(1, 31):  # up to 3,000 events
+        params = {"client_id": secret("SEATGEEK_CLIENT_ID"), "lat": lat, "lon": lon,
+                  "range": "%dmi" % LOCAL_RADIUS_MILES, "datetime_utc.gte": now.strftime("%Y-%m-%dT%H:%M:%S"),
+                  "datetime_utc.lte": endt.strftime("%Y-%m-%dT%H:%M:%S"), "sort": "datetime_utc.asc",
+                  "per_page": per_page, "page": page}
+        if secret("SEATGEEK_CLIENT_SECRET"):
+            params["client_secret"] = secret("SEATGEEK_CLIENT_SECRET")
+        data = fetch_json("%s/events?%s" % (SEATGEEK_BASE, urllib.parse.urlencode(params))) or {}
+        batch = data.get("events") or []
+        events += batch
+        if not batch or page * per_page >= ((data.get("meta") or {}).get("total") or 0):
+            break
+        time.sleep(0.5)
+
+    items = []
+    for e in events:
+        name = (e.get("title") or e.get("short_title") or "").strip()
+        status = (e.get("status") or "").lower()
+        if not name or JUNK.search(name) or status in ("cancelled", "canceled") or e.get("date_tbd"):
+            continue
+        group, kind = seatgeek_kind(e)
+        try:
+            local_day = D.fromisoformat((e.get("datetime_local") or "")[:10])
+        except ValueError:
+            continue
+        timed = None
+        if e.get("datetime_utc") and not e.get("time_tbd") and not e.get("datetime_tbd"):
+            try:
+                timed = dt.datetime.strptime(e["datetime_utc"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=UTC)
+            except ValueError:
+                timed = None
+        venue = e.get("venue") or {}
+        performers = e.get("performers") or []
+        lead = next((p for p in performers if p.get("primary")), performers[0] if performers else {})
+        if group == "music" and kind == "Concert":
+            genres = lead.get("genres") or []
+            g = next((x.get("name") for x in genres if x.get("primary")), genres[0].get("name") if genres else "")
+            if g:
+                kind = "%s concert" % g
+        try:
+            popularity = max([float(e.get("score") or 0)] + [0.8 * float(p.get("score") or 0) for p in performers])
+        except (TypeError, ValueError):
+            popularity = 0.0
+        lowest = (e.get("stats") or {}).get("lowest_price")
+        address = ", ".join(x for x in [venue.get("address") or "", venue.get("city") or ""] if x)
+        items.append(show(name, local_day, timed, 10 * popularity + venue_bonus(venue.get("name", "")), group, kind,
+                          venue.get("name", ""), address, [p.get("name") for p in performers if p.get("name")],
+                          e.get("url", ""), "SeatGeek", status=status, act=lead.get("name") or name,
+                          price_lo=lowest))
+    return items
+
+
+def same_show(a, b):
+    if a["act"] and a["act"] == b["act"]:
+        return True
+    near = a["timed"] and b["timed"] and abs(a["timed"] - b["timed"]) <= SAME_SHOW
+    return bool(near and a["venue_n"] and b["venue_n"] and (a["venue_n"] in b["venue_n"] or b["venue_n"] in a["venue_n"]))
+
+
+def combine(a, b):
+    """One entry for the same act on the same day: the earliest show, with the other times as 'Also at'."""
+    later = dt.datetime.max.replace(tzinfo=UTC)
+    first, second = sorted([a, b], key=lambda x: x["timed"] or later)
+    out = dict(first)
+    out["score"] = max(a["score"], b["score"])
+    out["sources"] = first["sources"] + [s for s in second["sources"] if s not in first["sources"]]
+    out["links"] = first["links"] + [l for l in second["links"] if l[0] not in [x[0] for x in first["links"]]]
+    for field in ("address", "kind"):
+        out[field] = first[field] or second[field]
+    if len(second["lineup"]) > len(first["lineup"]):
+        out["lineup"] = second["lineup"]
+    ranged = [x for x in (first, second) if x["price_hi"]]
+    if ranged:
+        out["price_lo"], out["price_hi"] = ranged[0]["price_lo"], ranged[0]["price_hi"]
+    else:
+        out["price_lo"] = min([x["price_lo"] for x in (first, second) if x["price_lo"]] or [None])
+    if second["status"] in ("postponed", "rescheduled"):
+        out["status"] = second["status"]
+    also = []
+    for t in sorted(t for t in first["also"] + [second["timed"]] + second["also"] if t):
+        if out["timed"] and abs(t - out["timed"]) <= SAME_SHOW or any(abs(t - x) <= SAME_SHOW for x in also):
+            continue
+        also.append(t)
+    out["also"] = also
+    return out
+
+
+def build_local_events(today):
+    now = dt.datetime.now(UTC).replace(microsecond=0)
+    endt = now + dt.timedelta(days=LOCAL_DAYS_AHEAD)
+    items, worked, problems = [], [], []
+    for source, collect, needs in (("SeatGeek", from_seatgeek, "SEATGEEK_CLIENT_ID"),
+                                   ("Ticketmaster", from_ticketmaster, "TICKETMASTER_API_KEY")):
+        if not secret(needs):
+            continue
+        try:
+            items += collect(now, endt)
+            worked.append(source)
+        except FetchError as e:
+            problems.append("%s: %s" % (source, e))
+    if not worked:
+        raise FetchError("; ".join(problems) or "no source")
+    for p in problems:
+        print("local-events  problem with %s (used %s only)" % (p, " and ".join(worked)))
+
+    by_day = {}
+    for it in items:
+        if it["group"] == "sports" and not INCLUDE_SPORTS_GAMES_IN_LOCAL_EVENTS:
+            continue
+        bucket = by_day.setdefault(it["day"], [])
+        for i, other in enumerate(bucket):
+            if same_show(other, it):
+                bucket[i] = combine(other, it)
+                break
         else:
-            bucket[key_name] = item
+            bucket.append(it)
 
     out = []
     for day, bucket in sorted(by_day.items()):
-        for it in sorted(bucket.values(), key=lambda x: -x["score"])[:TOP_EVENTS_PER_DAY]:
-            kind = it["genre"] if it["genre"] and it["genre"] not in ("Undefined", "Other") else it["segment"]
+        for it in sorted(bucket, key=lambda x: -x["score"])[:TOP_EVENTS_PER_DAY]:
             notes = []
             where = it["venue"] + (" (%s)" % it["address"] if it["address"] else "")
-            notes.append(("%s at %s" % (kind, where)) if kind else where)
+            notes.append(("%s at %s" % (it["kind"], where)) if it["kind"] else where)
             if len(it["lineup"]) > 1:
                 notes.append("Lineup: " + ", ".join(it["lineup"][:6]))
-            p = it["price"]
-            if p.get("min"):
-                lo, hi = p["min"], p.get("max") or p["min"]
-                notes.append("Tickets: $%d%s" % (lo, "" if hi == lo else "\u2013$%d" % hi))
+            lo, hi = it["price_lo"], it["price_hi"]
+            if lo and hi:
+                notes.append("Tickets: $%d%s" % (lo, "" if hi == lo else "–$%d" % hi))
+            elif lo:
+                notes.append("Tickets from $%d" % lo)
             if it["also"]:
-                notes.append("Also at " + ", ".join(t.astimezone(PACIFIC).strftime("%I:%M %p").lstrip("0") for t in sorted(it["also"])))
+                notes.append("Also at " + ", ".join(t.astimezone(PACIFIC).strftime("%I:%M %p").lstrip("0") for t in it["also"]))
             if it["status"] in ("postponed", "rescheduled"):
                 notes.append("Status: " + it["status"])
-            if it["url"]:
-                notes.append("Tickets & details: " + it["url"])
-            notes.append("Event data from Ticketmaster.")
-            icon = "\U0001f3a4 " if it["genre"] == "Comedy" else SEGMENT_ICON.get(it["segment"], "\U0001f39f ")
-            title = icon + it["name"]
+            if len(it["links"]) == 1:
+                notes.append("Tickets & details: " + it["links"][0][1])
+            for source, link in (it["links"] if len(it["links"]) > 1 else []):
+                notes.append("Tickets on %s: %s" % (source, link))
+            notes.append("Event data from %s." % " and ".join(it["sources"]))
+            title = ICONS.get(it["group"], ICONS["other"]) + it["name"]
+            url = it["links"][0][1] if it["links"] else ""
             if it["timed"]:
-                hours = 2.0 if it["segment"] == "Arts & Theatre" else 3.0
-                out.append(ev(it["timed"], title, "\n".join(notes), end=it["timed"] + dt.timedelta(hours=hours),
-                              url=it["url"], location=it["venue"]))
+                end = it["timed"] + dt.timedelta(hours=SHOW_HOURS.get(it["group"], 3.0))
+                out.append(ev(it["timed"], title, "\n".join(notes), end=end, url=url, location=it["venue"]))
             else:
-                out.append(ev(day, title, "\n".join(notes), url=it["url"], location=it["venue"]))
+                out.append(ev(day, title, "\n".join(notes), url=url, location=it["venue"]))
     return out
 
 
@@ -779,10 +941,17 @@ def write(key, events, note=""):
 
 NEEDS = {
     "movies": ["TMDB_API_KEY"], "tv": ["TMDB_API_KEY"],
-    "games": ["TWITCH_CLIENT_ID", "TWITCH_CLIENT_SECRET"], "local-events": ["TICKETMASTER_API_KEY"],
+    "games": ["TWITCH_CLIENT_ID", "TWITCH_CLIENT_SECRET"],
 }
+NEEDS_ONE_OF = {"local-events": ["SEATGEEK_CLIENT_ID", "TICKETMASTER_API_KEY"]}
 BUILDERS = {"sports": build_sports, "elections": build_elections, "movies": build_movies,
             "tv": build_tv, "games": build_games, "local-events": build_local_events}
+
+
+def keep_or_placeholder(key, note):
+    """Keep yesterday's calendar; only on the very first run write an empty one so the link works."""
+    if not os.path.exists(os.path.join(OUT_DIR, key + ".ics")):
+        write(key, [], note)
 
 
 def main():
@@ -791,20 +960,26 @@ def main():
     for key, on in CALENDARS.items():
         if not on:
             continue
-        missing = [n for n in NEEDS.get(key, []) if not secret(n)]
+        missing = " and ".join(n for n in NEEDS.get(key, []) if not secret(n))
+        one_of = NEEDS_ONE_OF.get(key, [])
+        if one_of and not any(secret(n) for n in one_of):
+            missing = " or ".join(one_of)
         if missing:
-            print("%-13s waiting for the %s secret (left empty)" % (key, " and ".join(missing)))
-            if not os.path.exists(os.path.join(OUT_DIR, key + ".ics")):
-                write(key, [], "Add the %s secret on GitHub to turn this calendar on." % " and ".join(missing))
+            print("%-13s waiting for the %s secret (left empty)" % (key, missing))
+            path = os.path.join(OUT_DIR, key + ".ics")
+            if not os.path.exists(path) or "BEGIN:VEVENT" not in open(path, encoding="utf-8").read():
+                write(key, [], "Add the %s secret on GitHub to turn this calendar on." % missing)
             continue
         try:
             result = BUILDERS[key](today)
         except FetchError as e:
             print("%-13s problem: %s (kept the previous calendar)" % (key, e))
+            keep_or_placeholder(key, "Couldn't reach the data source yet (%s). It will try again on the next run." % e)
             continue
         events, problems = result if isinstance(result, tuple) else (result, 0)
         if not events:
             print("%-13s found nothing this time (kept the previous calendar)" % key)
+            keep_or_placeholder(key, "Nothing found yet. It will try again on the next run.")
             continue
         write(key, events)
         upcoming = [e for e in sorted(events, key=lambda e: str(e["start"]))
