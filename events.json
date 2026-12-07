@@ -1673,25 +1673,26 @@
      "title": "GM",
      "rating": 2782,
      "score": 6,
-     "played": 10,
+     "played": 11,
      "rank": 1
     },
     {
      "name": "Gukesh D",
      "title": "GM",
      "rating": 2710,
-     "score": 4,
-     "played": 10,
+     "score": 5,
+     "played": 11,
      "rank": 2
     }
    ],
    "player_count": 2,
    "any_played": true,
-   "as_of": "2026-12-07T00:14:28+00:00",
-   "checked_at": "2026-12-07T08:25:30+00:00"
+   "as_of": "2026-12-07T22:53:28+00:00",
+   "checked_at": "2026-12-07T22:53:28+00:00"
   }
  ],
  "announcements": {
+  "_checked_at": "2026-12-07T22:53:28+00:00",
   "wcc-2026": {
    "start": "2026-11-22",
    "end": "2026-12-12",
