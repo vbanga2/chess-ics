@@ -1672,27 +1672,26 @@
      "name": "Sindarov, Javokhir",
      "title": "GM",
      "rating": 2782,
-     "score": 5.5,
-     "played": 9,
+     "score": 6,
+     "played": 10,
      "rank": 1
     },
     {
      "name": "Gukesh D",
      "title": "GM",
      "rating": 2710,
-     "score": 3.5,
-     "played": 9,
+     "score": 4,
+     "played": 10,
      "rank": 2
     }
    ],
    "player_count": 2,
    "any_played": true,
-   "as_of": "2026-12-05T05:01:52+00:00",
-   "checked_at": "2026-12-06T17:53:16+00:00"
+   "as_of": "2026-12-07T00:14:28+00:00",
+   "checked_at": "2026-12-07T00:14:28+00:00"
   }
  ],
  "announcements": {
-  "_checked_at": "2026-12-06T17:53:16+00:00",
   "wcc-2026": {
    "start": "2026-11-22",
    "end": "2026-12-12",
