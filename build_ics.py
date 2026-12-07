@@ -362,6 +362,28 @@ def collect_from_lichess(today):
 
 
 # --------------------------------------------------------------- notes text
+# Notes layout (same rules in every calendar):
+#   1. the most useful fact first (here: the score), 2. short details, 3. background,
+#   4. links, each on its own labelled line, 5. source.  One blank line between sections.
+#   Never repeat the title, date, time or place (the calendar already shows them),
+#   and never show the same link twice.
+
+def notes(*sections):
+    """Join sections (a string or a list of lines) with one blank line between them."""
+    out = []
+    for sec in sections:
+        lines = [sec] if isinstance(sec, str) else list(sec or [])
+        text = "\n".join(l.rstrip() for l in lines if l is not None).strip("\n")
+        if text.strip():
+            out.append(text)
+    return re.sub(r"\n{3,}", "\n\n", "\n\n".join(out))
+
+
+def split_links(lines):
+    """Separate 'Label: https://...' lines from the rest."""
+    links = [l for l in lines if "http://" in l or "https://" in l]
+    return [l for l in lines if l not in links], links
+
 
 def points(x):
     if x is None:
@@ -392,20 +414,20 @@ def section_standings(sec, limit):
         a, b = players
         if sec.get("any_played"):
             games = max(a["played"], b["played"])
-            lines.append("Score after %d game%s:" % (games, "" if games == 1 else "s"))
+            lines.append("Score after %d game%s" % (games, "" if games == 1 else "s"))
             lines.append("%s%s %s – %s %s%s" % (
                 player_name(a), elo(a), points(a["score"]), points(b["score"]), player_name(b), elo(b)))
         else:
-            lines.append("Match (Elo): %s%s vs %s%s" % (player_name(a), elo(a), player_name(b), elo(b)))
+            lines.append("Match: %s%s vs %s%s" % (player_name(a), elo(a), player_name(b), elo(b)))
         return lines
     if sec.get("any_played"):
-        lines.append("Standings – player (Elo): points/games")
+        lines.append("Standings (points / games played)")
         for i, p in enumerate(players[:limit], 1):
             lines.append("%d. %s%s: %s/%d" % (p["rank"] or i, player_name(p), elo(p), points(p["score"]), p["played"]))
     else:
-        lines.append("Top players by Elo:")
+        lines.append("Top players (Elo)")
         for p in players[:limit]:
-            lines.append("- %s%s" % (player_name(p), elo(p)))
+            lines.append("\u2022 %s%s" % (player_name(p), elo(p)))
     extra = (sec.get("player_count") or len(players)) - min(limit, len(players))
     if extra > 0:
         lines.append("…and %d more" % extra)
@@ -434,8 +456,7 @@ def standings_block(parts):
         newest = max(p.get("as_of") or "" for p in with_players)
         try:
             stamp = dt.datetime.fromisoformat(newest).astimezone(zone(MY_TIME_ZONE))
-            lines.append("")
-            lines.append("Score updated %s %d, %s" % (
+            lines.append("Updated %s %d, %s" % (
                 stamp.strftime("%b"), stamp.day, stamp.strftime("%I:%M %p %Z").lstrip("0")))
         except ValueError:
             pass
@@ -491,25 +512,13 @@ def build_entries(sections):
 
         about = ABOUT.get(wanted(c["group"]) or "", "")
         if True:  # the all-day entry for the whole event
-            lines = [about] if about else []
             names = [p["section"] for p in parts if p["section"]]
-            if names:
-                if lines:
-                    lines.append("")
-                lines.append("Sections: " + ", ".join(names))
-            if standings:
-                if lines:
-                    lines.append("")
-                lines += standings
-            if main["details"]:
-                lines.append("")
-                lines += main["details"]
-            links = [p for p in parts if p["url"]]
-            if links:
-                lines.append("")
-            for p in links:
-                label = ("Watch %s live" % p["section"]) if p["section"] else "Watch live"
-                lines.append("%s on Lichess: %s" % (label, p["url"]))
+            facts, site = split_links(main["details"] or [])
+            facts = (["Sections: " + ", ".join(names)] if names else []) + facts
+            watch = []
+            for p in parts:
+                if p["url"]:
+                    watch.append("%s: %s" % ("Watch the %s live" % p["section"] if p["section"] else "Watch live", p["url"]))
             banner = {
                 "uid": "chess-%s@chess-ics" % ev_id,
                 "all_day": True,
@@ -517,8 +526,7 @@ def build_entries(sections):
                 "end": c["end"],
                 "title": c["group"],
                 "location": location,
-                "url": main["url"],
-                "description": "\n".join(lines),
+                "description": notes(about, facts, standings, watch + site),
             }
 
         # Collect every round, by local calendar day of the event.
@@ -537,22 +545,18 @@ def build_entries(sections):
                 label = "%s, %s" % (p["section"], label)
             start = from_ms(rounds[0]["starts_at"])
             end = from_ms(rounds[-1]["starts_at"]) + dt.timedelta(hours=GAME_HOURS.get(p["pace"], 4))
-            lines = []
+            watch = []
             for r in rounds[:3]:
                 if r["url"]:
-                    lines.append("Watch %s live: %s" % (r["name"], r["url"]))
+                    say = "Watch live" if len(rounds) == 1 else "Watch %s live" % r["name"]
+                    watch.append("%s: %s" % (say, r["url"]))
+            if not watch and main["url"]:
+                watch.append("Watch live: " + main["url"])
             also = []
             for other in ranks[1:]:
                 q = parts[other]
                 names = [r["name"] for r in sorted(by_day[day][other], key=lambda r: r["starts_at"])]
                 also.append("%s %s" % (q["section"] or q["group"], round_label(names)))
-            if also:
-                lines.append("Also today: " + "; ".join(also))
-            if standings:
-                lines.append("")
-                lines += standings
-            if about:
-                lines += ["", about]
             entries.append({
                 "uid": "chess-%s-%s@chess-ics" % (ev_id, day.strftime("%Y%m%d")),
                 "all_day": False,
@@ -560,8 +564,7 @@ def build_entries(sections):
                 "end": end,
                 "title": "%s: %s" % (c["group"], label),
                 "location": location,
-                "url": rounds[0]["url"] or main["url"],
-                "description": "\n".join(lines),
+                "description": notes(standings, ["Also today: " + "; ".join(also)] if also else [], about, watch),
             })
         # One entry per day: the spanning entry only while there's no game schedule yet.
         if ALWAYS_SHOW_EVENT_BANNERS or not by_day:
@@ -780,17 +783,10 @@ def announcement_entries(announcements, clusters):
             for c in clusters)
         if covered:
             continue  # Lichess has it now, with the full schedule and scores
-        who = "FIDE" if a["source"] == "FIDE" else "Wikipedia (based on FIDE's announcement)"
         about = ABOUT.get(a["label"], "")
-        lines = ([about, ""] if about else []) + [
-            "Dates announced %s: %s %d – %s %d, %d." % (
-                "by FIDE" if a["source"] == "FIDE" else "via " + who,
-                start.strftime("%b"), start.day, end.strftime("%b"), end.day, end.year),
-            "The game-by-game schedule, score and Elos are added automatically once live "
-            "coverage is set up, usually a few days before the start.",
-        ]
-        if a.get("source_url"):
-            lines.append("Source: " + a["source_url"])
+        status = ("Dates announced by FIDE%s. The game-by-game schedule, live score and ratings appear here "
+                  "automatically a few days before the start." % ("" if a["source"] == "FIDE" else " (found on Wikipedia)"))
+        link = ["Announcement: " + a["source_url"]] if a.get("source_url") else []
         entries.append({
             "uid": "chess-announced-%s@chess-ics" % key,
             "all_day": True,
@@ -798,8 +794,7 @@ def announcement_entries(announcements, clusters):
             "end": a["end"],
             "title": "%s (announced)" % a["title"],
             "location": a.get("location") or "",
-            "url": a.get("source_url") or "",
-            "description": "\n".join(lines),
+            "description": notes(status, about, link),
         })
     return entries
 
@@ -894,8 +889,6 @@ def build_ics(entries, today):
             lines.append("LOCATION:" + ics_escape(e["location"]))
         if e.get("description"):
             lines.append("DESCRIPTION:" + ics_escape(e["description"]))
-        if e.get("url"):
-            lines.append("URL:" + e["url"])
         lines.append("END:VEVENT")
     lines.append("END:VCALENDAR")
     return "\r\n".join(ics_fold(l) for l in lines) + "\r\n"
