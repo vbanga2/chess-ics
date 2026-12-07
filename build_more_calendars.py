@@ -137,6 +137,44 @@ def nth_weekday(year, month, weekday, n):
     return first + dt.timedelta(days=(weekday - first.weekday()) % 7 + 7 * (n - 1))
 
 
+# Notes layout (same rules in every calendar):
+#   1. what it is / the most useful fact, 2. short details ("Label: value" lines, or one compact
+#   line of facts joined by " · "), 3. background, 4. links, each on its own labelled line,
+#   5. source.  One blank line between sections. Never repeat the title, date, time or place
+#   (the calendar shows those; the full address goes in the place field), never show a link twice.
+DOT = " \u00b7 "
+SENTENCE_END = re.compile(r"(?<!\bSt)(?<!\bMt)(?<!\bDr)(?<!\bMr)(?<!\bMs)(?<!\bJr)(?<!\bSr)(?<!\bvs)"
+                          r"(?<!\.[A-Z])(?<!\s[A-Z])[.!?]\s+(?=[A-Z\"\u201c])")
+
+
+def notes(*sections):
+    """Join sections (a string or a list of lines) with one blank line between them."""
+    out = []
+    for sec in sections:
+        lines = [sec] if isinstance(sec, str) else list(sec or [])
+        text = "\n".join(l.rstrip() for l in lines if l).strip()
+        if text:
+            out.append(text)
+    return "\n\n".join(out)
+
+
+def paragraphs(text):
+    """Split background text after its first sentence, so it reads as two short paragraphs."""
+    m = SENTENCE_END.search(text or "")
+    return [text or ""] if not m else [text[:m.start() + 1].strip(), text[m.end():].strip()]
+
+
+def names(items, limit, joiner=", "):
+    items = [x for x in items if x]
+    more = len(items) - limit
+    return joiner.join(items[:limit]) + (" + %d more" % more if more > 0 else "")
+
+
+def runtime(minutes):
+    h, m = divmod(int(minutes), 60)
+    return ("%d hr %d min" % (h, m) if m else "%d hr" % h) if h else "%d min" % m
+
+
 def ev(start, title, notes, days=1, end=None, url="", location=""):
     """All-day event when start is a date; timed event when start is a datetime (then give end)."""
     return {"start": start, "days": days, "end": end, "title": title, "notes": notes,
@@ -256,7 +294,7 @@ SPORTS_ABOUT = {
     "NFL Scouting Combine": "Top college prospects run drills like the 40-yard dash, lift, and interview with all 32 "
                             "NFL teams ahead of the draft.",
     "NFL Draft": "NFL teams pick college players over seven rounds, with the worst teams picking first. "
-                 "Round 1 is on the first night; rounds 2-3 the next day; rounds 4-7 on the last day.",
+                 "Round 1 is on the first night, rounds 2\u20133 the next day and rounds 4\u20137 on the last day.",
     "NBA Draft": "NBA teams pick new players over two rounds, on two nights. A lottery sets the order of the top picks.",
     "NBA Rising Stars": "Opening night of All-Star weekend, showcasing the league's best rookies and second-year players.",
     "NBA All-Star Saturday Night": "The Skills Challenge, Three-Point Contest and Slam Dunk Contest.",
@@ -333,11 +371,8 @@ def build_sports(today):
             s = info["start"]
 
             def add(start, name, days=1):
-                notes = [SPORTS_ABOUT[name]]
-                if place:
-                    notes.append("Where: " + place)
-                notes.append("Learn more: " + wiki_link(name.replace("Men's ", "NCAA ").replace("Women's ", "NCAA women's ")))
-                out.append(ev(start, name, "\n".join(notes), days=days, location=place))
+                link = "Learn more: " + wiki_link(name.replace("Men's ", "NCAA ").replace("Women's ", "NCAA women's "))
+                out.append(ev(start, name, notes(*paragraphs(SPORTS_ABOUT[name]), link), days=days, location=place))
             if key == "combine":
                 add(s, "NFL Scouting Combine", (info["end"] - s).days + 1)
             elif key == "nfl_draft":
@@ -361,10 +396,17 @@ def build_sports(today):
 
 # --------------------------------------------------------------- 2. elections
 
-ELECTION_LINKS = ("Check your registration: https://voterstatus.sos.ca.gov\n"
-                  "Register: https://registertovote.ca.gov\n"
-                  "Track your mail ballot: https://wheresmyballot.sos.ca.gov\n"
-                  "Sacramento County vote centers, drop boxes and sample ballot: https://elections.saccounty.gov")
+LINK = {
+    "status": "Check your registration: https://voterstatus.sos.ca.gov",
+    "register": "Register to vote: https://registertovote.ca.gov",
+    "track": "Track your ballot: https://wheresmyballot.sos.ca.gov",
+    "county": "Vote centers, drop boxes and sample ballot: https://elections.saccounty.gov",
+    "results": "Results: https://electionresults.sos.ca.gov",
+}
+
+
+def links(*keys):
+    return [LINK[k] for k in keys]
 
 
 def first_tuesday_after_first_monday(year, month):
@@ -383,7 +425,7 @@ def offices(year, primary):
     parts.append("all U.S. House seats")
     parts.append("all State Assembly seats and half of the State Senate")
     parts.append("local offices and measures (see your sample ballot)")
-    return "On the ballot: " + "; ".join(parts) + "."
+    return ["On the ballot"] + ["\u2022 " + p[0].upper() + p[1:] for p in parts]
 
 
 def build_elections(today):
@@ -393,9 +435,9 @@ def build_elections(today):
         if year % 2:
             if year - 1 >= today.year - 1 and (year - 1) % 4 == 0:
                 inaug = D(year, 1, 20)
-                out.append(ev(inaug, "Presidential Inauguration Day",
-                              "The President-elect and Vice President-elect are sworn in at noon Eastern time, "
-                              "beginning a four-year term.\nLearn more: " + wiki_link("United States presidential inauguration")))
+                out.append(ev(inaug, "Presidential Inauguration Day", notes(
+                    "The President-elect and Vice President-elect are sworn in at noon Eastern time, beginning a "
+                    "four-year term.", "Learn more: " + wiki_link("United States presidential inauguration"))))
             continue
         presidential = year % 4 == 0
         primary = first_tuesday_after_first_monday(year, 3 if presidential else 6)
@@ -404,25 +446,26 @@ def build_elections(today):
                 (primary, "California %s Primary" % ("Presidential" if presidential else "Statewide"), True),
                 (general, "%s General Election" % ("Presidential" if presidential else "Midterm"), False)):
             kind = ("Top-two primary: for state and congressional offices, the two leading candidates advance to "
-                    "November regardless of party." + (" Parties also hold their presidential primaries." if presidential else "")
+                    "November, whatever their party." + (" Parties also hold their presidential primaries." if presidential else "")
                     ) if is_primary else (
                     "Federal, state and local general election." +
                     (" Americans choose the President." if presidential else " Midterm: halfway through the President's term."))
-            notes = "\n".join([
-                kind, offices(year, is_primary),
-                "Polls and vote centers close at 8 PM; mail ballots must be postmarked by today or dropped off by 8 PM.",
-                "Results: https://electionresults.sos.ca.gov", ELECTION_LINKS])
             by_date[day] = name
             out += [
-                ev(day - 29 * DAY, "%s: mail ballots go out" % name,
-                   "Every active registered California voter is mailed a ballot starting today; official drop boxes open.\n" + ELECTION_LINKS),
-                ev(day - 15 * DAY, "%s: registration deadline" % name,
-                   "Last day to register online or by mail. After today you can still register and vote in person "
-                   "at a vote center (same-day registration).\n" + ELECTION_LINKS),
-                ev(day - 10 * DAY, "%s: early vote centers open" % name,
-                   "Sacramento County's 11-day vote centers open today; all vote centers open 3 days before "
-                   "Election Day. You can vote at any vote center in the county.\n" + ELECTION_LINKS),
-                ev(day, name, notes),
+                ev(day - 29 * DAY, "%s: mail ballots go out" % name, notes(
+                    "Every active registered California voter is mailed a ballot starting today, and official drop "
+                    "boxes open.", links("track", "county"))),
+                ev(day - 15 * DAY, "%s: registration deadline" % name, notes(
+                    "Last day to register online or by mail.",
+                    "After today you can still register and vote in person at any vote center (same-day registration).",
+                    links("status", "register"))),
+                ev(day - 10 * DAY, "%s: early vote centers open" % name, notes(
+                    "Sacramento County's 11-day vote centers open today; every vote center opens 3 days before "
+                    "Election Day.", "You can vote at any vote center in the county.", links("county"))),
+                ev(day, name, notes(
+                    kind, offices(year, is_primary),
+                    "Polls and vote centers close at 8 PM. Mail ballots must be postmarked today or dropped off by 8 PM.",
+                    links("results", "county", "track"))),
             ]
     # Special and local elections from Google's election data (needs a key).
     key = secret("GOOGLE_CIVIC_API_KEY")
@@ -443,11 +486,14 @@ def build_elections(today):
                     continue
                 if day in by_date:
                     continue  # already on the calendar
-                out.append(ev(day, name, "Special or local election listed by the Voting Information Project.\n"
-                              "Results: https://electionresults.sos.ca.gov\n" + ELECTION_LINKS))
-                out.append(ev(day - 15 * DAY, "%s: registration deadline" % name,
-                              "Last day to register online or by mail; same-day registration is available in person.\n"
-                              + ELECTION_LINKS))
+                out.append(ev(day, name, notes(
+                    "Special or local election, listed by the Voting Information Project.",
+                    "Check your sample ballot to see whether it covers your address.",
+                    links("results", "county"))))
+                out.append(ev(day - 15 * DAY, "%s: registration deadline" % name, notes(
+                    "Last day to register online or by mail.",
+                    "After today you can still register and vote in person (same-day registration).",
+                    links("status", "register"))))
         except FetchError as e:
             problems += 1
             print("  elections: Google election data unavailable (%s)" % e)
@@ -499,24 +545,14 @@ def build_movies(today):
         cast = [c["name"] for c in (info.get("credits") or {}).get("cast", [])[:3] if c.get("name")]
         directors = [c["name"] for c in (info.get("credits") or {}).get("crew", []) if c.get("job") == "Director"][:2]
         genres = [g["name"] for g in info.get("genres", []) if g.get("name")]
-        notes = [first_sentence(info.get("overview"))]
-        details = []
-        if genres:
-            details.append(", ".join(genres))
-        if cert:
-            details.append("Rated " + cert)
-        if info.get("runtime"):
-            details.append("%d min" % info["runtime"])
-        if details:
-            notes.append(" \u00b7 ".join(details))
-        if cast:
-            notes.append("Starring " + ", ".join(cast))
-        if directors:
-            notes.append("Directed by " + " and ".join(directors))
-        notes.append("In theaters (US). More: https://www.themoviedb.org/movie/%s" % m["id"])
-        notes.append("Movie data from TMDB.")
-        out.append(ev(release, "\U0001f3ac " + (info.get("title") or m.get("title", "")),
-                      "\n".join(n for n in notes if n), url="https://www.themoviedb.org/movie/%s" % m["id"]))
+        facts = DOT.join(x for x in ["In theaters", "Rated " + cert if cert else "",
+                                     runtime(info["runtime"]) if info.get("runtime") else "",
+                                     ", ".join(genres[:3])] if x)
+        people = [("Starring: " + ", ".join(cast)) if cast else "",
+                  ("Director: " if len(directors) == 1 else "Directors: ") + " and ".join(directors) if directors else ""]
+        link = "https://www.themoviedb.org/movie/%s" % m["id"]
+        out.append(ev(release, "\U0001f3ac " + (info.get("title") or m.get("title", "")), notes(
+            first_sentence(info.get("overview")), [facts] + people, "More info: " + link, "Source: TMDB")))
     return out
 
 
@@ -549,19 +585,10 @@ def build_tv(today):
         title = "\U0001f4fa %s (series premiere)" % name if season == 1 else "\U0001f4fa %s: Season %d premiere" % (name, season)
         networks = [n["name"] for n in info.get("networks", []) if n.get("name")]
         genres = [g["name"] for g in info.get("genres", []) if g.get("name")]
-        notes = [first_sentence(info.get("overview"))]
-        details = []
-        if networks:
-            details.append("On " + ", ".join(networks[:2]))
-        if genres:
-            details.append(", ".join(genres))
-        if season > 1:
-            details.append("Season %d" % season)
-        if details:
-            notes.append(" \u00b7 ".join(details))
-        notes.append("More: https://www.themoviedb.org/tv/%s" % s["id"])
-        notes.append("TV data from TMDB.")
-        out.append(ev(day, title, "\n".join(n for n in notes if n), url="https://www.themoviedb.org/tv/%s" % s["id"]))
+        facts = DOT.join(x for x in [", ".join(networks[:2]), ", ".join(genres[:3])] if x)
+        link = "https://www.themoviedb.org/tv/%s" % s["id"]
+        out.append(ev(day, title, notes(first_sentence(info.get("overview")), facts,
+                                        "More info: " + link, "Source: TMDB")))
     return out
 
 
@@ -598,20 +625,11 @@ def build_games(today):
         genres = [x.get("name") for x in g.get("genres", []) if x.get("name")]
         devs = [c["company"]["name"] for c in g.get("involved_companies", [])
                 if c.get("developer") and isinstance(c.get("company"), dict) and c["company"].get("name")]
-        notes = [first_sentence(g.get("summary"))]
-        details = []
-        if platforms:
-            details.append(", ".join(platforms[:6]))
-        if genres:
-            details.append(", ".join(genres[:3]))
-        if devs:
-            details.append("by " + ", ".join(devs[:2]))
-        if details:
-            notes.append(" \u00b7 ".join(details))
-        if g.get("url"):
-            notes.append("More: " + g["url"])
-        notes.append("Game data from IGDB.com.")
-        out.append(ev(day, "\U0001f3ae " + g.get("name", ""), "\n".join(n for n in notes if n), url=g.get("url", "")))
+        facts = DOT.join(x for x in [names(platforms, 6), ", ".join(genres[:3])] if x)
+        dev = (("Developer: " if len(devs) == 1 else "Developers: ") + " and ".join(devs[:2])) if devs else ""
+        out.append(ev(day, "\U0001f3ae " + g.get("name", ""), notes(
+            first_sentence(g.get("summary")), [facts, dev], ("More info: " + g["url"]) if g.get("url") else "",
+            "Source: IGDB")))
     return out
 
 
@@ -633,7 +651,7 @@ SAME_SHOW = dt.timedelta(minutes=15)
 TM_GROUP = {"Music": "music", "Arts & Theatre": "theater", "Family": "family", "Sports": "sports", "Film": "film"}
 SG_KIND = {"concert": ("music", "Concert"), "music_festival": ("music", "Music festival"),
            "classical": ("music", "Classical music"), "classical_orchestral_instrumental": ("music", "Classical music"),
-           "classical_opera": ("theater", "Opera"), "opera": ("theater", "Opera"), "comedy": ("comedy", "Comedy"),
+           "classical_opera": ("theater", "Opera"), "opera": ("theater", "Opera"), "comedy": ("comedy", "Comedy show"),
            "theater": ("theater", "Theater"), "broadway_tickets_national": ("theater", "Broadway show"),
            "musical": ("theater", "Musical"), "dance_performance_tour": ("theater", "Dance"),
            "family": ("family", "Family show"), "circus": ("family", "Circus"), "film": ("film", "Film"),
@@ -699,7 +717,13 @@ def from_ticketmaster(now, endt):
         attractions = (e.get("_embedded") or {}).get("attractions") or []
         upcoming = max([(a.get("upcomingEvents") or {}).get("_total", 0) or 0 for a in attractions] or [0])
         group = "comedy" if genre == "Comedy" else TM_GROUP.get(segment, "other")
-        kind = genre if genre and genre not in ("Undefined", "Other") else segment
+        genre = "" if genre in ("Undefined", "Other") else genre
+        if group == "music":
+            kind = "%s concert" % genre if genre else "Concert"
+        elif group == "comedy":
+            kind = "Comedy show"
+        else:
+            kind = genre or segment
         price = (e.get("priceRanges") or [{}])[0]
         address = ", ".join(x for x in [(venue.get("address") or {}).get("line1", ""),
                                         (venue.get("city") or {}).get("name", "")] if x)
@@ -720,7 +744,7 @@ def seatgeek_kind(e):
         if t in SG_KIND:
             return SG_KIND[t]
     if "comedy" in typ:
-        return "comedy", "Comedy"
+        return "comedy", "Comedy show"
     return "other", typ.replace("_", " ").capitalize()
 
 
@@ -847,33 +871,51 @@ def build_local_events(today):
     out = []
     for day, bucket in sorted(by_day.items()):
         for it in sorted(bucket, key=lambda x: -x["score"])[:TOP_EVENTS_PER_DAY]:
-            notes = []
-            where = it["venue"] + (" (%s)" % it["address"] if it["address"] else "")
-            notes.append(("%s at %s" % (it["kind"], where)) if it["kind"] else where)
-            if len(it["lineup"]) > 1:
-                notes.append("Lineup: " + ", ".join(it["lineup"][:6]))
-            lo, hi = it["price_lo"], it["price_hi"]
-            if lo and hi:
-                notes.append("Tickets: $%d%s" % (lo, "" if hi == lo else "–$%d" % hi))
-            elif lo:
-                notes.append("Tickets from $%d" % lo)
-            if it["also"]:
-                notes.append("Also at " + ", ".join(t.astimezone(PACIFIC).strftime("%I:%M %p").lstrip("0") for t in it["also"]))
-            if it["status"] in ("postponed", "rescheduled"):
-                notes.append("Status: " + it["status"])
-            if len(it["links"]) == 1:
-                notes.append("Tickets & details: " + it["links"][0][1])
-            for source, link in (it["links"] if len(it["links"]) > 1 else []):
-                notes.append("Tickets on %s: %s" % (source, link))
-            notes.append("Event data from %s." % " and ".join(it["sources"]))
-            title = ICONS.get(it["group"], ICONS["other"]) + it["name"]
-            url = it["links"][0][1] if it["links"] else ""
-            if it["timed"]:
-                end = it["timed"] + dt.timedelta(hours=SHOW_HOURS.get(it["group"], 3.0))
-                out.append(ev(it["timed"], title, "\n".join(notes), end=end, url=url, location=it["venue"]))
-            else:
-                out.append(ev(day, title, "\n".join(notes), url=url, location=it["venue"]))
+            out.append(local_entry(day, it))
     return out
+
+
+def lineup_line(title, lineup):
+    """Performers not already named in the title ('Also performing'), or the full lineup."""
+    padded = " %s " % norm(title)
+    acts, seen = [], set()
+    for a in lineup:
+        n = norm(a)
+        if n and n != norm(title) and n not in seen:
+            seen.add(n)
+            acts.append(a)
+    in_title = [a for a in acts if " %s " % norm(a) in padded]
+    rest = [a for a in acts if a not in in_title]
+    if not rest or (not in_title and len(rest) == 1):
+        return ""  # nothing new, or just the one headliner
+    return ("Also performing: " if in_title else "Lineup: ") + names(rest, 6)
+
+
+def local_entry(day, it):
+    lo, hi = it["price_lo"], it["price_hi"]
+    if lo and hi:
+        price = "$%d" % lo if hi == lo else "$%d\u2013$%d" % (lo, hi)
+    else:
+        price = "From $%d" % lo if lo else ""
+    details = [
+        it["kind"],
+        lineup_line(it["name"], it["lineup"]),
+        ("Price: " + price) if price else "",
+        ("More showtimes: " + ", ".join(t.astimezone(PACIFIC).strftime("%I:%M %p").lstrip("0") for t in it["also"]))
+        if it["also"] else "",
+        ("Status: " + it["status"].capitalize()) if it["status"] in ("postponed", "rescheduled") else "",
+    ]
+    if len(it["links"]) == 1:
+        tickets = ["Tickets: " + it["links"][0][1]]
+    else:
+        tickets = ["Tickets on %s: %s" % (source, link) for source, link in it["links"]]
+    text = notes(details, tickets, "Source: " + " and ".join(it["sources"]))
+    title = ICONS.get(it["group"], ICONS["other"]) + it["name"]
+    place = ", ".join(x for x in [it["venue"], it["address"]] if x)
+    if it["timed"]:
+        end = it["timed"] + dt.timedelta(hours=SHOW_HOURS.get(it["group"], 3.0))
+        return ev(it["timed"], title, text, end=end, location=place)
+    return ev(day, title, text, location=place)
 
 
 # --------------------------------------------------------------- calendar files
@@ -927,8 +969,6 @@ def build_ics(key, events, note=""):
             lines.append("LOCATION:" + ics_escape(e["location"]))
         if e.get("notes"):
             lines.append("DESCRIPTION:" + ics_escape(e["notes"]))
-        if e.get("url"):
-            lines.append("URL:" + e["url"])
         lines.append("END:VEVENT")
     lines.append("END:VCALENDAR")
     return "\r\n".join(ics_fold(l) for l in lines) + "\r\n"
