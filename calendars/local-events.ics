@@ -7,18 +7,6 @@ X-WR-CALNAME:Top Sacramento Events
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:local-events-kamasi-washington-20261206@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T043000Z
-DTEND:20261207T073000Z
-SUMMARY:🎵 Kamasi Washington
-TRANSP:TRANSPARENT
-LOCATION:Crest Theatre\, 1013 K Street\, Sacramento
-DESCRIPTION:Blues concert\n\nTickets: https://seatgeek.com/kamasi-washingto
- n-tickets/sacramento-california-crest-theatre-2026-12-06-8-30-pm/concert/1
- 8645480\n\nSource: SeatGeek
-END:VEVENT
-BEGIN:VEVENT
 UID:local-events-working-out-with-modi-20261207@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20261208T030000Z
@@ -148,17 +136,6 @@ DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/open-mic-night-tic
  kets/comedy/2026-12-09-6-30-pm/18690286\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-it-s-a-wonderful-life-sacramento-20261209@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART:20261210T030000Z
-DTEND:20261210T050000Z
-SUMMARY:🎭 It's a Wonderful Life - Sacramento
-TRANSP:TRANSPARENT
-LOCATION:Crest Theatre\, 1013 K Street\, Sacramento
-DESCRIPTION:Theater\n\nTickets: https://seatgeek.com/it-s-a-wonderful-life-
- tickets/theater/2026-12-09-7-pm/19000768\n\nSource: SeatGeek
-END:VEVENT
-BEGIN:VEVENT
 UID:local-events-maddy-kelly-20261209@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20261210T033000Z
@@ -181,16 +158,16 @@ DESCRIPTION:Theater\n\nTickets: https://seatgeek.com/a-drag-queen-christmas
  -tickets/entertainment/2026-12-09-7-30-pm/18283083\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-national-lampoons-christmas-vacation-film-sacramento-20261
- 210@chess-ics
+UID:local-events-kumo-99-20261209@chess-ics
 DTSTAMP:20260101T000000Z
-DTSTART:20261211T030000Z
-DTEND:20261211T060000Z
-SUMMARY:🎬 National Lampoons Christmas Vacation - Film - Sacramento
+DTSTART:20261210T040000Z
+DTEND:20261210T070000Z
+SUMMARY:🎵 Kumo 99
 TRANSP:TRANSPARENT
-LOCATION:Crest Theatre\, 1013 K Street\, Sacramento
-DESCRIPTION:Film\n\nTickets: https://seatgeek.com/national-lampoons-christm
- as-vacation-film-tickets/film/2026-12-10-7-pm/19000774\n\nSource: SeatGeek
+LOCATION:Momo Sacramento\, 2708 J Street\, Sacramento
+DESCRIPTION:Concert\n\nTickets: https://seatgeek.com/kumo-99-tickets/sacram
+ ento-california-momo-sacramento-2026-12-09-8-pm/concert/18691128\n\nSource
+ : SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-suicide-silence-with-emmure-angelmaker-and-synestia-202612
@@ -228,6 +205,18 @@ LOCATION:The Venue at Thunder Valley Casino Resort\, 1200 Athens Avenue\, L
 DESCRIPTION:Folk concert\n\nTickets: https://seatgeek.com/pam-tillis-ticket
  s/lincoln-california-the-venue-at-thunder-valley-casino-resort-2026-12-10-
  7-30-pm/concert/18424758\n\nSource: SeatGeek
+END:VEVENT
+BEGIN:VEVENT
+UID:local-events-the-strike-20261210@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART:20261211T040000Z
+DTEND:20261211T070000Z
+SUMMARY:🎵 The Strike
+TRANSP:TRANSPARENT
+LOCATION:Harlow's Restaurant & Nightclub\, 2708 J Street\, Sacramento
+DESCRIPTION:Concert\n\nTickets: https://seatgeek.com/the-strike-tickets/sac
+ ramento-california-harlow-s-restaurant-nightclub-2026-12-10-8-pm/concert/1
+ 8691130\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-immaginarium-20261212@chess-ics
@@ -268,19 +257,6 @@ DESCRIPTION:Hard Rock concert\n\nTickets: https://seatgeek.com/dragonforce-
  66408\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-electric-christmas-20261211@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART:20261212T030000Z
-DTEND:20261212T060000Z
-SUMMARY:🎵 Electric Christmas
-TRANSP:TRANSPARENT
-LOCATION:The Venue at Thunder Valley Casino Resort\, 1200 Athens Avenue\, L
- incoln
-DESCRIPTION:Music festival\n\nTickets: https://seatgeek.com/electric-christ
- mas-tickets/lincoln-california-the-venue-at-thunder-valley-casino-resort-2
- 026-12-11-7-pm/music-festival/18572717\n\nSource: SeatGeek
-END:VEVENT
-BEGIN:VEVENT
 UID:local-events-tiny-habits-20261211@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20261212T030000Z
@@ -303,6 +279,17 @@ LOCATION:Harris Center - Stage 1\, 10 College Parkway\, Folsom
 DESCRIPTION:Alternative concert\n\nTickets: https://seatgeek.com/andy-gramm
  er-tickets/folsom-california-harris-center-stage-1-2026-12-11-7-30-pm/conc
  ert/18690770\n\nSource: SeatGeek
+END:VEVENT
+BEGIN:VEVENT
+UID:local-events-demetri-martin-20261211@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART:20261212T040000Z
+DTEND:20261212T060000Z
+SUMMARY:🎤 Demetri Martin
+TRANSP:TRANSPARENT
+LOCATION:Channel 24 - Sacramento\, 1800 24th St\, Sacramento
+DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/demetri-martin-tic
+ kets/comedy/2026-12-11-8-pm/18594794\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-sacramento-ballet-the-nutcracker-20261212@chess-ics
@@ -692,19 +679,6 @@ DESCRIPTION:Theater\nMore showtimes: 7:00 PM\n\nTickets: https://seatgeek.c
  tGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-a-magical-cirque-christmas-lincoln-20261220@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:🎭 A Magical Cirque Christmas - Lincoln
-TRANSP:TRANSPARENT
-LOCATION:The Venue at Thunder Valley Casino Resort\, 1200 Athens Avenue\, L
- incoln
-DESCRIPTION:Theater\n\nTickets: https://seatgeek.com/a-magical-cirque-chris
- tmas-tickets/cirque-du-soleil/2026-12-20-3-30-am/18775697\n\nSource: SeatG
- eek
-END:VEVENT
-BEGIN:VEVENT
 UID:local-events-immaginarium-20261220@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261220
@@ -797,6 +771,17 @@ LOCATION:Cal Expo Race Track\, 1600 Exposition Boulevard\, Sacramento
 DESCRIPTION:Concert\n\nTickets: https://seatgeek.com/immaginarium-tickets/s
  acramento-california-cal-expo-race-track-2026-12-21-3-30-am/concert/190055
  08\n\nSource: SeatGeek
+END:VEVENT
+BEGIN:VEVENT
+UID:local-events-home-alone-film-sacramento-20261220@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART:20261221T030000Z
+DTEND:20261221T060000Z
+SUMMARY:🎬 Home Alone - Film - Sacramento
+TRANSP:TRANSPARENT
+LOCATION:Crest Theatre\, 1013 K Street\, Sacramento
+DESCRIPTION:Film\n\nTickets: https://seatgeek.com/home-alone-film-tickets/f
+ ilm/2026-12-20-7-pm/19000769\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-immaginarium-20261222@chess-ics
@@ -3044,30 +3029,29 @@ DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/there-goes-the-nei
  ghborhood-tickets/comedy/2027-02-18-7-30-pm/18743623\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-jazz-at-lincoln-center-orchestra-with-wynton-marsalis-2027
- 0218@chess-ics
+UID:local-events-charlie-hunter-trio-20270218@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20270219T033000Z
 DTEND:20270219T063000Z
-SUMMARY:🎵 Jazz at Lincoln Center Orchestra with Wynton Marsalis
+SUMMARY:🎵 Charlie Hunter Trio
 TRANSP:TRANSPARENT
 LOCATION:Mondavi Center UC Davis\, 9399 Old Davis Rd\, Davis
-DESCRIPTION:Blues concert\n\nTickets: https://seatgeek.com/wynton-marsalis-
- tickets/davis-california-mondavi-center-uc-davis-1-2027-02-18-7-30-pm/conc
- ert/18740069\n\nSource: SeatGeek
+DESCRIPTION:Blues concert\nLineup: Wynton Marsalis\, Jazz at Lincoln Center
+  Orchestra\n\nTickets: https://seatgeek.com/charlie-hunter-trio-tickets/da
+ vis-california-mondavi-center-uc-davis-1-2027-02-18-7-30-pm/concert/187513
+ 29\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-mike-paramore-20270219@chess-ics
+UID:local-events-jeffrey-nothing-20270219@chess-ics
 DTSTAMP:20260101T000000Z
-DTSTART:20270220T030000Z
-DTEND:20270220T050000Z
-SUMMARY:🎤 Mike Paramore
+DTSTART:20270220T023000Z
+DTEND:20270220T053000Z
+SUMMARY:🎵 Jeffrey Nothing
 TRANSP:TRANSPARENT
-LOCATION:Laughs Unlimited Comedy Club and Lounge\, 1207 Front Street\, Sacr
- amento
-DESCRIPTION:Comedy show\nMore showtimes: 9:30 PM\n\nTickets: https://seatge
- ek.com/mike-paramore-tickets/comedy/2027-02-19-7-pm/18691019\n\nSource: Se
- atGeek
+LOCATION:Old Ironsides\, 1901 10th Street\, Sacramento
+DESCRIPTION:Concert\n\nTickets: https://seatgeek.com/jeffrey-nothing-ticket
+ s/sacramento-california-old-ironsides-2027-02-19-6-30-pm/concert/19028973\
+ n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-usama-siddiquee-20270219@chess-ics
@@ -3484,17 +3468,17 @@ DESCRIPTION:Country concert\n\nTickets: https://seatgeek.com/midland-ticket
  7-pm/concert/19006009\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-los-inquietos-del-norte-with-gerardo-ortiz-20270227@chess-
- ics
+UID:local-events-viva-el-jaripeo-20270227@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20270228T040000Z
 DTEND:20270228T070000Z
-SUMMARY:🎵 Los Inquietos Del Norte with Gerardo Ortiz
+SUMMARY:🎵 Viva El Jaripeo
 TRANSP:TRANSPARENT
 LOCATION:Golden 1 Center\, 500 David J Stern Walk\, Sacramento
-DESCRIPTION:Latin concert\n\nTickets: https://seatgeek.com/los-inquietos-de
- l-norte-tickets/sacramento-california-golden-1-center-2027-02-27-8-pm/conc
- ert/18424636\n\nSource: SeatGeek
+DESCRIPTION:Music festival\nLineup: Los Inquietos Del Norte\, Gerardo Ortiz
+ \n\nTickets: https://seatgeek.com/viva-el-jaripeo-tickets/sacramento-calif
+ ornia-golden-1-center-2027-02-27-8-pm/music-festival/18688559\n\nSource: S
+ eatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-peter-pan-folsom-20270228@chess-ics
@@ -3799,8 +3783,9 @@ DTEND:20270307T050000Z
 SUMMARY:🎤 Steve Furey
 TRANSP:TRANSPARENT
 LOCATION:Punch Line Sacramento\, 2100 Arden Way\, Sacramento
-DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/steve-furey-ticket
- s/comedy/2027-03-06-7-pm/18758935\n\nSource: SeatGeek
+DESCRIPTION:Comedy show\nMore showtimes: 9:15 PM\n\nTickets: https://seatge
+ ek.com/steve-furey-tickets/comedy/2027-03-06-7-pm/18758935\n\nSource: Seat
+ Geek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-braxton-keith-20270306@chess-ics
@@ -3827,5 +3812,27 @@ DESCRIPTION:Classic Rock concert\nLineup: Sons of Legion\, Samantha Fish\n\
  nTickets: https://seatgeek.com/zz-top-tickets/lincoln-california-the-venue
  -at-thunder-valley-casino-resort-2027-03-06-7-pm/concert/18998802\n\nSourc
  e: SeatGeek
+END:VEVENT
+BEGIN:VEVENT
+UID:local-events-anything-goes-woodland-20270307@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART:20270307T220000Z
+DTEND:20270308T000000Z
+SUMMARY:🎭 Anything Goes - Woodland
+TRANSP:TRANSPARENT
+LOCATION:Woodland Opera House\, 340 2nd Street\, Woodland
+DESCRIPTION:Theater\n\nTickets: https://seatgeek.com/anything-goes-tickets/
+ theater/2027-03-07-2-pm/18691071\n\nSource: SeatGeek
+END:VEVENT
+BEGIN:VEVENT
+UID:local-events-peter-pan-folsom-20270307@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART:20270307T220000Z
+DTEND:20270308T000000Z
+SUMMARY:🎭 Peter Pan - Folsom
+TRANSP:TRANSPARENT
+LOCATION:Harris Center - Stage 1\, 10 College Parkway\, Folsom
+DESCRIPTION:Theater\n\nTickets: https://seatgeek.com/peter-pan-3-tickets/th
+ eater/2027-03-07-2-pm/18690836\n\nSource: SeatGeek
 END:VEVENT
 END:VCALENDAR
