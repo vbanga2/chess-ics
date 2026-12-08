@@ -7,54 +7,6 @@ X-WR-CALNAME:Top Sacramento Events
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:local-events-working-out-with-modi-20261207@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T030000Z
-DTEND:20261208T050000Z
-SUMMARY:🎤 Working Out With Modi
-TRANSP:TRANSPARENT
-LOCATION:Punch Line Sacramento\, 2100 Arden Way\, Sacramento
-DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/modi-modi-rosenfel
- d-tickets/comedy/2026-12-07-7-pm/18427875\n\nSource: SeatGeek
-END:VEVENT
-BEGIN:VEVENT
-UID:local-events-the-polar-express-sacramento-20261207@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T030000Z
-DTEND:20261208T060000Z
-SUMMARY:🎪 The Polar Express - Sacramento
-TRANSP:TRANSPARENT
-LOCATION:Crest Theatre\, 1013 K Street\, Sacramento
-DESCRIPTION:Family show\n\nTickets: https://seatgeek.com/the-polar-express-
- tickets/family/2026-12-07-7-pm/19008653\n\nSource: SeatGeek
-END:VEVENT
-BEGIN:VEVENT
-UID:local-events-waterparks-20261207@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T030000Z
-DTEND:20261208T060000Z
-SUMMARY:🎵 Waterparks
-TRANSP:TRANSPARENT
-LOCATION:Ace of Spades\, 1417 R Street\, Sacramento
-DESCRIPTION:Alternative concert\n\nTickets: https://seatgeek.com/waterparks
- -tickets/sacramento-california-ace-of-spades-2026-12-07-7-pm/concert/18485
- 115\n\nSource: SeatGeek
-END:VEVENT
-BEGIN:VEVENT
-UID:local-events-whitechapel-with-chelsea-grin-the-acacia-strain-netherwalk
- er-20261207@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T030000Z
-DTEND:20261208T060000Z
-SUMMARY:🎵 Whitechapel with Chelsea Grin\, The Acacia Strain\, Netherwalk
- er
-TRANSP:TRANSPARENT
-LOCATION:Channel 24 - Sacramento\, 1800 24th St\, Sacramento
-DESCRIPTION:Alternative concert\n\nTickets: https://seatgeek.com/whitechape
- l-tickets/sacramento-california-channel-24-sacramento-2026-12-07-7-pm/conc
- ert/18297179\n\nSource: SeatGeek
-END:VEVENT
-BEGIN:VEVENT
 UID:local-events-cirque-musica-holiday-wonderland-folsom-20261208@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20261208T230000Z
@@ -170,6 +122,18 @@ DESCRIPTION:Concert\n\nTickets: https://seatgeek.com/kumo-99-tickets/sacram
  : SeatGeek
 END:VEVENT
 BEGIN:VEVENT
+UID:local-events-national-lampoons-christmas-vacation-film-sacramento-20261
+ 210@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART:20261211T030000Z
+DTEND:20261211T060000Z
+SUMMARY:🎬 National Lampoons Christmas Vacation - Film - Sacramento
+TRANSP:TRANSPARENT
+LOCATION:Crest Theatre\, 1013 K Street\, Sacramento
+DESCRIPTION:Film\n\nTickets: https://seatgeek.com/national-lampoons-christm
+ as-vacation-film-tickets/film/2026-12-10-7-pm/19000774\n\nSource: SeatGeek
+END:VEVENT
+BEGIN:VEVENT
 UID:local-events-suicide-silence-with-emmure-angelmaker-and-synestia-202612
  10@chess-ics
 DTSTAMP:20260101T000000Z
@@ -205,18 +169,6 @@ LOCATION:The Venue at Thunder Valley Casino Resort\, 1200 Athens Avenue\, L
 DESCRIPTION:Folk concert\n\nTickets: https://seatgeek.com/pam-tillis-ticket
  s/lincoln-california-the-venue-at-thunder-valley-casino-resort-2026-12-10-
  7-30-pm/concert/18424758\n\nSource: SeatGeek
-END:VEVENT
-BEGIN:VEVENT
-UID:local-events-the-strike-20261210@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART:20261211T040000Z
-DTEND:20261211T070000Z
-SUMMARY:🎵 The Strike
-TRANSP:TRANSPARENT
-LOCATION:Harlow's Restaurant & Nightclub\, 2708 J Street\, Sacramento
-DESCRIPTION:Concert\n\nTickets: https://seatgeek.com/the-strike-tickets/sac
- ramento-california-harlow-s-restaurant-nightclub-2026-12-10-8-pm/concert/1
- 8691130\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-immaginarium-20261212@chess-ics
@@ -679,6 +631,19 @@ DESCRIPTION:Theater\nMore showtimes: 7:00 PM\n\nTickets: https://seatgeek.c
  tGeek
 END:VEVENT
 BEGIN:VEVENT
+UID:local-events-a-magical-cirque-christmas-lincoln-20261220@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🎭 A Magical Cirque Christmas - Lincoln
+TRANSP:TRANSPARENT
+LOCATION:The Venue at Thunder Valley Casino Resort\, 1200 Athens Avenue\, L
+ incoln
+DESCRIPTION:Theater\n\nTickets: https://seatgeek.com/a-magical-cirque-chris
+ tmas-tickets/cirque-du-soleil/2026-12-20-3-30-am/18775697\n\nSource: SeatG
+ eek
+END:VEVENT
+BEGIN:VEVENT
 UID:local-events-immaginarium-20261220@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261220
@@ -771,17 +736,6 @@ LOCATION:Cal Expo Race Track\, 1600 Exposition Boulevard\, Sacramento
 DESCRIPTION:Concert\n\nTickets: https://seatgeek.com/immaginarium-tickets/s
  acramento-california-cal-expo-race-track-2026-12-21-3-30-am/concert/190055
  08\n\nSource: SeatGeek
-END:VEVENT
-BEGIN:VEVENT
-UID:local-events-home-alone-film-sacramento-20261220@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T030000Z
-DTEND:20261221T060000Z
-SUMMARY:🎬 Home Alone - Film - Sacramento
-TRANSP:TRANSPARENT
-LOCATION:Crest Theatre\, 1013 K Street\, Sacramento
-DESCRIPTION:Film\n\nTickets: https://seatgeek.com/home-alone-film-tickets/f
- ilm/2026-12-20-7-pm/19000769\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-immaginarium-20261222@chess-ics
@@ -1388,8 +1342,7 @@ DTSTART:20270108T210000Z
 DTEND:20270109T000000Z
 SUMMARY:🎪 Jurassic Quest - Sacramento
 TRANSP:TRANSPARENT
-LOCATION:California Exposition and State Fair\, 1600 Exposition Blvd\, Sacr
- amento
+LOCATION:The Cove at Cal Expo\, 1600 Exposition Blvd.\, Sacramento
 DESCRIPTION:Family show\nMore showtimes: 3:00 PM\n\nTickets: https://seatge
  ek.com/jurassic-quest-tickets/family/2027-01-08-1-pm/18693253\n\nSource: S
  eatGeek
@@ -1446,14 +1399,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:local-events-jurassic-quest-sacramento-20270109@chess-ics
 DTSTAMP:20260101T000000Z
-DTSTART:20270109T170000Z
-DTEND:20270109T200000Z
+DTSTART:20270109T160000Z
+DTEND:20270109T190000Z
 SUMMARY:🎪 Jurassic Quest - Sacramento
 TRANSP:TRANSPARENT
-LOCATION:California Exposition and State Fair\, 1600 Exposition Blvd\, Sacr
- amento
+LOCATION:The Cove at Cal Expo\, 1600 Exposition Blvd.\, Sacramento
 DESCRIPTION:Family show\nMore showtimes: 12:00 PM\, 3:00 PM\, 5:00 PM\n\nTi
- ckets: https://seatgeek.com/jurassic-quest-tickets/family/2027-01-09-9-am/
+ ckets: https://seatgeek.com/jurassic-quest-tickets/family/2027-01-09-8-am/
  18693254\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
@@ -1505,19 +1457,6 @@ LOCATION:The Venue at Thunder Valley Casino Resort\, 1200 Athens Avenue\, L
  incoln
 DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/jim-gaffigan-ticke
  ts/comedy/2027-01-09-8-pm/18685648\n\nSource: SeatGeek
-END:VEVENT
-BEGIN:VEVENT
-UID:local-events-jurassic-quest-sacramento-20270110@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART:20270110T170000Z
-DTEND:20270110T200000Z
-SUMMARY:🎪 Jurassic Quest - Sacramento
-TRANSP:TRANSPARENT
-LOCATION:California Exposition and State Fair\, 1600 Exposition Blvd\, Sacr
- amento
-DESCRIPTION:Family show\nMore showtimes: 1:00 PM\n\nTickets: https://seatge
- ek.com/jurassic-quest-tickets/family/2027-01-10-9-am/18693249\n\nSource: S
- eatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-the-outsiders-sacramento-20270110@chess-ics
@@ -3029,17 +2968,17 @@ DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/there-goes-the-nei
  ghborhood-tickets/comedy/2027-02-18-7-30-pm/18743623\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-charlie-hunter-trio-20270218@chess-ics
+UID:local-events-jazz-at-lincoln-center-orchestra-with-wynton-marsalis-2027
+ 0218@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20270219T033000Z
 DTEND:20270219T063000Z
-SUMMARY:🎵 Charlie Hunter Trio
+SUMMARY:🎵 Jazz at Lincoln Center Orchestra with Wynton Marsalis
 TRANSP:TRANSPARENT
 LOCATION:Mondavi Center UC Davis\, 9399 Old Davis Rd\, Davis
-DESCRIPTION:Blues concert\nLineup: Wynton Marsalis\, Jazz at Lincoln Center
-  Orchestra\n\nTickets: https://seatgeek.com/charlie-hunter-trio-tickets/da
- vis-california-mondavi-center-uc-davis-1-2027-02-18-7-30-pm/concert/187513
- 29\n\nSource: SeatGeek
+DESCRIPTION:Blues concert\n\nTickets: https://seatgeek.com/wynton-marsalis-
+ tickets/davis-california-mondavi-center-uc-davis-1-2027-02-18-7-30-pm/conc
+ ert/18740069\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-jeffrey-nothing-20270219@chess-ics
@@ -3468,17 +3407,17 @@ DESCRIPTION:Country concert\n\nTickets: https://seatgeek.com/midland-ticket
  7-pm/concert/19006009\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-viva-el-jaripeo-20270227@chess-ics
+UID:local-events-los-inquietos-del-norte-with-gerardo-ortiz-20270227@chess-
+ ics
 DTSTAMP:20260101T000000Z
 DTSTART:20270228T040000Z
 DTEND:20270228T070000Z
-SUMMARY:🎵 Viva El Jaripeo
+SUMMARY:🎵 Los Inquietos Del Norte with Gerardo Ortiz
 TRANSP:TRANSPARENT
 LOCATION:Golden 1 Center\, 500 David J Stern Walk\, Sacramento
-DESCRIPTION:Music festival\nLineup: Los Inquietos Del Norte\, Gerardo Ortiz
- \n\nTickets: https://seatgeek.com/viva-el-jaripeo-tickets/sacramento-calif
- ornia-golden-1-center-2027-02-27-8-pm/music-festival/18688559\n\nSource: S
- eatGeek
+DESCRIPTION:Latin concert\n\nTickets: https://seatgeek.com/los-inquietos-de
+ l-norte-tickets/sacramento-california-golden-1-center-2027-02-27-8-pm/conc
+ ert/18424636\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-peter-pan-folsom-20270228@chess-ics
@@ -3834,5 +3773,42 @@ TRANSP:TRANSPARENT
 LOCATION:Harris Center - Stage 1\, 10 College Parkway\, Folsom
 DESCRIPTION:Theater\n\nTickets: https://seatgeek.com/peter-pan-3-tickets/th
  eater/2027-03-07-2-pm/18690836\n\nSource: SeatGeek
+END:VEVENT
+BEGIN:VEVENT
+UID:local-events-boundaries-with-spite-20270307@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART:20270308T020000Z
+DTEND:20270308T050000Z
+SUMMARY:🎵 Boundaries with Spite
+TRANSP:TRANSPARENT
+LOCATION:Ace of Spades\, 1417 R Street\, Sacramento
+DESCRIPTION:Concert\n\nTickets: https://seatgeek.com/boundaries-tickets/sac
+ ramento-california-ace-of-spades-2027-03-07-6-pm/concert/18756551\n\nSourc
+ e: SeatGeek
+END:VEVENT
+BEGIN:VEVENT
+UID:local-events-sarper-guven-20270307@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART:20270308T030000Z
+DTEND:20270308T050000Z
+SUMMARY:🎤 Sarper Guven
+TRANSP:TRANSPARENT
+LOCATION:Punch Line Sacramento\, 2100 Arden Way\, Sacramento
+DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/sarper-guven-ticke
+ ts/comedy/2027-03-07-7-pm/18743624\n\nSource: SeatGeek
+END:VEVENT
+BEGIN:VEVENT
+UID:local-events-extermination-dismemberment-and-organectomy-20270307@chess
+ -ics
+DTSTAMP:20260101T000000Z
+DTSTART:20270308T030000Z
+DTEND:20270308T060000Z
+SUMMARY:🎵 Extermination Dismemberment and Organectomy
+TRANSP:TRANSPARENT
+LOCATION:The Starlet Room at Harlow's\, 2708 J street\, Sacramento
+DESCRIPTION:Hard Rock concert\nAlso performing: Vomit Forth\, NecroticGoreB
+ east\n\nTickets: https://seatgeek.com/extermination-dismemberment-tickets/
+ sacramento-california-the-starlet-room-2027-03-07-7-pm/concert/19013098\n\
+ nSource: SeatGeek
 END:VEVENT
 END:VCALENDAR

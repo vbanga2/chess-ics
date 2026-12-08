@@ -13,7 +13,7 @@ DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:🎬 The Debut
 TRANSP:TRANSPARENT
-DESCRIPTION:When Mona Friedman is cast in a bit part at a small community t
+DESCRIPTION:When Mona Friedman is cast in a big part at a small community t
  heater\, she transforms from a shy\, unassuming housewife into a zealous m
  ethod actor willing to do anything to protect the artistic integrity of he
  r…\n\nIn theaters · Rated R · 1 hr 45 min · Music\, Comedy\, Drama\nS
@@ -111,9 +111,9 @@ DTEND;VALUE=DATE:20261226
 SUMMARY:🎬 Werwulf
 TRANSP:TRANSPARENT
 DESCRIPTION:A harrowing tale of devotion\, damnation and the devil within.\
- n\nIn theaters · Rated R · 2 hr · Horror\, Drama\nStarring: Aaron Taylo
- r-Johnson\, Lily-Rose Depp\, Willem Dafoe\nDirector: Robert Eggers\n\nMore
-  info: https://www.themoviedb.org/movie/1421903\n\nSource: TMDB
+ n\nIn theaters · Rated R · 2 hr · Horror\, Drama\, Mystery\nStarring: A
+ aron Taylor-Johnson\, Lily-Rose Depp\, Willem Dafoe\nDirector: Robert Egge
+ rs\n\nMore info: https://www.themoviedb.org/movie/1421903\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-artificial-20270108@chess-ics
@@ -232,11 +232,10 @@ DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:🎬 Sonic the Hedgehog 4
 TRANSP:TRANSPARENT
-DESCRIPTION:When a new threat emerges from a fractured timeline\, Team Soni
- c finds themselves facing an adventure unlike anything they've encountered
-  before.\n\nIn theaters · Rated PG · 2 hr · Comedy\, Action\, Family\nS
- tarring: Ben Schwartz\, Jim Carrey\, Kristen Bell\nDirector: Jeff Fowler\n
- \nMore info: https://www.themoviedb.org/movie/1401586\n\nSource: TMDB
+DESCRIPTION:The fourth installment in the Sonic the Hedgehog film franchise
+ .\n\nIn theaters · Comedy\, Action\, Family\nStarring: Ben Schwartz\, Jim
+  Carrey\, Kristen Bell\nDirector: Jeff Fowler\n\nMore info: https://www.th
+ emoviedb.org/movie/1401586\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-godzilla-x-kong-supernova-20270326@chess-ics
@@ -257,9 +256,12 @@ DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:🎬 Panic Carefully
 TRANSP:TRANSPARENT
-DESCRIPTION:Plot TBA.\n\nIn theaters · Crime\, Thriller\nStarring: Julia R
- oberts\, Brian Tyree Henry\, Elizabeth Olsen\nDirector: Sam Esmail\n\nMore
-  info: https://www.themoviedb.org/movie/1397972\n\nSource: TMDB
+DESCRIPTION:The world population is being threatened by a mysterious masked
+  cyberterrorist who demands to have the system cleansed from being used by
+  the people who never seem to help the helpless.\n\nIn theaters · Crime\,
+  Thriller\nStarring: Julia Roberts\, Brian Tyree Henry\, Elizabeth Olsen\n
+ Director: Sam Esmail\n\nMore info: https://www.themoviedb.org/movie/139797
+ 2\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-star-wars-starfighter-20270528@chess-ics

@@ -7,6 +7,17 @@ X-WR-CALNAME:Big TV Premieres
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:tv-only-murders-in-the-building-season-6-premiere-20261208@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:📺 Only Murders in the Building: Season 6 premiere
+TRANSP:TRANSPARENT
+DESCRIPTION:Three strangers share an obsession with true crime and suddenly
+  find themselves wrapped up in one.\n\nHulu · Comedy\, Mystery\, Crime\n\
+ nMore info: https://www.themoviedb.org/tv/107113\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
 UID:tv-super-wings-season-23-premiere-20261218@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261218
