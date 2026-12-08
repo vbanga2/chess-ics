@@ -1672,8 +1672,8 @@
      "name": "Sindarov, Javokhir",
      "title": "GM",
      "rating": 2782,
-     "score": 6,
-     "played": 11,
+     "score": 7,
+     "played": 12,
      "rank": 1
     },
     {
@@ -1681,23 +1681,24 @@
      "title": "GM",
      "rating": 2710,
      "score": 5,
-     "played": 11,
+     "played": 12,
      "rank": 2
     }
    ],
    "player_count": 2,
    "any_played": true,
-   "as_of": "2026-12-07T22:53:28+00:00",
-   "checked_at": "2026-12-08T10:57:27+00:00"
+   "as_of": "2026-12-08T23:35:14+00:00",
+   "checked_at": "2026-12-08T23:35:14+00:00"
   }
  ],
  "announcements": {
+  "_checked_at": "2026-12-08T23:35:14+00:00",
   "wcc-2026": {
    "start": "2026-11-22",
    "end": "2026-12-12",
    "location": "Cologny",
    "source": "FIDE",
-   "source_url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-10-gukesh-misses-a-chance-to-strike-back/",
+   "source_url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/",
    "label": "World Championship",
    "year": 2026,
    "title": "World Chess Championship 2026"
