@@ -7,19 +7,6 @@ X-WR-CALNAME:Big Video Game Releases
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:games-guns-of-eschaton-20261208@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:🎮 Guns of Eschaton
-TRANSP:TRANSPARENT
-DESCRIPTION:The worlds first soulslike FPS pulls you into an apocalyptic We
- stern by the legendary Viktor Antonov: a land of dust\, blood\, and horror
- .\n\nSeries X|S\, PC\, PS5 · Shooter\, Role-playing (RPG)\nDeveloper: Esc
- hatology Entertainment\n\nMore info: https://www.igdb.com/games/guns-of-es
- chaton\n\nSource: IGDB
-END:VEVENT
-BEGIN:VEVENT
 UID:games-professor-layton-and-the-new-world-of-steam-20261210@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261210
@@ -209,6 +196,18 @@ DESCRIPTION:Shadow of the Road is a story-driven\, turn-based RPG where feu
  dal Japan meets magic and machine.\n\nPC · Role-playing (RPG)\, Strategy\
  , Turn-based strategy (TBS)\nDeveloper: Another Angle Games\n\nMore info: 
  https://www.igdb.com/games/shadow-of-the-road\n\nSource: IGDB
+END:VEVENT
+BEGIN:VEVENT
+UID:games-road-kings-20270311@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:🎮 Road Kings
+TRANSP:TRANSPARENT
+DESCRIPTION:Drive a 40-ton semi hauling cargo across the coastal plains of 
+ the American South\, managing multiple jobs\, trailers\, and routes.\n\nSe
+ ries X|S\, PC\, PS5 · Simulator\, Adventure\nDeveloper: Saber Interactive
+ \n\nMore info: https://www.igdb.com/games/road-kings\n\nSource: IGDB
 END:VEVENT
 BEGIN:VEVENT
 UID:games-exodus-20270407@chess-ics

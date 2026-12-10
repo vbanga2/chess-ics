@@ -7,17 +7,6 @@ X-WR-CALNAME:Big TV Premieres
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:tv-only-murders-in-the-building-season-6-premiere-20261208@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:📺 Only Murders in the Building: Season 6 premiere
-TRANSP:TRANSPARENT
-DESCRIPTION:Three strangers share an obsession with true crime and suddenly
-  find themselves wrapped up in one.\n\nHulu · Comedy\, Mystery\, Crime\n\
- nMore info: https://www.themoviedb.org/tv/107113\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-super-wings-season-23-premiere-20261218@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261218
@@ -28,18 +17,6 @@ DESCRIPTION:An action-packed preschool series about an adorable jet plane n
  amed Jett who travels the world delivering packages to children.\n\niQiyi\
  , Youku · Animation\, Kids\n\nMore info: https://www.themoviedb.org/tv/71
  026\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:tv-will-trent-season-5-premiere-20270105@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-SUMMARY:📺 Will Trent: Season 5 premiere
-TRANSP:TRANSPARENT
-DESCRIPTION:Special Agent Will Trent was abandoned at birth and endured a h
- arsh coming-of-age in Atlanta's overwhelmed foster care system.\n\nABC · 
- Crime\, Drama\, Comedy\n\nMore info: https://www.themoviedb.org/tv/208569\
- n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-the-rookie-season-9-premiere-20270106@chess-ics

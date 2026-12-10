@@ -111,9 +111,10 @@ DTEND;VALUE=DATE:20261226
 SUMMARY:🎬 Werwulf
 TRANSP:TRANSPARENT
 DESCRIPTION:A harrowing tale of devotion\, damnation and the devil within.\
- n\nIn theaters · Rated R · 2 hr · Horror\, Drama\, Mystery\nStarring: A
- aron Taylor-Johnson\, Lily-Rose Depp\, Willem Dafoe\nDirector: Robert Egge
- rs\n\nMore info: https://www.themoviedb.org/movie/1421903\n\nSource: TMDB
+ n\nIn theaters · Rated R · 2 hr 1 min · Horror\, Drama\, Mystery\nStarr
+ ing: Aaron Taylor-Johnson\, Lily-Rose Depp\, Willem Dafoe\nDirector: Rober
+ t Eggers\n\nMore info: https://www.themoviedb.org/movie/1421903\n\nSource:
+  TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-artificial-20270108@chess-ics
@@ -158,19 +159,6 @@ DESCRIPTION:Pulled back into the fight when the Beekeeper organization goes
  rg/movie/1440769\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
-UID:movies-the-take-20270115@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:🎬 The Take
-TRANSP:TRANSPARENT
-DESCRIPTION:A bank guard\, a teller and a master thief play a deadly game o
- f cons and double-crosses.\n\nIn theaters · Rated R · Thriller\, Crime\n
- Starring: Denzel Washington\, Robert Pattinson\, Daisy Edgar-Jones\nDirect
- or: Fernando Meirelles\n\nMore info: https://www.themoviedb.org/movie/7012
- 44\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
 UID:movies-puella-magi-madoka-magica-the-movie-walpurgisnacht-rising-202701
  16@chess-ics
 DTSTAMP:20260101T000000Z
@@ -185,6 +173,20 @@ DESCRIPTION:After the events of Rebellion\, the world appears to be in bala
  org/movie/822653\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
+UID:movies-slayground-20270129@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:🎬 Slayground
+TRANSP:TRANSPARENT
+DESCRIPTION:Scare-actor "Metal Mike" Graves wakes up in a haunted attractio
+ n surrounded by the dead bodies of his co-workers with no memory of how th
+ ey got there.\n\nIn theaters · Rated R · 2 hr 10 min · Action\, Horror\
+ , Thriller\nStarring: Cory Michael Smith\, Chase Sui Wonders\, Sophie Wild
+ e\nDirector: Jeremy Saulnier\n\nMore info: https://www.themoviedb.org/movi
+ e/1442761\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
 UID:movies-ice-age-boiling-point-20270205@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270205
@@ -194,7 +196,7 @@ TRANSP:TRANSPARENT
 DESCRIPTION:A dinosaur-and-lava-filled madcap adventure takes Manny\, Sid\,
   Diego\, Ellie\, Buck\, acorn-obsessed Scrat – this time joined by Baby 
  Scrat and the enormous Jurassic Scrat – and the rest of the herd to visi
- t never…\n\nIn theaters · Rated PG · 1 hr 43 min · Adventure\, Animat
+ t never…\n\nIn theaters · Rated PG · 1 hr 28 min · Adventure\, Animat
  ion\, Family\nStarring: Ray Romano\, John Leguizamo\, Denis Leary\nDirecto
  r: John Donkin\n\nMore info: https://www.themoviedb.org/movie/1384758\n\nS
  ource: TMDB
@@ -232,10 +234,11 @@ DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:🎬 Sonic the Hedgehog 4
 TRANSP:TRANSPARENT
-DESCRIPTION:The fourth installment in the Sonic the Hedgehog film franchise
- .\n\nIn theaters · Comedy\, Action\, Family\nStarring: Ben Schwartz\, Jim
-  Carrey\, Kristen Bell\nDirector: Jeff Fowler\n\nMore info: https://www.th
- emoviedb.org/movie/1401586\n\nSource: TMDB
+DESCRIPTION:Just when life in Green Hills seems back to normal\, a mysterio
+ us hammer-wielding hedgehog named Amy arrives to deliver a warning\; Sonic
+ 's arch nemesis Dr.\n\nIn theaters · Comedy\, Action\, Family\nStarring: 
+ Ben Schwartz\, Jim Carrey\, Kristen Bell\nDirector: Jeff Fowler\n\nMore in
+ fo: https://www.themoviedb.org/movie/1401586\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-godzilla-x-kong-supernova-20270326@chess-ics
@@ -244,10 +247,11 @@ DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:🎬 Godzilla x Kong: Supernova
 TRANSP:TRANSPARENT
-DESCRIPTION:Godzilla and Kong are back\, bigger than ever.\n\nIn theaters 
- · Science Fiction\, Action\, Adventure\nStarring: Kaitlyn Dever\, Dan Ste
- vens\, Jack O'Connell\nDirector: Grant Sputore\n\nMore info: https://www.t
- hemoviedb.org/movie/1288438\n\nSource: TMDB
+DESCRIPTION:When crystalline meteors crash to Earth\, rookie Monarch employ
+ ee Jesse discovers they are the first sign of a far more dangerous cosmic 
+ threat.\n\nIn theaters · Science Fiction\, Action\, Adventure\nStarring: 
+ Kaitlyn Dever\, Jack O'Connell\, Dan Stevens\nDirector: Grant Sputore\n\nM
+ ore info: https://www.themoviedb.org/movie/1288438\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-panic-carefully-20270409@chess-ics
@@ -256,12 +260,12 @@ DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:🎬 Panic Carefully
 TRANSP:TRANSPARENT
-DESCRIPTION:The world population is being threatened by a mysterious masked
-  cyberterrorist who demands to have the system cleansed from being used by
-  the people who never seem to help the helpless.\n\nIn theaters · Crime\,
-  Thriller\nStarring: Julia Roberts\, Brian Tyree Henry\, Elizabeth Olsen\n
- Director: Sam Esmail\n\nMore info: https://www.themoviedb.org/movie/139797
- 2\n\nSource: TMDB
+DESCRIPTION:Investigators and the FBI race to stop a horse-masked cyberterr
+ orist who threatens the world population\, ordering the system to be purge
+ d of elites who refuse to help the vulnerable.\n\nIn theaters · Crime\, T
+ hriller\nStarring: Julia Roberts\, Brian Tyree Henry\, Elizabeth Olsen\nDi
+ rector: Sam Esmail\n\nMore info: https://www.themoviedb.org/movie/1397972\
+ n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-star-wars-starfighter-20270528@chess-ics
