@@ -1585,7 +1585,7 @@
    "women": false,
    "tier": 5,
    "start": "2026-11-24",
-   "end": "2026-12-11",
+   "end": "2026-12-10",
    "tz": "Europe/Zurich",
    "pace": "standard",
    "location": "Geneva, Switzerland",
@@ -1660,11 +1660,6 @@
      "name": "Game 13",
      "starts_at": 1796911200000,
      "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-13/S4C6oJ1k"
-    },
-    {
-     "name": "Game 14",
-     "starts_at": 1796997600000,
-     "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-14/MDkKXuQD"
     }
    ],
    "players": [
@@ -1672,26 +1667,27 @@
      "name": "Sindarov, Javokhir",
      "title": "GM",
      "rating": 2782,
-     "score": 7,
-     "played": 12,
+     "score": 7.5,
+     "played": 13,
      "rank": 1
     },
     {
      "name": "Gukesh D",
      "title": "GM",
      "rating": 2710,
-     "score": 5,
-     "played": 12,
+     "score": 5.5,
+     "played": 13,
      "rank": 2
     }
    ],
    "player_count": 2,
    "any_played": true,
-   "as_of": "2026-12-08T23:35:14+00:00",
-   "checked_at": "2026-12-10T18:14:43+00:00"
+   "as_of": "2026-12-11T09:17:05+00:00",
+   "checked_at": "2026-12-11T09:17:05+00:00"
   }
  ],
  "announcements": {
+  "_checked_at": "2026-12-11T09:17:05+00:00",
   "wcc-2026": {
    "start": "2026-11-22",
    "end": "2026-12-12",
