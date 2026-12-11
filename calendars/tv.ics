@@ -19,6 +19,18 @@ DESCRIPTION:An action-packed preschool series about an adorable jet plane n
  026\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
+UID:tv-will-trent-season-5-premiere-20270105@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:📺 Will Trent: Season 5 premiere
+TRANSP:TRANSPARENT
+DESCRIPTION:Special Agent Will Trent was abandoned at birth and endured a h
+ arsh coming-of-age in Atlanta's overwhelmed foster care system.\n\nABC · 
+ Crime\, Drama\, Comedy\n\nMore info: https://www.themoviedb.org/tv/208569\
+ n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
 UID:tv-the-rookie-season-9-premiere-20270106@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270106
@@ -41,17 +53,5 @@ DESCRIPTION:Join RuPaul\, the world's most famous drag queen\, as the host\
  , mentor and judge for the ultimate in drag queen competitions.\n\nMTV\, L
  ogo · Reality\n\nMore info: https://www.themoviedb.org/tv/8514\n\nSource:
   TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:tv-invincible-season-5-premiere-20270217@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270217
-DTEND;VALUE=DATE:20270218
-SUMMARY:📺 INVINCIBLE: Season 5 premiere
-TRANSP:TRANSPARENT
-DESCRIPTION:Mark Grayson is a normal teenager except for the fact that his 
- father is the most powerful superhero on the planet.\n\nPrime Video · Ani
- mation\, Sci-Fi & Fantasy\, Action & Adventure\n\nMore info: https://www.t
- hemoviedb.org/tv/95557\n\nSource: TMDB
 END:VEVENT
 END:VCALENDAR

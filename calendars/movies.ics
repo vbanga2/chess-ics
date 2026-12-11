@@ -7,19 +7,18 @@ X-WR-CALNAME:Big Movie Releases
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:movies-the-debut-20261211@chess-ics
+UID:movies-ink-20261211@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:🎬 The Debut
+SUMMARY:🎬 INK
 TRANSP:TRANSPARENT
-DESCRIPTION:When Mona Friedman is cast in a big part at a small community t
- heater\, she transforms from a shy\, unassuming housewife into a zealous m
- ethod actor willing to do anything to protect the artistic integrity of he
- r…\n\nIn theaters · Rated R · 1 hr 45 min · Music\, Comedy\, Drama\nS
- tarring: Julianne Moore\, Paul Giamatti\, Halle Bailey\nDirector: Jesse Ei
- senberg\n\nMore info: https://www.themoviedb.org/movie/1391239\n\nSource: 
- TMDB
+DESCRIPTION:After buying a struggling British tabloid in 1969\, mogul Ruper
+ t Murdoch and editor Larry Lamb band together a group of misfits and visio
+ naries to reshape the image of the news industry as we know it.\n\nIn thea
+ ters · Rated R · 1 hr 56 min · Drama\, History\nStarring: Jack O'Connel
+ l\, Guy Pearce\, Claire Foy\nDirector: Danny Boyle\n\nMore info: https://w
+ ww.themoviedb.org/movie/1532610\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-zero-a-d-the-birth-of-christ-20261211@chess-ics
@@ -104,6 +103,21 @@ DESCRIPTION:Our heroes have escaped the ever-changing jungles of Jumanji be
  ww.themoviedb.org/movie/1260649\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
+UID:movies-the-debut-20261225@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:🎬 The Debut
+TRANSP:TRANSPARENT
+DESCRIPTION:When Mona Friedman is cast in a big part at a small community t
+ heater\, she transforms from a shy\, unassuming housewife into a zealous m
+ ethod actor willing to do anything to protect the artistic integrity of he
+ r…\n\nIn theaters · Rated R · 1 hr 45 min · Music\, Comedy\, Drama\nS
+ tarring: Julianne Moore\, Paul Giamatti\, Halle Bailey\nDirector: Jesse Ei
+ senberg\n\nMore info: https://www.themoviedb.org/movie/1391239\n\nSource: 
+ TMDB
+END:VEVENT
+BEGIN:VEVENT
 UID:movies-werwulf-20261225@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261225
@@ -111,10 +125,9 @@ DTEND;VALUE=DATE:20261226
 SUMMARY:🎬 Werwulf
 TRANSP:TRANSPARENT
 DESCRIPTION:A harrowing tale of devotion\, damnation and the devil within.\
- n\nIn theaters · Rated R · 2 hr 1 min · Horror\, Drama\, Mystery\nStarr
- ing: Aaron Taylor-Johnson\, Lily-Rose Depp\, Willem Dafoe\nDirector: Rober
- t Eggers\n\nMore info: https://www.themoviedb.org/movie/1421903\n\nSource:
-  TMDB
+ n\nIn theaters · Rated R · 2 hr · Fantasy\, Horror\nStarring: Aaron Tay
+ lor-Johnson\, Lily-Rose Depp\, Willem Dafoe\nDirector: Robert Eggers\n\nMo
+ re info: https://www.themoviedb.org/movie/1421903\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-artificial-20270108@chess-ics
@@ -130,19 +143,6 @@ DESCRIPTION:In November 2023\, amidst the height of a global AI boom\, Open
  ama\, Comedy\nStarring: Andrew Garfield\, Yura Borisov\, Jason Schwartzman
  \nDirector: Luca Guadagnino\n\nMore info: https://www.themoviedb.org/movie
  /1492198\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-children-of-blood-and-bone-20270115@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:🎬 Children of Blood and Bone
-TRANSP:TRANSPARENT
-DESCRIPTION:In the world of Orïsha\, a young woman goes on a quest to recl
- aim the magic that was violently stolen from her people.\n\nIn theaters ·
-  Rated PG-13 · 2 hr 26 min · Fantasy\, Action\, Adventure\nStarring: Thu
- so Mbedu\, Damson Idris\, Amandla Stenberg\nDirector: Gina Prince-Bythewoo
- d\n\nMore info: https://www.themoviedb.org/movie/621304\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-the-beekeeper-2-20270115@chess-ics
@@ -171,20 +171,6 @@ DESCRIPTION:After the events of Rebellion\, the world appears to be in bala
  ma\, Mystery\nStarring: Aoi Yuki\, Chiwa Saito\, Eri Kitamura\nDirectors: 
  Yukihiro Miyamoto and Akiyuki Shinbo\n\nMore info: https://www.themoviedb.
  org/movie/822653\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-slayground-20270129@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270130
-SUMMARY:🎬 Slayground
-TRANSP:TRANSPARENT
-DESCRIPTION:Scare-actor "Metal Mike" Graves wakes up in a haunted attractio
- n surrounded by the dead bodies of his co-workers with no memory of how th
- ey got there.\n\nIn theaters · Rated R · 2 hr 10 min · Action\, Horror\
- , Thriller\nStarring: Cory Michael Smith\, Chase Sui Wonders\, Sophie Wild
- e\nDirector: Jeremy Saulnier\n\nMore info: https://www.themoviedb.org/movi
- e/1442761\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-ice-age-boiling-point-20270205@chess-ics
@@ -266,6 +252,19 @@ DESCRIPTION:Investigators and the FBI race to stop a horse-masked cyberterr
  hriller\nStarring: Julia Roberts\, Brian Tyree Henry\, Elizabeth Olsen\nDi
  rector: Sam Esmail\n\nMore info: https://www.themoviedb.org/movie/1397972\
  n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:movies-spaceballs-the-new-one-20270423@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:🎬 Spaceballs: The New One
+TRANSP:TRANSPARENT
+DESCRIPTION:Forty years after the events of the first Spaceballs\, the gala
+ xy is once again under threat.\n\nIn theaters · Comedy\, Science Fiction\
+ , Adventure\nStarring: Mel Brooks\, Rick Moranis\, Keke Palmer\nDirector: 
+ Josh Greenbaum\n\nMore info: https://www.themoviedb.org/movie/1306322\n\nS
+ ource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-star-wars-starfighter-20270528@chess-ics

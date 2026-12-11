@@ -20,6 +20,18 @@ DESCRIPTION:Set in America after the end of the Wild West era\, this new ad
  b.com/games/professor-layton-and-the-new-world-of-steam\n\nSource: IGDB
 END:VEVENT
 BEGIN:VEVENT
+UID:games-path-of-exile-2-20261211@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:🎮 Path of Exile 2
+TRANSP:TRANSPARENT
+DESCRIPTION:Path of Exile 2 is a next generation Action RPG created by Grin
+ ding Gear Games.\n\nSeries X|S\, PC\, PS5\, Mac · Role-playing (RPG)\, Ha
+ ck and slash/Beat 'em up\, Adventure\nDeveloper: Grinding Gear Games\n\nMo
+ re info: https://www.igdb.com/games/path-of-exile-2\n\nSource: IGDB
+END:VEVENT
+BEGIN:VEVENT
 UID:games-silver-palace-20261214@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261214
@@ -101,19 +113,6 @@ DESCRIPTION:Ready to die for likes?\n\nPS5 · Adventure\nDeveloper: Firespr
  GDB
 END:VEVENT
 BEGIN:VEVENT
-UID:games-warhammer-40-000-dark-heresy-20270128@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
-SUMMARY:🎮 Warhammer 40\,000: Dark Heresy
-TRANSP:TRANSPARENT
-DESCRIPTION:Become an acolyte of the Inquisition in this grim dark\, party-
- based\, story-driven cRPG.\n\nSeries X|S\, PC\, PS5\, Mac · Role-playing 
- (RPG)\, Strategy\, Turn-based strategy (TBS)\nDeveloper: Owlcat Games\n\nM
- ore info: https://www.igdb.com/games/warhammer-40000-dark-heresy\n\nSource
- : IGDB
-END:VEVENT
-BEGIN:VEVENT
 UID:games-witchbrook-20270128@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270128
@@ -163,15 +162,17 @@ DESCRIPTION:Born from war's flames\, a Phoenix ascends.\n\nSeries X|S\, Swi
  e: IGDB
 END:VEVENT
 BEGIN:VEVENT
-UID:games-gundam-rogue-orbit-20270305@chess-ics
+UID:games-clutch-20270308@chess-ics
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270305
-DTEND;VALUE=DATE:20270306
-SUMMARY:🎮 Gundam Rogue Orbit
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:🎮 Clutch
 TRANSP:TRANSPARENT
-DESCRIPTION:Become the pilot you were born to be.\n\nSeries X|S\, PC\, PS5 
- · Shooter\, Adventure\nDeveloper: Bandai Namco Studios\n\nMore info: http
- s://www.igdb.com/games/gundam-rogue-orbit\n\nSource: IGDB
+DESCRIPTION:Clutch is a cinematic\, open-world\, action-driving game from t
+ he team at Maverick Games - lead by former Forza Horizon Creative Director
+ \, Mike Brown\, and other senior leads on the franchise.\n\nSeries X|S\, P
+ C\, PS5 · Racing\nDeveloper: Maverick Games\n\nMore info: https://www.igd
+ b.com/games/clutch--1\n\nSource: IGDB
 END:VEVENT
 BEGIN:VEVENT
 UID:games-grave-seasons-20270309@chess-ics
@@ -186,28 +187,28 @@ DESCRIPTION:Grave Seasons is a supernatural murder-mystery farming simulato
  grave-seasons\n\nSource: IGDB
 END:VEVENT
 BEGIN:VEVENT
-UID:games-shadow-of-the-road-20270310@chess-ics
+UID:games-the-duskbloods-20270318@chess-ics
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270310
-DTEND;VALUE=DATE:20270311
-SUMMARY:🎮 Shadow of the Road
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:🎮 The Duskbloods
 TRANSP:TRANSPARENT
-DESCRIPTION:Shadow of the Road is a story-driven\, turn-based RPG where feu
- dal Japan meets magic and machine.\n\nPC · Role-playing (RPG)\, Strategy\
- , Turn-based strategy (TBS)\nDeveloper: Another Angle Games\n\nMore info: 
- https://www.igdb.com/games/shadow-of-the-road\n\nSource: IGDB
+DESCRIPTION:An online multiplayer PvPvE game where players vie for supremac
+ y among themselves and against challenging foes.\n\nSwitch 2\nDeveloper: F
+ romSoftware\n\nMore info: https://www.igdb.com/games/the-duskbloods\n\nSou
+ rce: IGDB
 END:VEVENT
 BEGIN:VEVENT
-UID:games-road-kings-20270311@chess-ics
+UID:games-spyro-a-realm-beyond-20270402@chess-ics
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270311
-DTEND;VALUE=DATE:20270312
-SUMMARY:🎮 Road Kings
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:🎮 Spyro: A Realm Beyond
 TRANSP:TRANSPARENT
-DESCRIPTION:Drive a 40-ton semi hauling cargo across the coastal plains of 
- the American South\, managing multiple jobs\, trailers\, and routes.\n\nSe
- ries X|S\, PC\, PS5 · Simulator\, Adventure\nDeveloper: Saber Interactive
- \n\nMore info: https://www.igdb.com/games/road-kings\n\nSource: IGDB
+DESCRIPTION:Take flight in a brand-new journey through a strange and wondro
+ us realm.\n\nSeries X|S\, Switch 2\, PC\, PS5 · Platform\, Adventure\nDev
+ eloper: Toys for Bob\n\nMore info: https://www.igdb.com/games/spyro-a-real
+ m-beyond\n\nSource: IGDB
 END:VEVENT
 BEGIN:VEVENT
 UID:games-exodus-20270407@chess-ics
@@ -222,16 +223,16 @@ DESCRIPTION:Step forward into Exodus — a cinematic\, single-player action
  ore info: https://www.igdb.com/games/exodus--5\n\nSource: IGDB
 END:VEVENT
 BEGIN:VEVENT
-UID:games-mariachi-legends-20270427@chess-ics
+UID:games-lords-of-the-fallen-ii-20270429@chess-ics
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270427
-DTEND;VALUE=DATE:20270428
-SUMMARY:🎮 Mariachi Legends
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:🎮 Lords of the Fallen II
 TRANSP:TRANSPARENT
-DESCRIPTION:Mariachi Legends is an action-packed mystery Metroidvania game.
- \n\nSeries X|S\, PC\, PS5\, Switch · Platform\, Adventure\, Indie\nDevelo
- per: Halberd Studios\n\nMore info: https://www.igdb.com/games/mariachi-leg
- ends\n\nSource: IGDB
+DESCRIPTION:Lords of the Fallen 2\, the highly anticipated sequel to the ga
+ me released in 2023\, is set to arrive in 2026.\n\nSeries X|S\, Switch 2\,
+  PC\, PS5 · Role-playing (RPG)\, Adventure\nDeveloper: CI Games\n\nMore i
+ nfo: https://www.igdb.com/games/lords-of-the-fallen-ii\n\nSource: IGDB
 END:VEVENT
 BEGIN:VEVENT
 UID:games-god-of-war-laufey-20270520@chess-ics
