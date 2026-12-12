@@ -19,18 +19,6 @@ DESCRIPTION:An action-packed preschool series about an adorable jet plane n
  026\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-will-trent-season-5-premiere-20270105@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-SUMMARY:📺 Will Trent: Season 5 premiere
-TRANSP:TRANSPARENT
-DESCRIPTION:Special Agent Will Trent was abandoned at birth and endured a h
- arsh coming-of-age in Atlanta's overwhelmed foster care system.\n\nABC · 
- Crime\, Drama\, Comedy\n\nMore info: https://www.themoviedb.org/tv/208569\
- n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-the-rookie-season-9-premiere-20270106@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270106
@@ -53,5 +41,17 @@ DESCRIPTION:Join RuPaul\, the world's most famous drag queen\, as the host\
  , mentor and judge for the ultimate in drag queen competitions.\n\nMTV\, L
  ogo · Reality\n\nMore info: https://www.themoviedb.org/tv/8514\n\nSource:
   TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-blue-eye-samurai-season-2-premiere-20270119@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:📺 BLUE EYE SAMURAI: Season 2 premiere
+TRANSP:TRANSPARENT
+DESCRIPTION:Driven by a dream of revenge against those who made her an outc
+ ast in Edo-period Japan\, a young warrior cuts a bloody path toward her de
+ stiny.\n\nNetflix · Action & Adventure\, Animation\n\nMore info: https://
+ www.themoviedb.org/tv/225180\n\nSource: TMDB
 END:VEVENT
 END:VCALENDAR

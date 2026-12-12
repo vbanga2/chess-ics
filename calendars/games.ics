@@ -7,19 +7,6 @@ X-WR-CALNAME:Big Video Game Releases
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:games-professor-layton-and-the-new-world-of-steam-20261210@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:🎮 Professor Layton and the New World of Steam
-TRANSP:TRANSPARENT
-DESCRIPTION:Set in America after the end of the Wild West era\, this new ad
- venture takes place in Steam Bison\, a remarkable town of invention transf
- ormed by rapid advances in steam technology.\n\nSwitch 2\, PC\, PS5\, Swit
- ch · Puzzle\, Adventure\nDeveloper: LEVEL-5\n\nMore info: https://www.igd
- b.com/games/professor-layton-and-the-new-world-of-steam\n\nSource: IGDB
-END:VEVENT
-BEGIN:VEVENT
 UID:games-path-of-exile-2-20261211@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261211
@@ -62,9 +49,9 @@ DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:🎮 Ananta
 TRANSP:TRANSPARENT
-DESCRIPTION:Take on the role of an elite Agent within the A.C.D.\n\nAndroid
- \, PC\, iOS\, PS5 · Role-playing (RPG)\, Adventure\nDeveloper: Naked Rain
- \n\nMore info: https://www.igdb.com/games/ananta\n\nSource: IGDB
+DESCRIPTION:Welcome to Ananta\, an Urban Open World RPG.\n\nAndroid\, PC\, 
+ iOS\, PS5 · Role-playing (RPG)\, Adventure\nDeveloper: Naked Rain\n\nMore
+  info: https://www.igdb.com/games/ananta\n\nSource: IGDB
 END:VEVENT
 BEGIN:VEVENT
 UID:games-stranger-than-heaven-20270115@chess-ics
@@ -111,6 +98,19 @@ TRANSP:TRANSPARENT
 DESCRIPTION:Ready to die for likes?\n\nPS5 · Adventure\nDeveloper: Firespr
  ite Ltd\n\nMore info: https://www.igdb.com/games/until-dawn-2\n\nSource: I
  GDB
+END:VEVENT
+BEGIN:VEVENT
+UID:games-warhammer-40-000-dark-heresy-20270128@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:🎮 Warhammer 40\,000: Dark Heresy
+TRANSP:TRANSPARENT
+DESCRIPTION:Become an acolyte of the Inquisition in this grim dark\, party-
+ based\, story-driven cRPG.\n\nSeries X|S\, PC\, PS5\, Mac · Role-playing 
+ (RPG)\, Strategy\, Turn-based strategy (TBS)\nDeveloper: Owlcat Games\n\nM
+ ore info: https://www.igdb.com/games/warhammer-40000-dark-heresy\n\nSource
+ : IGDB
 END:VEVENT
 BEGIN:VEVENT
 UID:games-witchbrook-20270128@chess-ics

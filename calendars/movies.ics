@@ -75,6 +75,19 @@ DESCRIPTION:Red faces his greatest challenge yet—surviving fatherhood…
  300926\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
+UID:movies-king-20261224@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:🎬 King
+TRANSP:TRANSPARENT
+DESCRIPTION:Mentor and disciple embark on a perilous journey\, pushing thei
+ r survival skills to the limit against overwhelming odds and unforgiving e
+ nvironments.\n\nIn theaters · 3 hr 17 min · Action\, Thriller\nStarring:
+  Shah Rukh Khan\, Suhana Khan\, Deepika Padukone\nDirector: Siddharth Anan
+ d\n\nMore info: https://www.themoviedb.org/movie/1145110\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
 UID:movies-coward-20261225@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261225
@@ -125,9 +138,9 @@ DTEND;VALUE=DATE:20261226
 SUMMARY:🎬 Werwulf
 TRANSP:TRANSPARENT
 DESCRIPTION:A harrowing tale of devotion\, damnation and the devil within.\
- n\nIn theaters · Rated R · 2 hr · Fantasy\, Horror\nStarring: Aaron Tay
- lor-Johnson\, Lily-Rose Depp\, Willem Dafoe\nDirector: Robert Eggers\n\nMo
- re info: https://www.themoviedb.org/movie/1421903\n\nSource: TMDB
+ n\nIn theaters · Rated R · 2 hr 1 min · Horror\nStarring: Aaron Taylor-
+ Johnson\, Lily-Rose Depp\, Willem Dafoe\nDirector: Robert Eggers\n\nMore i
+ nfo: https://www.themoviedb.org/movie/1421903\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-artificial-20270108@chess-ics
@@ -223,8 +236,8 @@ TRANSP:TRANSPARENT
 DESCRIPTION:Just when life in Green Hills seems back to normal\, a mysterio
  us hammer-wielding hedgehog named Amy arrives to deliver a warning\; Sonic
  's arch nemesis Dr.\n\nIn theaters · Comedy\, Action\, Family\nStarring: 
- Ben Schwartz\, Jim Carrey\, Kristen Bell\nDirector: Jeff Fowler\n\nMore in
- fo: https://www.themoviedb.org/movie/1401586\n\nSource: TMDB
+ Ben Schwartz\, Jim Carrey\, Colleen O'Shaughnessey\nDirector: Jeff Fowler\
+ n\nMore info: https://www.themoviedb.org/movie/1401586\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-godzilla-x-kong-supernova-20270326@chess-ics
@@ -238,20 +251,6 @@ DESCRIPTION:When crystalline meteors crash to Earth\, rookie Monarch employ
  threat.\n\nIn theaters · Science Fiction\, Action\, Adventure\nStarring: 
  Kaitlyn Dever\, Jack O'Connell\, Dan Stevens\nDirector: Grant Sputore\n\nM
  ore info: https://www.themoviedb.org/movie/1288438\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-panic-carefully-20270409@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270409
-DTEND;VALUE=DATE:20270410
-SUMMARY:🎬 Panic Carefully
-TRANSP:TRANSPARENT
-DESCRIPTION:Investigators and the FBI race to stop a horse-masked cyberterr
- orist who threatens the world population\, ordering the system to be purge
- d of elites who refuse to help the vulnerable.\n\nIn theaters · Crime\, T
- hriller\nStarring: Julia Roberts\, Brian Tyree Henry\, Elizabeth Olsen\nDi
- rector: Sam Esmail\n\nMore info: https://www.themoviedb.org/movie/1397972\
- n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-spaceballs-the-new-one-20270423@chess-ics
