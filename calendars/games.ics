@@ -7,18 +7,6 @@ X-WR-CALNAME:Big Video Game Releases
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:games-path-of-exile-2-20261211@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:🎮 Path of Exile 2
-TRANSP:TRANSPARENT
-DESCRIPTION:Path of Exile 2 is a next generation Action RPG created by Grin
- ding Gear Games.\n\nSeries X|S\, PC\, PS5\, Mac · Role-playing (RPG)\, Ha
- ck and slash/Beat 'em up\, Adventure\nDeveloper: Grinding Gear Games\n\nMo
- re info: https://www.igdb.com/games/path-of-exile-2\n\nSource: IGDB
-END:VEVENT
-BEGIN:VEVENT
 UID:games-silver-palace-20261214@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261214
@@ -221,6 +209,18 @@ DESCRIPTION:Step forward into Exodus — a cinematic\, single-player action
   RPG set in a new\, far-future sci-fi universe.\n\nSeries X|S\, PC\, PS5 
  · Role-playing (RPG)\, Adventure\nDeveloper: Archetype Entertainment\n\nM
  ore info: https://www.igdb.com/games/exodus--5\n\nSource: IGDB
+END:VEVENT
+BEGIN:VEVENT
+UID:games-mariachi-legends-20270427@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:🎮 Mariachi Legends
+TRANSP:TRANSPARENT
+DESCRIPTION:Mariachi Legends is an action-packed mystery Metroidvania game.
+ \n\nSeries X|S\, PC\, PS5\, Switch · Platform\, Adventure\, Indie\nDevelo
+ per: Halberd Studios\n\nMore info: https://www.igdb.com/games/mariachi-leg
+ ends\n\nSource: IGDB
 END:VEVENT
 BEGIN:VEVENT
 UID:games-lords-of-the-fallen-ii-20270429@chess-ics

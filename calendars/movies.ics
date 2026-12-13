@@ -7,32 +7,6 @@ X-WR-CALNAME:Big Movie Releases
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:movies-ink-20261211@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:🎬 INK
-TRANSP:TRANSPARENT
-DESCRIPTION:After buying a struggling British tabloid in 1969\, mogul Ruper
- t Murdoch and editor Larry Lamb band together a group of misfits and visio
- naries to reshape the image of the news industry as we know it.\n\nIn thea
- ters · Rated R · 1 hr 56 min · Drama\, History\nStarring: Jack O'Connel
- l\, Guy Pearce\, Claire Foy\nDirector: Danny Boyle\n\nMore info: https://w
- ww.themoviedb.org/movie/1532610\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-zero-a-d-the-birth-of-christ-20261211@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:🎬 Zero A.D.: The Birth of Christ
-TRANSP:TRANSPARENT
-DESCRIPTION:A star rises over Bethlehem as Christ is born.\n\nIn theaters 
- · Rated PG-13 · 1 hr 55 min · Drama\, Thriller\nStarring: Deva Cassel\,
-  Jamie Ward\, Jim Caviezel\nDirector: Alejandro Monteverde\n\nMore info: h
- ttps://www.themoviedb.org/movie/1408207\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
 UID:movies-avengers-doomsday-20261218@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261218
@@ -60,19 +34,6 @@ DESCRIPTION:Nearly two decades after he seized control of the Imperium\, Pa
  on\, Adventure\nStarring: Timothée Chalamet\, Zendaya\, Jason Momoa\nDire
  ctor: Denis Villeneuve\n\nMore info: https://www.themoviedb.org/movie/1170
  608\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-the-angry-birds-movie-3-20261223@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:🎬 The Angry Birds Movie 3
-TRANSP:TRANSPARENT
-DESCRIPTION:Red faces his greatest challenge yet—surviving fatherhood… 
- while saving the world.\n\nIn theaters · Rated PG · 1 hr 36 min · Adven
- ture\, Animation\, Comedy\nStarring: Jason Sudeikis\, Josh Gad\, Danny McB
- ride\nDirector: John Rice\n\nMore info: https://www.themoviedb.org/movie/1
- 300926\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-king-20261224@chess-ics
@@ -116,6 +77,20 @@ DESCRIPTION:Our heroes have escaped the ever-changing jungles of Jumanji be
  ww.themoviedb.org/movie/1260649\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
+UID:movies-mr-irrelevant-20261225@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:🎬 Mr. Irrelevant
+TRANSP:TRANSPARENT
+DESCRIPTION:The last player selected in the 1983 NFL draft by the New York 
+ Giants\, underdog John Tuggle defies expectations on and off the field for
+  head coach Bill Parcells\, his newfound love\, and his team\, proving tha
+ t…\n\nIn theaters · Rated PG-13 · 2 hr 5 min · Drama\nStarring: David
+  Corenswet\, Isabel May\, Michael Shannon\nDirector: Jonathan Levine\n\nMo
+ re info: https://www.themoviedb.org/movie/1372443\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
 UID:movies-the-debut-20261225@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261225
@@ -138,9 +113,9 @@ DTEND;VALUE=DATE:20261226
 SUMMARY:🎬 Werwulf
 TRANSP:TRANSPARENT
 DESCRIPTION:A harrowing tale of devotion\, damnation and the devil within.\
- n\nIn theaters · Rated R · 2 hr 1 min · Horror\nStarring: Aaron Taylor-
- Johnson\, Lily-Rose Depp\, Willem Dafoe\nDirector: Robert Eggers\n\nMore i
- nfo: https://www.themoviedb.org/movie/1421903\n\nSource: TMDB
+ n\nIn theaters · Rated R · 2 hr · Horror\nStarring: Aaron Taylor-Johnso
+ n\, Lily-Rose Depp\, Willem Dafoe\nDirector: Robert Eggers\n\nMore info: h
+ ttps://www.themoviedb.org/movie/1421903\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-artificial-20270108@chess-ics
@@ -156,6 +131,19 @@ DESCRIPTION:In November 2023\, amidst the height of a global AI boom\, Open
  ama\, Comedy\nStarring: Andrew Garfield\, Yura Borisov\, Jason Schwartzman
  \nDirector: Luca Guadagnino\n\nMore info: https://www.themoviedb.org/movie
  /1492198\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:movies-children-of-blood-and-bone-20270115@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🎬 Children of Blood and Bone
+TRANSP:TRANSPARENT
+DESCRIPTION:In the world of Orïsha\, a young woman goes on a quest to recl
+ aim the magic that was violently stolen from her people.\n\nIn theaters ·
+  Rated PG-13 · 2 hr 26 min · Fantasy\, Action\, Adventure\nStarring: Thu
+ so Mbedu\, Damson Idris\, Amandla Stenberg\nDirector: Gina Prince-Bythewoo
+ d\n\nMore info: https://www.themoviedb.org/movie/621304\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-the-beekeeper-2-20270115@chess-ics
@@ -186,21 +174,6 @@ DESCRIPTION:After the events of Rebellion\, the world appears to be in bala
  org/movie/822653\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
-UID:movies-ice-age-boiling-point-20270205@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270206
-SUMMARY:🎬 Ice Age: Boiling Point
-TRANSP:TRANSPARENT
-DESCRIPTION:A dinosaur-and-lava-filled madcap adventure takes Manny\, Sid\,
-  Diego\, Ellie\, Buck\, acorn-obsessed Scrat – this time joined by Baby 
- Scrat and the enormous Jurassic Scrat – and the rest of the herd to visi
- t never…\n\nIn theaters · Rated PG · 1 hr 28 min · Adventure\, Animat
- ion\, Family\nStarring: Ray Romano\, John Leguizamo\, Denis Leary\nDirecto
- r: John Donkin\n\nMore info: https://www.themoviedb.org/movie/1384758\n\nS
- ource: TMDB
-END:VEVENT
-BEGIN:VEVENT
 UID:movies-narnia-the-magician-s-nephew-20270212@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270212
@@ -227,17 +200,18 @@ DESCRIPTION:After years of maneuvering the canal-ridden\, superstitious cit
  464\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
-UID:movies-sonic-the-hedgehog-4-20270319@chess-ics
+UID:movies-sonic-the-hedgehog-4-20270315@chess-ics
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270320
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
 SUMMARY:🎬 Sonic the Hedgehog 4
 TRANSP:TRANSPARENT
 DESCRIPTION:Just when life in Green Hills seems back to normal\, a mysterio
  us hammer-wielding hedgehog named Amy arrives to deliver a warning\; Sonic
- 's arch nemesis Dr.\n\nIn theaters · Comedy\, Action\, Family\nStarring: 
- Ben Schwartz\, Jim Carrey\, Colleen O'Shaughnessey\nDirector: Jeff Fowler\
- n\nMore info: https://www.themoviedb.org/movie/1401586\n\nSource: TMDB
+ 's arch nemesis Dr.\n\nIn theaters · Rated PG · Comedy\, Action\, Family
+ \nStarring: Ben Schwartz\, Jim Carrey\, Colleen O'Shaughnessey\nDirector: 
+ Jeff Fowler\n\nMore info: https://www.themoviedb.org/movie/1401586\n\nSour
+ ce: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-godzilla-x-kong-supernova-20270326@chess-ics
@@ -251,6 +225,35 @@ DESCRIPTION:When crystalline meteors crash to Earth\, rookie Monarch employ
  threat.\n\nIn theaters · Science Fiction\, Action\, Adventure\nStarring: 
  Kaitlyn Dever\, Jack O'Connell\, Dan Stevens\nDirector: Grant Sputore\n\nM
  ore info: https://www.themoviedb.org/movie/1288438\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:movies-the-apothecary-diaries-the-late-lady-s-treasure-20270326@chess-i
+ cs
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:🎬 The Apothecary Diaries: The Late Lady's Treasure
+TRANSP:TRANSPARENT
+DESCRIPTION:The emperor gives Jinshi an order: He must grant the final wish
+  of a concubine who passed away five years ago by returning her to her hom
+ eland.\n\nIn theaters · 1 hr 59 min · Animation\, Drama\, Mystery\nStarr
+ ing: Aoi Yuki\, Takeo Otsuka\, Katsuyuki Konishi\nDirector: Norihiro Nagan
+ uma\n\nMore info: https://www.themoviedb.org/movie/1566920\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:movies-not-alone-20270416@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:🎬 Not Alone
+TRANSP:TRANSPARENT
+DESCRIPTION:While preparing for a revolutionary space launch\, an introvert
+ ed rocket mechanic and a brilliant astro-botanist spark an unexpected roma
+ nce—only for three runaway aliens to crash-land in his home\, looking fo
+ r a ride…\n\nIn theaters · Animation\, Comedy\, Family\nStarring: Timot
+ hée Chalamet\, Selena Gomez\, Rob Brydon\nDirectors: Eric Guillon and Cla
+ ire Dodgson\n\nMore info: https://www.themoviedb.org/movie/1718699\n\nSour
+ ce: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-spaceballs-the-new-one-20270423@chess-ics
