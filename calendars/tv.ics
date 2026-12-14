@@ -54,16 +54,4 @@ DESCRIPTION:Join RuPaul\, the world's most famous drag queen\, as the host\
  ogo · Reality\n\nMore info: https://www.themoviedb.org/tv/8514\n\nSource:
   TMDB
 END:VEVENT
-BEGIN:VEVENT
-UID:tv-blue-eye-samurai-season-2-premiere-20270119@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
-SUMMARY:📺 BLUE EYE SAMURAI: Season 2 premiere
-TRANSP:TRANSPARENT
-DESCRIPTION:Driven by a dream of revenge against those who made her an outc
- ast in Edo-period Japan\, a young warrior cuts a bloody path toward her de
- stiny.\n\nNetflix · Action & Adventure\, Animation\n\nMore info: https://
- www.themoviedb.org/tv/225180\n\nSource: TMDB
-END:VEVENT
 END:VCALENDAR
