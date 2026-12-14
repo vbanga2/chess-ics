@@ -1687,12 +1687,13 @@
   }
  ],
  "announcements": {
+  "_checked_at": "2026-12-14T00:56:23+00:00",
   "wcc-2026": {
    "start": "2026-11-22",
    "end": "2026-12-12",
-   "location": "Cologny",
+   "location": "Geneva, Switzerland",
    "source": "FIDE",
-   "source_url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/",
+   "source_url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-a-new-chapter-in-chess-history-closes-under-the-sign-of-science/",
    "label": "World Championship",
    "year": 2026,
    "title": "World Chess Championship 2026"
