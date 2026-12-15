@@ -7,6 +7,18 @@ X-WR-CALNAME:Big TV Premieres
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:tv-esref-tek-series-premiere-20261215@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:📺 Esref Tek (series premiere)
+TRANSP:TRANSPARENT
+DESCRIPTION:Set before the events of Eşref Rüya\, Eşref Tek follows Eşr
+ ef’s early years in the criminal underworld and his alliance with Kadir.
+ \n\nPrime Video · Action & Adventure\, Crime\n\nMore info: https://www.th
+ emoviedb.org/tv/337372\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
 UID:tv-super-wings-season-23-premiere-20261218@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261218
@@ -53,5 +65,30 @@ DESCRIPTION:Join RuPaul\, the world's most famous drag queen\, as the host\
  , mentor and judge for the ultimate in drag queen competitions.\n\nMTV\, L
  ogo · Reality\n\nMore info: https://www.themoviedb.org/tv/8514\n\nSource:
   TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-dimension-20-season-32-premiere-20270113@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:📺 Dimension 20: Season 32 premiere
+TRANSP:TRANSPARENT
+DESCRIPTION:Heed the call of adventure and enter Dimension 20 where Game Ma
+ ster Brennan Lee Mulligan\, joined by comedians and pro gamers\, blends co
+ medy with tabletop RPGs.\n\nDropout · Sci-Fi & Fantasy\, Comedy\, Reality
+ \n\nMore info: https://www.themoviedb.org/tv/89180\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-the-voice-season-31-premiere-20270201@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:📺 The Voice: Season 31 premiere
+TRANSP:TRANSPARENT
+DESCRIPTION:The strongest vocalists from across the United states compete i
+ n a blockbusters vocal competition\, the winner becomes “The Voice.” T
+ he show's innovative format features four stages of competition: the blind
+  auditions\,…\n\nNBC · Reality\n\nMore info: https://www.themoviedb.org
+ /tv/37678\n\nSource: TMDB
 END:VEVENT
 END:VCALENDAR

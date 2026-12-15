@@ -7,18 +7,6 @@ X-WR-CALNAME:Big Video Game Releases
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:games-silver-palace-20261214@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:🎮 Silver Palace
-TRANSP:TRANSPARENT
-DESCRIPTION:Silver Palace is an upcoming open‑world detective action‑ad
- venture RPG developed by Silver Studio and published by Elementa worldwide
- .\n\nAndroid\, PC\, iOS\, PS5 · Role-playing (RPG)\, Adventure\n\nMore in
- fo: https://www.igdb.com/games/silver-palace\n\nSource: IGDB
-END:VEVENT
-BEGIN:VEVENT
 UID:games-armatus-20270107@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270107
@@ -148,6 +136,17 @@ DESCRIPTION:Born from war's flames\, a Phoenix ascends.\n\nSeries X|S\, Swi
  tch 2\, PC\, PS5 · Role-playing (RPG)\, Adventure\nDeveloper: Team NINJA\
  n\nMore info: https://www.igdb.com/games/wo-long-2-wings-of-ember\n\nSourc
  e: IGDB
+END:VEVENT
+BEGIN:VEVENT
+UID:games-gundam-rogue-orbit-20270305@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:🎮 Gundam Rogue Orbit
+TRANSP:TRANSPARENT
+DESCRIPTION:Become the pilot you were born to be.\n\nSeries X|S\, PC\, PS5 
+ · Shooter\, Adventure\nDeveloper: Bandai Namco Studios\n\nMore info: http
+ s://www.igdb.com/games/gundam-rogue-orbit\n\nSource: IGDB
 END:VEVENT
 BEGIN:VEVENT
 UID:games-clutch-20270308@chess-ics

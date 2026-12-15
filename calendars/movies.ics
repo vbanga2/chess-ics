@@ -96,7 +96,7 @@ DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:🎬 The Debut
 TRANSP:TRANSPARENT
-DESCRIPTION:When Mona Friedman is cast in a big part at a small community t
+DESCRIPTION:When Mona Friedman is cast in a bit part at a small community t
  heater\, she transforms from a shy\, unassuming housewife into a zealous m
  ethod actor willing to do anything to protect the artistic integrity of he
  r…\n\nIn theaters · Rated R · 1 hr 45 min · Music\, Comedy\, Drama\nS
@@ -255,6 +255,19 @@ DESCRIPTION:Forty years after the events of the first Spaceballs\, the gala
  ource: TMDB
 END:VEVENT
 BEGIN:VEVENT
+UID:movies-how-to-train-your-dragon-2-20270521@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:🎬 How to Train Your Dragon 2
+TRANSP:TRANSPARENT
+DESCRIPTION:Two years after Hiccup\, Toothless\, Astrid\, and their friends
+  united Vikings and dragons\, harmony reigns on the island of Berk.\n\nIn 
+ theaters · Fantasy\, Family\, Action\nStarring: Mason Thames\, Nico Parke
+ r\, Cate Blanchett\nDirector: Dean DeBlois\n\nMore info: https://www.themo
+ viedb.org/movie/1458319\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
 UID:movies-star-wars-starfighter-20270528@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270528
@@ -267,18 +280,5 @@ DESCRIPTION:When cynical rogue Kade Auberon is confronted by his mysterious
  Adventure\, Action\nStarring: Ryan Gosling\, Flynn Gray\, Mia Goth\nDirect
  or: Shawn Levy\n\nMore info: https://www.themoviedb.org/movie/1417668\n\nS
  ource: TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-how-to-train-your-dragon-2-20270611@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270611
-DTEND;VALUE=DATE:20270612
-SUMMARY:🎬 How to Train Your Dragon 2
-TRANSP:TRANSPARENT
-DESCRIPTION:Two years after Hiccup\, Toothless\, Astrid\, and their friends
-  united Vikings and dragons\, harmony reigns on the island of Berk.\n\nIn 
- theaters · Fantasy\, Family\, Action\nStarring: Mason Thames\, Nico Parke
- r\, Cate Blanchett\nDirector: Dean DeBlois\n\nMore info: https://www.themo
- viedb.org/movie/1458319\n\nSource: TMDB
 END:VEVENT
 END:VCALENDAR
