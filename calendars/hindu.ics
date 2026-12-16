@@ -659,10 +659,10 @@ DESCRIPTION:Great Night of Shiva.\n\nDevotees fast\, keep an all-night vigi
  arch=Maha+Shivaratri&go=Go
 END:VEVENT
 BEGIN:VEVENT
-UID:hindu-holika-dahan-20270321@chess-ics
+UID:hindu-holika-dahan-20270322@chess-ics
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270321
-DTEND;VALUE=DATE:20270322
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
 SUMMARY:🕉 Holika Dahan
 TRANSP:TRANSPARENT
 DESCRIPTION:Bonfire night before Holi\, recalling the burning of the demone
@@ -672,10 +672,10 @@ DESCRIPTION:Bonfire night before Holi\, recalling the burning of the demone
  go=Go
 END:VEVENT
 BEGIN:VEVENT
-UID:hindu-holi-20270322@chess-ics
+UID:hindu-holi-20270323@chess-ics
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270322
-DTEND;VALUE=DATE:20270323
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
 SUMMARY:🕉 Holi
 TRANSP:TRANSPARENT
 DESCRIPTION:Festival of colors celebrating spring and good over evil.\n\nPe

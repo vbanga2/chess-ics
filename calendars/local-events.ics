@@ -19,54 +19,6 @@ DESCRIPTION:Concert\n\nTickets: https://seatgeek.com/immaginarium-tickets/s
  15\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-pro-am-showcase-20261215@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T030000Z
-DTEND:20261216T050000Z
-SUMMARY:🎤 Pro-AM Showcase
-TRANSP:TRANSPARENT
-LOCATION:Laughs Unlimited Comedy Club and Lounge\, 1207 Front Street\, Sacr
- amento
-DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/pro-am-showcase-ti
- ckets/comedy/2026-12-15-7-pm/18273410\n\nSource: SeatGeek
-END:VEVENT
-BEGIN:VEVENT
-UID:local-events-olivia-rodrigo-with-devon-again-20261215@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T030000Z
-DTEND:20261216T060000Z
-SUMMARY:🎵 Olivia Rodrigo with Devon Again
-TRANSP:TRANSPARENT
-LOCATION:Golden 1 Center\, 500 David J Stern Walk\, Sacramento
-DESCRIPTION:Pop concert\n\nTickets: https://seatgeek.com/olivia-rodrigo-tic
- kets/sacramento-california-golden-1-center-2026-12-15-7-pm/concert/1821171
- 7\n\nSource: SeatGeek
-END:VEVENT
-BEGIN:VEVENT
-UID:local-events-sacramento-comedy-showcase-20261215@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T033000Z
-DTEND:20261216T053000Z
-SUMMARY:🎤 Sacramento Comedy Showcase
-TRANSP:TRANSPARENT
-LOCATION:Punch Line Sacramento\, 2100 Arden Way\, Sacramento
-DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/sacramento-comedy-
- showcase-tickets/comedy/2026-12-15-7-30-pm/18515314\n\nSource: SeatGeek
-END:VEVENT
-BEGIN:VEVENT
-UID:local-events-remember-when-the-ultimate-tribute-to-alan-jackson-2026121
- 5@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T040000Z
-DTEND:20261216T070000Z
-SUMMARY:🎵 Remember When - The Ultimate Tribute to Alan Jackson
-TRANSP:TRANSPARENT
-LOCATION:Crest Theatre\, 1013 K Street\, Sacramento
-DESCRIPTION:Concert\n\nTickets: https://seatgeek.com/remember-when-the-ulti
- mate-tribute-to-alan-jackson-tickets/sacramento-california-crest-theatre-2
- 026-12-15-8-pm/concert/18188988\n\nSource: SeatGeek
-END:VEVENT
-BEGIN:VEVENT
 UID:local-events-immaginarium-20261217@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261217
@@ -3827,5 +3779,29 @@ LOCATION:Crest Theatre\, 1013 K Street\, Sacramento
 DESCRIPTION:Pop concert\n\nTickets: https://seatgeek.com/the-black-jacket-s
  ymphony-tickets/sacramento-california-crest-theatre-2027-03-14-4-pm/concer
  t/18507450\n\nSource: SeatGeek
+END:VEVENT
+BEGIN:VEVENT
+UID:local-events-mod-sun-20270315@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART:20270316T020000Z
+DTEND:20270316T050000Z
+SUMMARY:🎵 Mod Sun
+TRANSP:TRANSPARENT
+LOCATION:Goldfield Trading Post - Roseville\, 238 Vernon St\, Roseville
+DESCRIPTION:Hip-hop concert\n\nTickets: https://seatgeek.com/mod-sun-ticket
+ s/roseville-california-goldfield-trading-post-roseville-2027-03-15-7-pm/co
+ ncert/18830409\n\nSource: SeatGeek
+END:VEVENT
+BEGIN:VEVENT
+UID:local-events-noah-gundersen-20270315@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART:20270316T020000Z
+DTEND:20270316T050000Z
+SUMMARY:🎵 Noah Gundersen
+TRANSP:TRANSPARENT
+LOCATION:Harlow's Restaurant & Nightclub\, 2708 J Street\, Sacramento
+DESCRIPTION:Pop concert\n\nTickets: https://seatgeek.com/noah-gundersen-tic
+ kets/sacramento-california-harlow-s-restaurant-nightclub-2027-03-15-7-pm/c
+ oncert/18749365\n\nSource: SeatGeek
 END:VEVENT
 END:VCALENDAR

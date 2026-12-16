@@ -112,9 +112,9 @@ DTEND;VALUE=DATE:20261226
 SUMMARY:🎬 Werwulf
 TRANSP:TRANSPARENT
 DESCRIPTION:A harrowing tale of devotion\, damnation and the devil within.\
- n\nIn theaters · Rated R · 2 hr · Horror\nStarring: Aaron Taylor-Johnso
- n\, Lily-Rose Depp\, Willem Dafoe\nDirector: Robert Eggers\n\nMore info: h
- ttps://www.themoviedb.org/movie/1421903\n\nSource: TMDB
+ n\nIn theaters · Rated R · 2 hr 1 min · Horror\nStarring: Aaron Taylor-
+ Johnson\, Lily-Rose Depp\, Willem Dafoe\nDirector: Robert Eggers\n\nMore i
+ nfo: https://www.themoviedb.org/movie/1421903\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-artificial-20270108@chess-ics
@@ -130,6 +130,18 @@ DESCRIPTION:In November 2023\, amidst the height of a global AI boom\, Open
  ama\, Comedy\nStarring: Andrew Garfield\, Yura Borisov\, Jason Schwartzman
  \nDirector: Luca Guadagnino\n\nMore info: https://www.themoviedb.org/movie
  /1492198\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:movies-no-way-home-20270113@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:🎬 No Way Home
+TRANSP:TRANSPARENT
+DESCRIPTION:Behind every secret lies a greater lie.\n\nIn theaters · 1 hr 
+ 59 min · Horror\nStarring: Medrayan\, Liam Ashford\, Emma Calloway\nDirec
+ tor: Charl Olliver\n\nMore info: https://www.themoviedb.org/movie/1860953\
+ n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-the-beekeeper-2-20270115@chess-ics
@@ -173,18 +185,6 @@ DESCRIPTION:A dinosaur-and-lava-filled madcap adventure takes Manny\, Sid\,
  ion\, Family\nStarring: Ray Romano\, John Leguizamo\, Denis Leary\nDirecto
  r: John Donkin\n\nMore info: https://www.themoviedb.org/movie/1384758\n\nS
  ource: TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-narnia-the-magician-s-nephew-20270212@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
-SUMMARY:🎬 Narnia: The Magician's Nephew
-TRANSP:TRANSPARENT
-DESCRIPTION:Two children discover a wood full of pools leading to other wor
- lds.\n\nIn theaters · Rated PG · Fantasy\, Adventure\, Family\nStarring:
-  David McKenna\, Beatrice Campbell\, Daniel Craig\nDirector: Greta Gerwig\
- n\nMore info: https://www.themoviedb.org/movie/1147572\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-gatto-20270305@chess-ics
