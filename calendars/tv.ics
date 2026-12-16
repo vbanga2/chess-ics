@@ -7,18 +7,6 @@ X-WR-CALNAME:Big TV Premieres
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:tv-esref-tek-series-premiere-20261215@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:📺 Esref Tek (series premiere)
-TRANSP:TRANSPARENT
-DESCRIPTION:Set before the events of Eşref Rüya\, Eşref Tek follows Eşr
- ef’s early years in the criminal underworld and his alliance with Kadir.
- \n\nPrime Video · Action & Adventure\, Crime\n\nMore info: https://www.th
- emoviedb.org/tv/337372\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-super-wings-season-23-premiere-20261218@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261218

@@ -7,16 +7,16 @@ X-WR-CALNAME:Top Sacramento Events
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:local-events-immaginarium-20261216@chess-ics
+UID:local-events-a-christmas-carol-sacramento-20261216@chess-ics
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:🎵 Immaginarium
+DTSTART:20261216T213000Z
+DTEND:20261216T233000Z
+SUMMARY:🎭 A Christmas Carol - Sacramento
 TRANSP:TRANSPARENT
-LOCATION:Cal Expo Race Track\, 1600 Exposition Boulevard\, Sacramento
-DESCRIPTION:Concert\n\nTickets: https://seatgeek.com/immaginarium-tickets/s
- acramento-california-cal-expo-race-track-2026-12-16-3-30-am/concert/190055
- 15\n\nSource: SeatGeek
+LOCATION:UC Davis Health Pavilion\, 1419 H Street\, Sacramento
+DESCRIPTION:Theater\nMore showtimes: 7:30 PM\n\nTickets: https://seatgeek.c
+ om/a-christmas-carol-tickets/theater/2026-12-16-1-30-pm/18445145\n\nSource
+ : SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-immaginarium-20261217@chess-ics
@@ -1186,15 +1186,15 @@ DESCRIPTION:Theater\n\nTickets: https://seatgeek.com/beetlejuice-the-musica
  l-tickets/broadway/2027-01-12-7-30-pm/18690783\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-open-mic-night-20270113@chess-ics
+UID:local-events-marcus-mangham-20270113@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20270114T023000Z
 DTEND:20270114T043000Z
-SUMMARY:🎤 Open Mic Night
+SUMMARY:🎤 Marcus Mangham
 TRANSP:TRANSPARENT
 LOCATION:Punch Line Sacramento\, 2100 Arden Way\, Sacramento
-DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/open-mic-night-tic
- kets/comedy/2027-01-13-6-30-pm/18690283\n\nSource: SeatGeek
+DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/marcus-mangham-tic
+ kets/comedy/2027-01-13-6-30-pm/19084149\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-beetlejuice-the-musical-folsom-20270113@chess-ics
@@ -1583,15 +1583,16 @@ DESCRIPTION:Pop concert\n\nTickets: https://seatgeek.com/flo-rida-tickets/l
  m/concert/18742173\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-9-to-5-the-musical-woodland-20270122@chess-ics
+UID:local-events-bxs-bryndis-x-siempre-20270122@chess-ics
 DTSTAMP:20260101T000000Z
-DTSTART:20270123T033000Z
-DTEND:20270123T053000Z
-SUMMARY:🎭 9 to 5: The Musical - Woodland
+DTSTART:20270123T040000Z
+DTEND:20270123T070000Z
+SUMMARY:🎵 BXS Bryndis X Siempre
 TRANSP:TRANSPARENT
-LOCATION:Woodland Opera House\, 340 2nd Street\, Woodland
-DESCRIPTION:Theater\n\nTickets: https://seatgeek.com/9-to-5-the-musical-tic
- kets/broadway/2027-01-22-7-30-pm/18691056\n\nSource: SeatGeek
+LOCATION:Crest Theatre\, 1013 K Street\, Sacramento
+DESCRIPTION:Concert\n\nTickets: https://seatgeek.com/bxs-tickets/sacramento
+ -california-crest-theatre-2027-01-22-8-pm/concert/19085465\n\nSource: Seat
+ Geek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-jersey-boys-folsom-20270123@chess-ics
@@ -1804,6 +1805,20 @@ LOCATION:Punch Line Sacramento\, 2100 Arden Way\, Sacramento
 DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/johnny-taylors-sto
  rytelling-grad-show-tickets/comedy/2027-01-28-7-pm/18995884\n\nSource: Sea
  tGeek
+END:VEVENT
+BEGIN:VEVENT
+UID:local-events-the-lord-of-the-rings-the-return-of-the-king-in-concert-sa
+ cr-20270128@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART:20270129T030000Z
+DTEND:20270129T060000Z
+SUMMARY:🎬 The Lord of the Rings: The Return of the King In Concert - Sac
+ ramento
+TRANSP:TRANSPARENT
+LOCATION:Crest Theatre\, 1013 K Street\, Sacramento
+DESCRIPTION:Film\n\nTickets: https://seatgeek.com/the-lord-of-the-rings-the
+ -return-of-the-king-in-concert-tickets/film/2027-01-28-7-pm/19085471\n\nSo
+ urce: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-everybody-eats-comedy-20270128@chess-ics
@@ -2286,15 +2301,15 @@ DESCRIPTION:Concert\n\nTickets: https://seatgeek.com/chinese-american-bear-
  0862\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-open-mic-night-20270210@chess-ics
+UID:local-events-marcus-mangham-20270210@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20270211T023000Z
 DTEND:20270211T043000Z
-SUMMARY:🎤 Open Mic Night
+SUMMARY:🎤 Marcus Mangham
 TRANSP:TRANSPARENT
 LOCATION:Punch Line Sacramento\, 2100 Arden Way\, Sacramento
-DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/open-mic-night-tic
- kets/comedy/2027-02-10-6-30-pm/18774515\n\nSource: SeatGeek
+DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/marcus-mangham-tic
+ kets/comedy/2027-02-10-6-30-pm/19084148\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-sleeping-beauty-ballet-folsom-20270210@chess-ics
@@ -2651,15 +2666,28 @@ DESCRIPTION:Concert\n\nTickets: https://seatgeek.com/jeffrey-nothing-ticket
  n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-sabor-a-mi-20270219@chess-ics
+UID:local-events-usama-siddiquee-20270219@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20270220T030000Z
 DTEND:20270220T050000Z
-SUMMARY:🎤 Sabor A Mi
+SUMMARY:🎤 Usama Siddiquee
 TRANSP:TRANSPARENT
 LOCATION:Punch Line Sacramento\, 2100 Arden Way\, Sacramento
-DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/sabor-a-mi-tickets
- /comedy/2027-02-19-7-pm/19037717\n\nSource: SeatGeek
+DESCRIPTION:Comedy show\nMore showtimes: 9:15 PM\n\nTickets: https://seatge
+ ek.com/usama-siddiquee-tickets/comedy/2027-02-19-7-pm/18250260\n\nSource: 
+ SeatGeek
+END:VEVENT
+BEGIN:VEVENT
+UID:local-events-charlie-hunter-trio-20270219@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART:20270220T033000Z
+DTEND:20270220T063000Z
+SUMMARY:🎵 Charlie Hunter Trio
+TRANSP:TRANSPARENT
+LOCATION:Mondavi Center UC Davis\, 9399 Old Davis Rd\, Davis
+DESCRIPTION:Blues concert\n\nTickets: https://seatgeek.com/charlie-hunter-t
+ rio-tickets/davis-california-mondavi-center-uc-davis-1-2027-02-19-7-30-pm/
+ concert/18751305\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-los-tigres-del-norte-20270219@chess-ics
@@ -2685,17 +2713,6 @@ LOCATION:Channel 24 - Sacramento\, 1800 24th St\, Sacramento
 DESCRIPTION:Classic Rock concert\n\nTickets: https://seatgeek.com/blue-octo
  ber-tickets/sacramento-california-channel-24-sacramento-2027-02-19-8-pm/co
  ncert/18261216\n\nSource: SeatGeek
-END:VEVENT
-BEGIN:VEVENT
-UID:local-events-usama-siddiquee-20270219@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART:20270220T051500Z
-DTEND:20270220T071500Z
-SUMMARY:🎤 Usama Siddiquee
-TRANSP:TRANSPARENT
-LOCATION:Punch Line Sacramento\, 2100 Arden Way\, Sacramento
-DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/usama-siddiquee-ti
- ckets/comedy/2027-02-19-9-15-pm/18250262\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-usama-siddiquee-20270220@chess-ics
@@ -2878,15 +2895,15 @@ DESCRIPTION:Theater\n\nTickets: https://seatgeek.com/buena-vista-social-clu
  Geek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-marcus-mangham-20270224@chess-ics
+UID:local-events-open-mic-night-20270224@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20270225T023000Z
 DTEND:20270225T043000Z
-SUMMARY:🎤 Marcus Mangham
+SUMMARY:🎤 Open Mic Night
 TRANSP:TRANSPARENT
 LOCATION:Punch Line Sacramento\, 2100 Arden Way\, Sacramento
-DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/marcus-mangham-tic
- kets/comedy/2027-02-24-6-30-pm/19070599\n\nSource: SeatGeek
+DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/open-mic-night-tic
+ kets/comedy/2027-02-24-6-30-pm/18774513\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-buena-vista-social-club-the-musical-sacramento-20270224@ch
@@ -3076,17 +3093,17 @@ DESCRIPTION:Country concert\n\nTickets: https://seatgeek.com/midland-ticket
  7-pm/concert/19006009\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-los-inquietos-del-norte-with-gerardo-ortiz-20270227@chess-
- ics
+UID:local-events-viva-el-jaripeo-20270227@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20270228T040000Z
 DTEND:20270228T070000Z
-SUMMARY:🎵 Los Inquietos Del Norte with Gerardo Ortiz
+SUMMARY:🎵 Viva El Jaripeo
 TRANSP:TRANSPARENT
 LOCATION:Golden 1 Center\, 500 David J Stern Walk\, Sacramento
-DESCRIPTION:Latin concert\n\nTickets: https://seatgeek.com/los-inquietos-de
- l-norte-tickets/sacramento-california-golden-1-center-2027-02-27-8-pm/conc
- ert/18424636\n\nSource: SeatGeek
+DESCRIPTION:Music festival\nLineup: Los Inquietos Del Norte\, Gerardo Ortiz
+ \n\nTickets: https://seatgeek.com/viva-el-jaripeo-tickets/sacramento-calif
+ ornia-golden-1-center-2027-02-27-8-pm/music-festival/18688559\n\nSource: S
+ eatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-peter-pan-folsom-20270228@chess-ics
@@ -3619,15 +3636,27 @@ DESCRIPTION:Blues concert\n\nTickets: https://seatgeek.com/ambrose-akinmusi
  oncert/18751315\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-tatiana-frank-20270311@chess-ics
+UID:local-events-yellow-claw-18-20270311@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20270312T040000Z
-DTEND:20270312T060000Z
-SUMMARY:🎤 Tatiana Frank
+DTEND:20270312T070000Z
+SUMMARY:🎵 Yellow Claw (18+)
 TRANSP:TRANSPARENT
-LOCATION:Punch Line Sacramento\, 2100 Arden Way\, Sacramento
-DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/tatiana-frank-tick
- ets/comedy/2027-03-11-8-pm/19052258\n\nSource: SeatGeek
+LOCATION:Channel 24 - Sacramento\, 1800 24th St\, Sacramento
+DESCRIPTION:Pop concert\n\nTickets: https://seatgeek.com/yellow-claw-ticket
+ s/sacramento-california-channel-24-sacramento-2027-03-11-8-pm/concert/1908
+ 9657\n\nSource: SeatGeek
+END:VEVENT
+BEGIN:VEVENT
+UID:local-events-nashville-songwriters-folsom-20270312@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART:20270313T023000Z
+DTEND:20270313T053000Z
+SUMMARY:🎵 Nashville Songwriters - Folsom
+TRANSP:TRANSPARENT
+LOCATION:Harris Center - Stage 1\, 10 College Parkway\, Folsom
+DESCRIPTION:Classical music\n\nTickets: https://seatgeek.com/nashville-song
+ writers-tickets/classical/2027-03-12-6-30-pm/19087578\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-deric-cahill-20270312@chess-ics
@@ -3651,17 +3680,6 @@ TRANSP:TRANSPARENT
 LOCATION:Channel 24 - Sacramento\, 1800 24th St\, Sacramento
 DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/ms-pat-tickets/com
  edy/2027-03-12-7-pm/18757851\n\nSource: SeatGeek
-END:VEVENT
-BEGIN:VEVENT
-UID:local-events-les-miserables-sacramento-20270312@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART:20270313T033000Z
-DTEND:20270313T053000Z
-SUMMARY:🎭 Les Miserables - Sacramento
-TRANSP:TRANSPARENT
-LOCATION:UC Davis Health Pavilion\, 1419 H Street\, Sacramento
-DESCRIPTION:Theater\n\nTickets: https://seatgeek.com/les-miserables-tickets
- /broadway/2027-03-12-7-30-pm/19033175\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-ambrose-akinmusire-20270312@chess-ics

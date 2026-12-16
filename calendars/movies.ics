@@ -187,6 +187,18 @@ DESCRIPTION:A dinosaur-and-lava-filled madcap adventure takes Manny\, Sid\,
  ource: TMDB
 END:VEVENT
 BEGIN:VEVENT
+UID:movies-narnia-the-magician-s-nephew-20270212@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:🎬 Narnia: The Magician's Nephew
+TRANSP:TRANSPARENT
+DESCRIPTION:Two children discover a wood full of pools leading to other wor
+ lds.\n\nIn theaters · Rated PG · Fantasy\, Adventure\, Family\nStarring:
+  David McKenna\, Beatrice Campbell\, Daniel Craig\nDirector: Greta Gerwig\
+ n\nMore info: https://www.themoviedb.org/movie/1147572\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
 UID:movies-gatto-20270305@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270305
@@ -201,18 +213,17 @@ DESCRIPTION:After years of maneuvering the canal-ridden\, superstitious cit
  464\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
-UID:movies-sonic-the-hedgehog-4-20270315@chess-ics
+UID:movies-sonic-the-hedgehog-4-20270319@chess-ics
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270315
-DTEND;VALUE=DATE:20270316
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
 SUMMARY:🎬 Sonic the Hedgehog 4
 TRANSP:TRANSPARENT
 DESCRIPTION:Just when life in Green Hills seems back to normal\, a mysterio
  us hammer-wielding hedgehog named Amy arrives to deliver a warning\; Sonic
- 's arch nemesis Dr.\n\nIn theaters · Rated PG · Comedy\, Action\, Family
- \nStarring: Ben Schwartz\, Jim Carrey\, Colleen O'Shaughnessey\nDirector: 
- Jeff Fowler\n\nMore info: https://www.themoviedb.org/movie/1401586\n\nSour
- ce: TMDB
+ 's arch nemesis Dr.\n\nIn theaters · Comedy\, Action\, Family\nStarring: 
+ Ben Schwartz\, Jim Carrey\, Colleen O'Shaughnessey\nDirector: Jeff Fowler\
+ n\nMore info: https://www.themoviedb.org/movie/1401586\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-godzilla-x-kong-supernova-20270326@chess-ics
@@ -266,19 +277,5 @@ DESCRIPTION:Two years after Hiccup\, Toothless\, Astrid\, and their friends
  theaters · Fantasy\, Family\, Action\nStarring: Mason Thames\, Nico Parke
  r\, Cate Blanchett\nDirector: Dean DeBlois\n\nMore info: https://www.themo
  viedb.org/movie/1458319\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-star-wars-starfighter-20270528@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270528
-DTEND;VALUE=DATE:20270529
-SUMMARY:🎬 Star Wars: Starfighter
-TRANSP:TRANSPARENT
-DESCRIPTION:When cynical rogue Kade Auberon is confronted by his mysterious
-  past\, he is hurled into a dangerous adventure across the galaxy that put
- s him on a crash course with destiny.\n\nIn theaters · Science Fiction\, 
- Adventure\, Action\nStarring: Ryan Gosling\, Flynn Gray\, Mia Goth\nDirect
- or: Shawn Levy\n\nMore info: https://www.themoviedb.org/movie/1417668\n\nS
- ource: TMDB
 END:VEVENT
 END:VCALENDAR
