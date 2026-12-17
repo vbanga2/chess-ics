@@ -67,6 +67,17 @@ DESCRIPTION:Heed the call of adventure and enter Dimension 20 where Game Ma
  \n\nMore info: https://www.themoviedb.org/tv/89180\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
+UID:tv-nova-season-54-premiere-20270120@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:📺 NOVA: Season 54 premiere
+TRANSP:TRANSPARENT
+DESCRIPTION:PBS' premier science series helps viewers of all ages explore t
+ he science behind the headlines.\n\nPBS · Documentary\n\nMore info: https
+ ://www.themoviedb.org/tv/3562\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
 UID:tv-the-voice-season-31-premiere-20270201@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270201

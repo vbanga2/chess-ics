@@ -90,6 +90,20 @@ DESCRIPTION:Our heroes have escaped the ever-changing jungles of Jumanji be
  ww.themoviedb.org/movie/1260649\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
+UID:movies-mr-irrelevant-20261225@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:🎬 Mr. Irrelevant
+TRANSP:TRANSPARENT
+DESCRIPTION:The last player selected in the 1983 NFL draft by the New York 
+ Giants\, underdog John Tuggle defies expectations on and off the field for
+  head coach Bill Parcells\, his newfound love\, and his team\, proving tha
+ t…\n\nIn theaters · Rated PG-13 · 2 hr 5 min · Drama\nStarring: David
+  Corenswet\, Isabel May\, Michael Shannon\nDirector: Jonathan Levine\n\nMo
+ re info: https://www.themoviedb.org/movie/1372443\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
 UID:movies-the-debut-20261225@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261225
@@ -111,10 +125,12 @@ DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:🎬 Werwulf
 TRANSP:TRANSPARENT
-DESCRIPTION:A harrowing tale of devotion\, damnation and the devil within.\
- n\nIn theaters · Rated R · 2 hr 1 min · Horror\nStarring: Aaron Taylor-
- Johnson\, Lily-Rose Depp\, Willem Dafoe\nDirector: Robert Eggers\n\nMore i
- nfo: https://www.themoviedb.org/movie/1421903\n\nSource: TMDB
+DESCRIPTION:In medieval England\, a mute peasant leads a quiet life raising
+  a family on their farm\, but he's cursed to transform into a murderous we
+ rewolf with each full moon.\n\nIn theaters · Rated R · 2 hr 1 min · Hor
+ ror\nStarring: Aaron Taylor-Johnson\, Lily-Rose Depp\, Willem Dafoe\nDirec
+ tor: Robert Eggers\n\nMore info: https://www.themoviedb.org/movie/1421903\
+ n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-artificial-20270108@chess-ics
@@ -194,23 +210,10 @@ DTEND;VALUE=DATE:20270213
 SUMMARY:🎬 Narnia: The Magician's Nephew
 TRANSP:TRANSPARENT
 DESCRIPTION:Two children discover a wood full of pools leading to other wor
- lds.\n\nIn theaters · Rated PG · Fantasy\, Adventure\, Family\nStarring:
-  David McKenna\, Beatrice Campbell\, Daniel Craig\nDirector: Greta Gerwig\
- n\nMore info: https://www.themoviedb.org/movie/1147572\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-gatto-20270305@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270305
-DTEND;VALUE=DATE:20270306
-SUMMARY:🎬 Gatto
-TRANSP:TRANSPARENT
-DESCRIPTION:After years of maneuvering the canal-ridden\, superstitious cit
- y of Venice\, Italy\, a scrappy black cat named Nero begins to question wh
- ether he’s lived the right lives.\n\nIn theaters · Animation\, Comedy\,
-  Crime\nStarring: Mark Ruffalo\, Laurence Fishburne\, Enrico Casarosa\nDir
- ector: Enrico Casarosa\n\nMore info: https://www.themoviedb.org/movie/1497
- 464\n\nSource: TMDB
+ lds.\n\nIn theaters · Rated PG · 2 hr · Action\, Fantasy\, Family\nStar
+ ring: David McKenna\, Beatrice Campbell\, Daniel Craig\nDirector: Greta Ge
+ rwig\n\nMore info: https://www.themoviedb.org/movie/1147572\n\nSource: TMD
+ B
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-sonic-the-hedgehog-4-20270319@chess-ics
@@ -253,19 +256,6 @@ DESCRIPTION:The emperor gives Jinshi an order: He must grant the final wish
  uma\n\nMore info: https://www.themoviedb.org/movie/1566920\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
-UID:movies-spaceballs-the-new-one-20270423@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270423
-DTEND;VALUE=DATE:20270424
-SUMMARY:🎬 Spaceballs: The New One
-TRANSP:TRANSPARENT
-DESCRIPTION:Forty years after the events of the first Spaceballs\, the gala
- xy is once again under threat.\n\nIn theaters · Comedy\, Science Fiction\
- , Adventure\nStarring: Mel Brooks\, Rick Moranis\, Keke Palmer\nDirector: 
- Josh Greenbaum\n\nMore info: https://www.themoviedb.org/movie/1306322\n\nS
- ource: TMDB
-END:VEVENT
-BEGIN:VEVENT
 UID:movies-how-to-train-your-dragon-2-20270521@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270521
@@ -277,5 +267,19 @@ DESCRIPTION:Two years after Hiccup\, Toothless\, Astrid\, and their friends
  theaters · Fantasy\, Family\, Action\nStarring: Mason Thames\, Nico Parke
  r\, Cate Blanchett\nDirector: Dean DeBlois\n\nMore info: https://www.themo
  viedb.org/movie/1458319\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:movies-star-wars-starfighter-20270528@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:🎬 Star Wars: Starfighter
+TRANSP:TRANSPARENT
+DESCRIPTION:When cynical rogue Kade Auberon is confronted by his mysterious
+  past\, he is hurled into a dangerous adventure across the galaxy that put
+ s him on a crash course with destiny.\n\nIn theaters · Science Fiction\, 
+ Adventure\, Action\nStarring: Ryan Gosling\, Flynn Gray\, Mia Goth\nDirect
+ or: Shawn Levy\n\nMore info: https://www.themoviedb.org/movie/1417668\n\nS
+ ource: TMDB
 END:VEVENT
 END:VCALENDAR
