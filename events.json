@@ -1684,10 +1684,269 @@
    "any_played": true,
    "as_of": "2026-12-11T09:17:05+00:00",
    "checked_at": "2026-12-13T07:37:46+00:00"
+  },
+  {
+   "tour_id": "wUgQa6Qd",
+   "group": "FIDE World Rapid & Blitz Championship 2026",
+   "section": "Rapid | Open | Boards 1-30",
+   "women": false,
+   "tier": 5,
+   "start": "2026-12-26",
+   "end": "2026-12-28",
+   "tz": "Asia/Istanbul",
+   "pace": "standard",
+   "location": "Istanbul, Türkiye",
+   "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-1-30/wUgQa6Qd",
+   "details": [
+    "Format: 13-round Swiss",
+    "Time control: 15 min + 10 sec / move",
+    "Official site: https://worldrapidandblitz.fide.com/"
+   ],
+   "rounds": [
+    {
+     "name": "Round 1",
+     "starts_at": 1798282800000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-1-30/round-1/NlCPBXB4"
+    },
+    {
+     "name": "Round 2",
+     "starts_at": 1798287600000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-1-30/round-2/8KW5CLev"
+    },
+    {
+     "name": "Round 3",
+     "starts_at": 1798292400000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-1-30/round-3/Jn7rXaVo"
+    },
+    {
+     "name": "Round 4",
+     "starts_at": 1798297200000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-1-30/round-4/nY5Oc6z5"
+    },
+    {
+     "name": "Round 5",
+     "starts_at": 1798302000000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-1-30/round-5/RCK2444P"
+    },
+    {
+     "name": "Round 6",
+     "starts_at": 1798369200000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-1-30/round-6/G1U6CbQm"
+    },
+    {
+     "name": "Round 7",
+     "starts_at": 1798374000000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-1-30/round-7/K5DSIpsb"
+    },
+    {
+     "name": "Round 8",
+     "starts_at": 1798378800000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-1-30/round-8/HJeQ24fb"
+    },
+    {
+     "name": "Round 9",
+     "starts_at": 1798383600000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-1-30/round-9/sAGCqd0u"
+    },
+    {
+     "name": "Round 10",
+     "starts_at": 1798455600000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-1-30/round-10/duz7Dbxp"
+    },
+    {
+     "name": "Round 11",
+     "starts_at": 1798460400000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-1-30/round-11/7AeZkmDK"
+    },
+    {
+     "name": "Round 12",
+     "starts_at": 1798465200000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-1-30/round-12/m1ELbX9u"
+    },
+    {
+     "name": "Round 13",
+     "starts_at": 1798470000000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-1-30/round-13/QPqdheug"
+    }
+   ],
+   "players": [],
+   "player_count": 0,
+   "any_played": false,
+   "as_of": "2026-12-18T05:25:53+00:00",
+   "checked_at": "2026-12-18T05:25:53+00:00"
+  },
+  {
+   "tour_id": "TJVFnFcL",
+   "group": "FIDE World Rapid & Blitz Championship 2026",
+   "section": "Rapid | Open | Boards 31+",
+   "women": false,
+   "tier": 5,
+   "start": "2026-12-26",
+   "end": "2026-12-28",
+   "tz": "Asia/Istanbul",
+   "pace": "standard",
+   "location": "Istanbul, Türkiye",
+   "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-31/TJVFnFcL",
+   "details": [
+    "Format: 13-round Swiss",
+    "Time control: 15 min + 10 sec / move",
+    "Official site: https://worldrapidandblitz.fide.com/"
+   ],
+   "rounds": [
+    {
+     "name": "Round 1",
+     "starts_at": 1798282800000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-31/round-1/UTLqimSQ"
+    },
+    {
+     "name": "Round 2",
+     "starts_at": 1798287600000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-31/round-2/pOXYdaYu"
+    },
+    {
+     "name": "Round 3",
+     "starts_at": 1798292400000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-31/round-3/NplqsZvc"
+    },
+    {
+     "name": "Round 4",
+     "starts_at": 1798297200000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-31/round-4/JxtDak8T"
+    },
+    {
+     "name": "Round 5",
+     "starts_at": 1798302000000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-31/round-5/FWvEYFzI"
+    },
+    {
+     "name": "Round 6",
+     "starts_at": 1798369200000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-31/round-6/ZNfpgTAm"
+    },
+    {
+     "name": "Round 7",
+     "starts_at": 1798374000000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-31/round-7/Ig4I60Oq"
+    },
+    {
+     "name": "Round 8",
+     "starts_at": 1798378800000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-31/round-8/B40a9ufR"
+    },
+    {
+     "name": "Round 9",
+     "starts_at": 1798383600000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-31/round-9/jhg9PIj4"
+    },
+    {
+     "name": "Round 10",
+     "starts_at": 1798455600000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-31/round-10/W6BWaJ2e"
+    },
+    {
+     "name": "Round 11",
+     "starts_at": 1798460400000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-31/round-11/RDWL8A1k"
+    },
+    {
+     "name": "Round 12",
+     "starts_at": 1798465200000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-31/round-12/30b5YnNK"
+    },
+    {
+     "name": "Round 13",
+     "starts_at": 1798470000000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-open-boards-31/round-13/1ZIhM5nO"
+    }
+   ],
+   "players": [],
+   "player_count": 0,
+   "any_played": false,
+   "as_of": "2026-12-18T05:25:53+00:00",
+   "checked_at": "2026-12-18T05:25:53+00:00"
+  },
+  {
+   "tour_id": "ZgU5O7qM",
+   "group": "FIDE World Rapid & Blitz Championship 2026",
+   "section": "Rapid | Women",
+   "women": true,
+   "tier": 5,
+   "start": "2026-12-26",
+   "end": "2026-12-28",
+   "tz": "Asia/Istanbul",
+   "pace": "standard",
+   "location": "Istanbul, Türkiye",
+   "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-women/ZgU5O7qM",
+   "details": [
+    "Format: 13-round Swiss",
+    "Time control: 15 min + 10 sec / move",
+    "Official site: https://worldrapidandblitz.fide.com/"
+   ],
+   "rounds": [
+    {
+     "name": "Round 1",
+     "starts_at": 1798282800000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-women/round-1/0RDeqYKY"
+    },
+    {
+     "name": "Round 2",
+     "starts_at": 1798287600000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-women/round-2/QIQQDb9B"
+    },
+    {
+     "name": "Round 3",
+     "starts_at": 1798292400000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-women/round-3/oZXESHJF"
+    },
+    {
+     "name": "Round 4",
+     "starts_at": 1798297200000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-women/round-4/gdjUKCRw"
+    },
+    {
+     "name": "Round 5",
+     "starts_at": 1798369200000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-women/round-5/ho3aTQ6M"
+    },
+    {
+     "name": "Round 6",
+     "starts_at": 1798374000000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-women/round-6/O1R3xvNS"
+    },
+    {
+     "name": "Round 7",
+     "starts_at": 1798378800000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-women/round-7/tm1g0PWP"
+    },
+    {
+     "name": "Round 8",
+     "starts_at": 1798383600000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-women/round-8/t2ltArlh"
+    },
+    {
+     "name": "Round 9",
+     "starts_at": 1798455600000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-women/round-9/jy03uqSC"
+    },
+    {
+     "name": "Round 10",
+     "starts_at": 1798460400000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-women/round-10/Xt5gn75i"
+    },
+    {
+     "name": "Round 11",
+     "starts_at": 1798465200000,
+     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championship-2026-rapid-women/round-11/3RxG9nCA"
+    }
+   ],
+   "players": [],
+   "player_count": 0,
+   "any_played": false,
+   "as_of": "2026-12-18T05:25:53+00:00",
+   "checked_at": "2026-12-18T05:25:53+00:00"
   }
  ],
  "announcements": {
-  "_checked_at": "2026-12-17T22:07:08+00:00",
   "wcc-2026": {
    "start": "2026-11-22",
    "end": "2026-12-12",
