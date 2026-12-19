@@ -7,35 +7,6 @@ X-WR-CALNAME:Big Movie Releases
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:movies-avengers-doomsday-20261218@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:🎬 Avengers: Doomsday
-TRANSP:TRANSPARENT
-DESCRIPTION:Beloved heroes from three distinct universes are set on a deadl
- y collision course and face an existential threat unlike anything they've 
- ever encountered.\n\nIn theaters · Rated PG-13 · 2 hr 32 min · Science 
- Fiction\, Action\, Adventure\nStarring: Robert Downey Jr.\, Chris Evans\, 
- Chris Hemsworth\nDirectors: Joe Russo and Anthony Russo\n\nMore info: http
- s://www.themoviedb.org/movie/1003596\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-dune-part-three-20261218@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:🎬 Dune: Part Three
-TRANSP:TRANSPARENT
-DESCRIPTION:Nearly two decades after he seized control of the Imperium\, Pa
- ul Atreides is now a ruthless Emperor\, and must face the consequences of 
- his reign as old allies return\, terrifying new threats emerge\, and betra
- yal lurks…\n\nIn theaters · Rated PG-13 · 2 hr 31 min · Science Ficti
- on\, Adventure\nStarring: Timothée Chalamet\, Zendaya\, Jason Momoa\nDire
- ctor: Denis Villeneuve\n\nMore info: https://www.themoviedb.org/movie/1170
- 608\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
 UID:movies-the-angry-birds-movie-3-20261223@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261223
@@ -128,9 +99,9 @@ TRANSP:TRANSPARENT
 DESCRIPTION:In medieval England\, a mute peasant leads a quiet life raising
   a family on their farm\, but he's cursed to transform into a murderous we
  rewolf with each full moon.\n\nIn theaters · Rated R · 2 hr 1 min · Hor
- ror\nStarring: Aaron Taylor-Johnson\, Lily-Rose Depp\, Willem Dafoe\nDirec
- tor: Robert Eggers\n\nMore info: https://www.themoviedb.org/movie/1421903\
- n\nSource: TMDB
+ ror\, Fantasy\nStarring: Aaron Taylor-Johnson\, Lily-Rose Depp\, Willem Da
+ foe\nDirector: Robert Eggers\n\nMore info: https://www.themoviedb.org/movi
+ e/1421903\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-artificial-20270108@chess-ics
@@ -146,6 +117,19 @@ DESCRIPTION:In November 2023\, amidst the height of a global AI boom\, Open
  dy\nStarring: Andrew Garfield\, Yura Borisov\, Jason Schwartzman\nDirector
  : Luca Guadagnino\n\nMore info: https://www.themoviedb.org/movie/1492198\n
  \nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:movies-golmaal-5-20270108@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:🎬 Golmaal 5
+TRANSP:TRANSPARENT
+DESCRIPTION:After 20 years of laughter\, chaos and unforgettable memories\,
+  the iconic Golmaal gang returns with a brand-new adventure.\n\nIn theater
+ s · Rated NR · 2 hr 30 min · Action\, Comedy\, Horror\nStarring: Ajay D
+ evgn\, Akshay Kumar\, Arshad Warsi\nDirector: Rohit Shetty\n\nMore info: h
+ ttps://www.themoviedb.org/movie/1214368\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-the-beekeeper-2-20270115@chess-ics
@@ -256,6 +240,19 @@ DESCRIPTION:The emperor gives Jinshi an order: He must grant the final wish
  eland.\n\nIn theaters · 1 hr 59 min · Animation\, Drama\, Mystery\nStarr
  ing: Aoi Yuki\, Takeo Otsuka\, Katsuyuki Konishi\nDirector: Norihiro Nagan
  uma\n\nMore info: https://www.themoviedb.org/movie/1566920\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:movies-spaceballs-the-new-one-20270423@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:🎬 Spaceballs: The New One
+TRANSP:TRANSPARENT
+DESCRIPTION:Forty years after the events of the first Spaceballs\, the gala
+ xy is once again under threat.\n\nIn theaters · Comedy\, Science Fiction\
+ , Adventure\nStarring: Mel Brooks\, Rick Moranis\, Keke Palmer\nDirector: 
+ Josh Greenbaum\n\nMore info: https://www.themoviedb.org/movie/1306322\n\nS
+ ource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-how-to-train-your-dragon-2-20270521@chess-ics

@@ -138,17 +138,6 @@ DESCRIPTION:Born from war's flames\, a Phoenix ascends.\n\nSeries X|S\, Swi
  e: IGDB
 END:VEVENT
 BEGIN:VEVENT
-UID:games-gundam-rogue-orbit-20270305@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270305
-DTEND;VALUE=DATE:20270306
-SUMMARY:🎮 Gundam Rogue Orbit
-TRANSP:TRANSPARENT
-DESCRIPTION:Become the pilot you were born to be.\n\nSeries X|S\, PC\, PS5 
- · Shooter\, Adventure\nDeveloper: Bandai Namco Studios\n\nMore info: http
- s://www.igdb.com/games/gundam-rogue-orbit\n\nSource: IGDB
-END:VEVENT
-BEGIN:VEVENT
 UID:games-clutch-20270308@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270308
@@ -208,6 +197,18 @@ DESCRIPTION:Step forward into Exodus — a cinematic\, single-player action
   RPG set in a new\, far-future sci-fi universe.\n\nSeries X|S\, PC\, PS5 
  · Role-playing (RPG)\, Adventure\nDeveloper: Archetype Entertainment\n\nM
  ore info: https://www.igdb.com/games/exodus--5\n\nSource: IGDB
+END:VEVENT
+BEGIN:VEVENT
+UID:games-mega-man-dual-override-20270423@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:🎮 Mega Man: Dual Override
+TRANSP:TRANSPARENT
+DESCRIPTION:Mega Man returns in 2027 with a brand-new entry in the classic 
+ action platforming series!\n\nSeries X|S\, PS4\, Switch 2\, PC\, PS5\, XON
+ E + 1 more · Platform\nDeveloper: Capcom\n\nMore info: https://www.igdb.c
+ om/games/mega-man-dual-override\n\nSource: IGDB
 END:VEVENT
 BEGIN:VEVENT
 UID:games-mariachi-legends-20270427@chess-ics
