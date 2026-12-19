@@ -1532,4 +1532,43 @@ DESCRIPTION:Also today: Rapid | Open | Boards 31+ Rounds 10–13\; Rapid |
  lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open
  -boards-1-30/round-12/m1ELbX9u
 END:VEVENT
+BEGIN:VEVENT
+UID:chess-6ad469e43fdfd780-20261229@chess-ics
+DTSTAMP:20261219T000000Z
+DTSTART:20261229T110000Z
+DTEND:20261229T173000Z
+SUMMARY:♟ FIDE World Rapid & Blitz Championships 2026: Blitz | Stage 1 | 
+ Open | Boards 1-30\, Rounds 1–13
+TRANSP:TRANSPARENT
+LOCATION:Istanbul\, Türkiye
+DESCRIPTION:Also today: Blitz | Stage 1 | Open | Boards 31+ Rounds 1–13\;
+  Blitz | Stage 1 | Women Rounds 1–10\n\nFIDE's world championships in fa
+ ster chess (rapid: about 15 minutes per player\, blitz: about 3)\, held ea
+ ch December.\n\nWatch Round 1 live: https://lichess.org/broadcast/fide-wor
+ ld-rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-1/v
+ HMreyUz\nWatch Round 2 live: https://lichess.org/broadcast/fide-world-rapi
+ d-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-2/KFNzpmDg
+ \nWatch Round 3 live: https://lichess.org/broadcast/fide-world-rapid-blitz
+ -championships-2026-blitz-stage-1-open-boards-1-30/round-3/yQmeM0qv
+END:VEVENT
+BEGIN:VEVENT
+UID:chess-6ad469e43fdfd780-20261230@chess-ics
+DTSTAMP:20261219T000000Z
+DTSTART:20261230T110000Z
+DTEND:20261230T140000Z
+SUMMARY:♟ FIDE World Rapid & Blitz Championships 2026: Blitz | Stage 1 | 
+ Open | Boards 1-30\, Rounds 14–19
+TRANSP:TRANSPARENT
+LOCATION:Istanbul\, Türkiye
+DESCRIPTION:Also today: Blitz | Stage 1 | Open | Boards 31+ Rounds 14–19\
+ ; Blitz | Stage 1 | Women Rounds 11–15\n\nFIDE's world championships in 
+ faster chess (rapid: about 15 minutes per player\, blitz: about 3)\, held 
+ each December.\n\nWatch Round 14 live: https://lichess.org/broadcast/fide-
+ world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-
+ 14/YiFS46J5\nWatch Round 15 live: https://lichess.org/broadcast/fide-world
+ -rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-15/br
+ ufqsFR\nWatch Round 16 live: https://lichess.org/broadcast/fide-world-rapi
+ d-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-16/MrstmtY
+ P
+END:VEVENT
 END:VCALENDAR
