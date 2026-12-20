@@ -1478,8 +1478,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chess-6ad469e43fdfd780-20261226@chess-ics
 DTSTAMP:20261220T000000Z
-DTSTART:20261226T110000Z
-DTEND:20261226T212000Z
+DTSTART:20261226T110500Z
+DTEND:20261226T212500Z
 SUMMARY:♟ FIDE World Rapid & Blitz Championships 2026: Rapid | Open | Boa
  rds 1-30\, Rounds 1–5
 TRANSP:TRANSPARENT
@@ -1497,8 +1497,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chess-6ad469e43fdfd780-20261227@chess-ics
 DTSTAMP:20261220T000000Z
-DTSTART:20261227T110000Z
-DTEND:20261227T200000Z
+DTSTART:20261227T110500Z
+DTEND:20261227T200500Z
 SUMMARY:♟ FIDE World Rapid & Blitz Championships 2026: Rapid | Open | Boa
  rds 1-30\, Rounds 6–9
 TRANSP:TRANSPARENT
@@ -1516,8 +1516,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chess-6ad469e43fdfd780-20261228@chess-ics
 DTSTAMP:20261220T000000Z
-DTSTART:20261228T110000Z
-DTEND:20261228T200000Z
+DTSTART:20261228T110500Z
+DTEND:20261228T200500Z
 SUMMARY:♟ FIDE World Rapid & Blitz Championships 2026: Rapid | Open | Boa
  rds 1-30\, Rounds 10–13
 TRANSP:TRANSPARENT
@@ -1535,8 +1535,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chess-6ad469e43fdfd780-20261229@chess-ics
 DTSTAMP:20261220T000000Z
-DTSTART:20261229T110000Z
-DTEND:20261229T173000Z
+DTSTART:20261229T110200Z
+DTEND:20261229T173200Z
 SUMMARY:♟ FIDE World Rapid & Blitz Championships 2026: Blitz | Stage 1 | 
  Open | Boards 1-30\, Rounds 1–13
 TRANSP:TRANSPARENT
@@ -1554,21 +1554,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chess-6ad469e43fdfd780-20261230@chess-ics
 DTSTAMP:20261220T000000Z
-DTSTART:20261230T110000Z
-DTEND:20261230T140000Z
+DTSTART:20261230T110200Z
+DTEND:20261230T140200Z
 SUMMARY:♟ FIDE World Rapid & Blitz Championships 2026: Blitz | Stage 1 | 
  Open | Boards 1-30\, Rounds 14–19
 TRANSP:TRANSPARENT
 LOCATION:Istanbul\, Türkiye
 DESCRIPTION:Also today: Blitz | Stage 1 | Open | Boards 31+ Rounds 14–19\
- ; Blitz | Stage 1 | Women Rounds 11–15\n\nFIDE's world championships in 
- faster chess (rapid: about 15 minutes per player\, blitz: about 3)\, held 
- each December.\n\nWatch Round 14 live: https://lichess.org/broadcast/fide-
- world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-
- 14/YiFS46J5\nWatch Round 15 live: https://lichess.org/broadcast/fide-world
- -rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-15/br
- ufqsFR\nWatch Round 16 live: https://lichess.org/broadcast/fide-world-rapi
- d-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-16/MrstmtY
- P
+ ; Blitz | Stage 2 | Open Semifinals | Game 1\, Finals | Game 1\; Blitz | S
+ tage 1 | Women Rounds 11–15\; Blitz | Stage 2 | Women Semifinals | Game 
+ 1\, Finals | Game 1\n\nFIDE's world championships in faster chess (rapid: 
+ about 15 minutes per player\, blitz: about 3)\, held each December.\n\nWat
+ ch Round 14 live: https://lichess.org/broadcast/fide-world-rapid-blitz-cha
+ mpionships-2026-blitz-stage-1-open-boards-1-30/round-14/YiFS46J5\nWatch Ro
+ und 15 live: https://lichess.org/broadcast/fide-world-rapid-blitz-champion
+ ships-2026-blitz-stage-1-open-boards-1-30/round-15/brufqsFR\nWatch Round 1
+ 6 live: https://lichess.org/broadcast/fide-world-rapid-blitz-championships
+ -2026-blitz-stage-1-open-boards-1-30/round-16/MrstmtYP
 END:VEVENT
 END:VCALENDAR
