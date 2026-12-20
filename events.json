@@ -1773,7 +1773,7 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-18T12:48:37+00:00",
-   "checked_at": "2026-12-19T23:53:01+00:00"
+   "checked_at": "2026-12-20T05:03:11+00:00"
   },
   {
    "tour_id": "TJVFnFcL",
@@ -1863,7 +1863,7 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-18T12:48:37+00:00",
-   "checked_at": "2026-12-19T23:53:01+00:00"
+   "checked_at": "2026-12-20T05:03:11+00:00"
   },
   {
    "tour_id": "ZgU5O7qM",
@@ -1943,7 +1943,7 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-18T12:48:37+00:00",
-   "checked_at": "2026-12-19T23:53:01+00:00"
+   "checked_at": "2026-12-20T05:03:11+00:00"
   },
   {
    "tour_id": "6IfWO9Z4",
@@ -2063,7 +2063,7 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-19T23:53:01+00:00",
-   "checked_at": "2026-12-19T23:53:01+00:00"
+   "checked_at": "2026-12-20T05:03:11+00:00"
   },
   {
    "tour_id": "at3BwiaH",
@@ -2183,7 +2183,7 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-19T23:53:01+00:00",
-   "checked_at": "2026-12-19T23:53:01+00:00"
+   "checked_at": "2026-12-20T05:03:11+00:00"
   },
   {
    "tour_id": "rsPSCskS",
@@ -2198,7 +2198,7 @@
    "location": "Istanbul, Türkiye",
    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-women/rsPSCskS",
    "details": [
-    "Format: 19-round Swiss",
+    "Format: 15-round Swiss",
     "Time control: 3 min + 2 sec / move",
     "Official site: https://worldrapidandblitz.fide.com/"
    ],
@@ -2283,11 +2283,10 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-19T23:53:01+00:00",
-   "checked_at": "2026-12-19T23:53:01+00:00"
+   "checked_at": "2026-12-20T05:03:11+00:00"
   }
  ],
  "announcements": {
-  "_checked_at": "2026-12-19T23:53:01+00:00",
   "wcc-2026": {
    "start": "2026-11-22",
    "end": "2026-12-12",
