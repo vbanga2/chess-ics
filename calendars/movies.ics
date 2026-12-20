@@ -119,17 +119,17 @@ DESCRIPTION:In November 2023\, amidst the height of a global AI boom\, Open
  \nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
-UID:movies-golmaal-5-20270108@chess-ics
+UID:movies-children-of-blood-and-bone-20270115@chess-ics
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:🎬 Golmaal 5
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🎬 Children of Blood and Bone
 TRANSP:TRANSPARENT
-DESCRIPTION:After 20 years of laughter\, chaos and unforgettable memories\,
-  the iconic Golmaal gang returns with a brand-new adventure.\n\nIn theater
- s · Rated NR · 2 hr 30 min · Action\, Comedy\, Horror\nStarring: Ajay D
- evgn\, Akshay Kumar\, Arshad Warsi\nDirector: Rohit Shetty\n\nMore info: h
- ttps://www.themoviedb.org/movie/1214368\n\nSource: TMDB
+DESCRIPTION:In the world of Orïsha\, a young woman goes on a quest to recl
+ aim the magic that was violently stolen from her people.\n\nIn theaters ·
+  Rated PG-13 · 2 hr 26 min · Fantasy\, Action\, Adventure\nStarring: Thu
+ so Mbedu\, Damson Idris\, Amandla Stenberg\nDirector: Gina Prince-Bythewoo
+ d\n\nMore info: https://www.themoviedb.org/movie/621304\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-the-beekeeper-2-20270115@chess-ics
@@ -242,19 +242,6 @@ DESCRIPTION:The emperor gives Jinshi an order: He must grant the final wish
  uma\n\nMore info: https://www.themoviedb.org/movie/1566920\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
-UID:movies-spaceballs-the-new-one-20270423@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270423
-DTEND;VALUE=DATE:20270424
-SUMMARY:🎬 Spaceballs: The New One
-TRANSP:TRANSPARENT
-DESCRIPTION:Forty years after the events of the first Spaceballs\, the gala
- xy is once again under threat.\n\nIn theaters · Comedy\, Science Fiction\
- , Adventure\nStarring: Mel Brooks\, Rick Moranis\, Keke Palmer\nDirector: 
- Josh Greenbaum\n\nMore info: https://www.themoviedb.org/movie/1306322\n\nS
- ource: TMDB
-END:VEVENT
-BEGIN:VEVENT
 UID:movies-how-to-train-your-dragon-2-20270521@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270521
@@ -280,5 +267,20 @@ DESCRIPTION:When cynical rogue Kade Auberon is confronted by his mysterious
  Adventure\, Action\nStarring: Ryan Gosling\, Flynn Gray\, Mia Goth\nDirect
  or: Shawn Levy\n\nMore info: https://www.themoviedb.org/movie/1417668\n\nS
  ource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:movies-spider-man-beyond-the-spider-verse-20270618@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:🎬 Spider-Man: Beyond the Spider-Verse
+TRANSP:TRANSPARENT
+DESCRIPTION:Hunted by Miguel O'Hara's Spider Society and uncertain whether 
+ he can trust the friends who once stood beside him\, Miles finds himself t
+ rapped in a universe where he comes face-to-face with the Prowler - an alt
+ ernate…\n\nIn theaters · Animation\, Action\, Adventure\nStarring: Sham
+ eik Moore\, Jharrel Jerome\, Brian Tyree Henry\nDirectors: Bob Persichetti
+  and Justin K. Thompson\n\nMore info: https://www.themoviedb.org/movie/911
+ 916\n\nSource: TMDB
 END:VEVENT
 END:VCALENDAR
