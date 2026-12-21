@@ -1690,7 +1690,7 @@
    "group": "FIDE World Rapid & Blitz Championships 2026",
    "section": "Rapid | Open | Boards 1-30",
    "women": false,
-   "tier": 5,
+   "tier": 4,
    "start": "2026-12-26",
    "end": "2026-12-28",
    "tz": "Asia/Istanbul",
@@ -1773,14 +1773,14 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-21T00:24:25+00:00"
+   "checked_at": "2026-12-21T10:37:49+00:00"
   },
   {
    "tour_id": "TJVFnFcL",
    "group": "FIDE World Rapid & Blitz Championships 2026",
    "section": "Rapid | Open | Boards 31+",
    "women": false,
-   "tier": 5,
+   "tier": 4,
    "start": "2026-12-26",
    "end": "2026-12-28",
    "tz": "Asia/Istanbul",
@@ -1863,14 +1863,14 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-21T00:24:25+00:00"
+   "checked_at": "2026-12-21T10:37:49+00:00"
   },
   {
    "tour_id": "ZgU5O7qM",
    "group": "FIDE World Rapid & Blitz Championships 2026",
    "section": "Rapid | Women",
    "women": true,
-   "tier": 5,
+   "tier": 4,
    "start": "2026-12-26",
    "end": "2026-12-28",
    "tz": "Asia/Istanbul",
@@ -1943,14 +1943,14 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-21T00:24:25+00:00"
+   "checked_at": "2026-12-21T10:37:49+00:00"
   },
   {
    "tour_id": "6IfWO9Z4",
    "group": "FIDE World Rapid & Blitz Championships 2026",
    "section": "Blitz | Stage 1 | Open | Boards 1-30",
    "women": false,
-   "tier": 5,
+   "tier": 4,
    "start": "2026-12-29",
    "end": "2026-12-30",
    "tz": "Asia/Istanbul",
@@ -2063,14 +2063,14 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-21T00:24:25+00:00"
+   "checked_at": "2026-12-21T10:37:49+00:00"
   },
   {
    "tour_id": "at3BwiaH",
    "group": "FIDE World Rapid & Blitz Championships 2026",
    "section": "Blitz | Stage 1 | Open | Boards 31+",
    "women": false,
-   "tier": 5,
+   "tier": 3,
    "start": "2026-12-29",
    "end": "2026-12-30",
    "tz": "Asia/Istanbul",
@@ -2183,14 +2183,14 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-21T00:24:25+00:00"
+   "checked_at": "2026-12-21T10:37:49+00:00"
   },
   {
    "tour_id": "rsPSCskS",
    "group": "FIDE World Rapid & Blitz Championships 2026",
    "section": "Blitz | Stage 1 | Women",
    "women": true,
-   "tier": 5,
+   "tier": 3,
    "start": "2026-12-29",
    "end": "2026-12-30",
    "tz": "Asia/Istanbul",
@@ -2283,14 +2283,14 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-21T00:24:25+00:00"
+   "checked_at": "2026-12-21T10:37:49+00:00"
   },
   {
    "tour_id": "PVuyLaQd",
    "group": "FIDE World Rapid & Blitz Championships 2026",
    "section": "Blitz | Stage 2 | Open",
    "women": false,
-   "tier": 5,
+   "tier": 4,
    "start": "2026-12-30",
    "end": "2026-12-30",
    "tz": "Asia/Istanbul",
@@ -2318,14 +2318,14 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-21T00:24:25+00:00"
+   "checked_at": "2026-12-21T10:37:49+00:00"
   },
   {
    "tour_id": "ohoeQnUv",
    "group": "FIDE World Rapid & Blitz Championships 2026",
    "section": "Blitz | Stage 2 | Women",
    "women": true,
-   "tier": 5,
+   "tier": 4,
    "start": "2026-12-30",
    "end": "2026-12-30",
    "tz": "Asia/Istanbul",
@@ -2353,11 +2353,10 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-21T00:24:25+00:00"
+   "checked_at": "2026-12-21T10:37:49+00:00"
   }
  ],
  "announcements": {
-  "_checked_at": "2026-12-21T00:24:25+00:00",
   "wcc-2026": {
    "start": "2026-11-22",
    "end": "2026-12-12",
