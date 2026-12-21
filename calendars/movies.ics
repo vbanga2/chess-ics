@@ -99,9 +99,9 @@ TRANSP:TRANSPARENT
 DESCRIPTION:In medieval England\, a mute peasant leads a quiet life raising
   a family on their farm\, but he's cursed to transform into a murderous we
  rewolf with each full moon.\n\nIn theaters · Rated R · 2 hr 1 min · Hor
- ror\, Fantasy\nStarring: Aaron Taylor-Johnson\, Lily-Rose Depp\, Willem Da
- foe\nDirector: Robert Eggers\n\nMore info: https://www.themoviedb.org/movi
- e/1421903\n\nSource: TMDB
+ ror\nStarring: Aaron Taylor-Johnson\, Lily-Rose Depp\, Willem Dafoe\nDirec
+ tor: Robert Eggers\n\nMore info: https://www.themoviedb.org/movie/1421903\
+ n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-artificial-20270108@chess-ics
@@ -117,6 +117,19 @@ DESCRIPTION:In November 2023\, amidst the height of a global AI boom\, Open
  dy\nStarring: Andrew Garfield\, Yura Borisov\, Jason Schwartzman\nDirector
  : Luca Guadagnino\n\nMore info: https://www.themoviedb.org/movie/1492198\n
  \nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:movies-golmaal-5-20270108@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:🎬 Golmaal 5
+TRANSP:TRANSPARENT
+DESCRIPTION:After 20 years of laughter\, chaos and unforgettable memories\,
+  the iconic Golmaal gang returns with a brand-new adventure.\n\nIn theater
+ s · Rated NR · 2 hr 30 min · Action\, Comedy\, Horror\nStarring: Ajay D
+ evgn\, Akshay Kumar\, Arshad Warsi\nDirector: Rohit Shetty\n\nMore info: h
+ ttps://www.themoviedb.org/movie/1214368\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-children-of-blood-and-bone-20270115@chess-ics
@@ -186,20 +199,6 @@ DESCRIPTION:Two children discover a wood full of pools leading to other wor
  ring: David McKenna\, Beatrice Campbell\, Daniel Craig\nDirector: Greta Ge
  rwig\n\nMore info: https://www.themoviedb.org/movie/1147572\n\nSource: TMD
  B
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-gatto-20270305@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270305
-DTEND;VALUE=DATE:20270306
-SUMMARY:🎬 Gatto
-TRANSP:TRANSPARENT
-DESCRIPTION:After years of maneuvering the canal-ridden\, superstitious cit
- y of Venice\, Italy\, a scrappy black cat named Nero begins to question wh
- ether he’s lived the right lives.\n\nIn theaters · Animation\, Comedy\,
-  Crime\nStarring: Mark Ruffalo\, Laurence Fishburne\, Enrico Casarosa\nDir
- ector: Enrico Casarosa\n\nMore info: https://www.themoviedb.org/movie/1497
- 464\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-sonic-the-hedgehog-4-20270319@chess-ics

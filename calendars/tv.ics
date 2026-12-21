@@ -66,4 +66,29 @@ DESCRIPTION:The strongest vocalists from across the United states compete i
   auditions\,…\n\nNBC · Reality\n\nMore info: https://www.themoviedb.org
  /tv/37678\n\nSource: TMDB
 END:VEVENT
+BEGIN:VEVENT
+UID:tv-american-dad-season-23-premiere-20270221@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:📺 American Dad!: Season 23 premiere
+TRANSP:TRANSPARENT
+DESCRIPTION:The series focuses on an eccentric motley crew that is the Smit
+ h family and their three housemates: Father\, husband\, and breadwinner St
+ an Smith\; his better half housewife\, Francine Smith\; their college-aged
+  daughter\,…\n\nFOX\, TBS · Animation\, Comedy\n\nMore info: https://ww
+ w.themoviedb.org/tv/1433\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-bob-s-burgers-season-17-premiere-20270221@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:📺 Bob's Burgers: Season 17 premiere
+TRANSP:TRANSPARENT
+DESCRIPTION:Bob's Burgers follows a third-generation restaurateur\, Bob\, a
+ s he runs Bob's Burgers with the help of his wife and their three kids.\n\
+ nFOX · Animation\, Comedy\n\nMore info: https://www.themoviedb.org/tv/327
+ 26\n\nSource: TMDB
+END:VEVENT
 END:VCALENDAR
