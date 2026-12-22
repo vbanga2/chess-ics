@@ -31,6 +31,18 @@ DESCRIPTION:Starting over isn't easy\, especially for small-town guy John N
  ww.themoviedb.org/tv/79744\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
+UID:tv-the-pitt-season-3-premiere-20270107@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:📺 The Pitt: Season 3 premiere
+TRANSP:TRANSPARENT
+DESCRIPTION:The staff of Pittsburgh's Trauma Medical Center work around the
+  clock to save lives in an overcrowded and underfunded emergency departmen
+ t.\n\nMax\, HBO Max · Drama\n\nMore info: https://www.themoviedb.org/tv/2
+ 50307\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
 UID:tv-rupaul-s-drag-race-season-19-premiere-20270108@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270108

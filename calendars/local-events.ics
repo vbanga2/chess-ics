@@ -7,44 +7,6 @@ X-WR-CALNAME:Top Sacramento Events
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:local-events-immaginarium-20261222@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:🎵 Immaginarium
-TRANSP:TRANSPARENT
-LOCATION:Cal Expo Race Track\, 1600 Exposition Boulevard\, Sacramento
-DESCRIPTION:Concert\n\nTickets: https://seatgeek.com/immaginarium-tickets/s
- acramento-california-cal-expo-race-track-2026-12-22-3-30-am/concert/190055
- 18\n\nSource: SeatGeek
-END:VEVENT
-BEGIN:VEVENT
-UID:local-events-high-voltage-holiday-celebration-folsom-20261221@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T030000Z
-DTEND:20261222T060000Z
-SUMMARY:🎵 High Voltage Holiday Celebration - Folsom
-TRANSP:TRANSPARENT
-LOCATION:Harris Center - Stage 1\, 10 College Parkway\, Folsom
-DESCRIPTION:Classical music\n\nTickets: https://seatgeek.com/high-voltage-h
- oliday-celebration-tickets/classical/2026-12-21-7-pm/18775225\n\nSource: S
- eatGeek
-END:VEVENT
-BEGIN:VEVENT
-UID:local-events-the-muppet-christmas-carol-in-concert-the-muppet-christmas
- -c-20261221@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T030000Z
-DTEND:20261222T060000Z
-SUMMARY:🎵 The Muppet Christmas Carol In Concert: The Muppet Christmas Ca
- rol
-TRANSP:TRANSPARENT
-LOCATION:Crest Theatre\, 1013 K Street\, Sacramento
-DESCRIPTION:Concert\n\nTickets: https://seatgeek.com/the-muppet-christmas-c
- arol-tickets/sacramento-california-crest-theatre-2026-12-21-7-pm/concert/1
- 9026446\n\nSource: SeatGeek
-END:VEVENT
-BEGIN:VEVENT
 UID:local-events-sacramento-ballet-the-nutcracker-20261222@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20261222T220000Z
@@ -912,15 +874,15 @@ DESCRIPTION:Theater\n\nTickets: https://seatgeek.com/beetlejuice-the-musica
  l-tickets/broadway/2027-01-12-7-30-pm/18690783\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-marcus-mangham-20270113@chess-ics
+UID:local-events-open-mic-night-20270113@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20270114T023000Z
 DTEND:20270114T043000Z
-SUMMARY:🎤 Marcus Mangham
+SUMMARY:🎤 Open Mic Night
 TRANSP:TRANSPARENT
 LOCATION:Punch Line Sacramento\, 2100 Arden Way\, Sacramento
-DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/marcus-mangham-tic
- kets/comedy/2027-01-13-6-30-pm/19084149\n\nSource: SeatGeek
+DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/open-mic-night-tic
+ kets/comedy/2027-01-13-6-30-pm/18690283\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-beetlejuice-the-musical-folsom-20270113@chess-ics
@@ -2355,18 +2317,6 @@ DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/lance-woods-ticket
  s/comedy/2027-02-17-7-30-pm/19052256\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-saltwound-20270218@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART:20270219T020000Z
-DTEND:20270219T050000Z
-SUMMARY:🎵 Saltwound
-TRANSP:TRANSPARENT
-LOCATION:Goldfield Trading Post - Roseville\, 238 Vernon St\, Roseville
-DESCRIPTION:Concert\n\nTickets: https://seatgeek.com/saltwound-tickets/rose
- ville-california-goldfield-trading-post-roseville-2027-02-18-6-pm/concert/
- 19111807\n\nSource: SeatGeek
-END:VEVENT
-BEGIN:VEVENT
 UID:local-events-usama-siddiquee-20270218@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20270219T030000Z
@@ -2377,6 +2327,19 @@ LOCATION:Punch Line Sacramento\, 2100 Arden Way\, Sacramento
 DESCRIPTION:Comedy show\nMore showtimes: 9:15 PM\n\nTickets: https://seatge
  ek.com/usama-siddiquee-tickets/comedy/2027-02-18-7-pm/18250259\n\nSource: 
  SeatGeek
+END:VEVENT
+BEGIN:VEVENT
+UID:local-events-ottmar-liebert-20270218@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART:20270219T030000Z
+DTEND:20270219T060000Z
+SUMMARY:🎵 Ottmar Liebert
+TRANSP:TRANSPARENT
+LOCATION:Sofia Tsakopoulos Center for The Arts\, 2700 Capitol Ave\, Sacrame
+ nto
+DESCRIPTION:Jazz concert\n\nTickets: https://seatgeek.com/ottmar-liebert-ti
+ ckets/sacramento-california-sofia-tsakopoulos-center-for-the-arts-2027-02-
+ 18-7-pm/concert/19116544\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-there-goes-the-neighborhood-20270218@chess-ics
@@ -2572,15 +2535,17 @@ DESCRIPTION:Comedy show\nMore showtimes: 9:15 PM\n\nTickets: https://seatge
  SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-sacramento-comedy-showcase-20270221@chess-ics
+UID:local-events-tinsley-ellis-20270221@chess-ics
 DTSTAMP:20260101T000000Z
-DTSTART:20270222T033000Z
-DTEND:20270222T053000Z
-SUMMARY:🎤 Sacramento Comedy Showcase
+DTSTART:20270222T030000Z
+DTEND:20270222T060000Z
+SUMMARY:🎵 Tinsley Ellis
 TRANSP:TRANSPARENT
-LOCATION:Punch Line Sacramento\, 2100 Arden Way\, Sacramento
-DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/sacramento-comedy-
- showcase-tickets/comedy/2027-02-21-7-30-pm/19091971\n\nSource: SeatGeek
+LOCATION:Sofia Tsakopoulos Center for The Arts\, 2700 Capitol Ave\, Sacrame
+ nto
+DESCRIPTION:Jazz concert\n\nTickets: https://seatgeek.com/tinsley-ellis-tic
+ kets/sacramento-california-sofia-tsakopoulos-center-for-the-arts-2027-02-2
+ 1-7-pm/concert/19116535\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-karan-aujla-rescheduled-from-11-7-2026-20270221@chess-ics
@@ -3872,6 +3837,64 @@ TRANSP:TRANSPARENT
 LOCATION:Crest Theatre\, 1013 K Street\, Sacramento
 DESCRIPTION:Concert\n\nTickets: https://seatgeek.com/valerie-tickets/sacram
  ento-california-crest-theatre-2027-03-20-8-pm/concert/19014680\n\nSource: 
+ SeatGeek
+END:VEVENT
+BEGIN:VEVENT
+UID:local-events-les-miserables-sacramento-20270321@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART:20270321T203000Z
+DTEND:20270321T223000Z
+SUMMARY:🎭 Les Miserables - Sacramento
+TRANSP:TRANSPARENT
+LOCATION:UC Davis Health Pavilion\, 1419 H Street\, Sacramento
+DESCRIPTION:Theater\n\nTickets: https://seatgeek.com/les-miserables-tickets
+ /broadway/2027-03-21-1-30-pm/19033185\n\nSource: SeatGeek
+END:VEVENT
+BEGIN:VEVENT
+UID:local-events-tosca-sacramento-20270321@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART:20270321T210000Z
+DTEND:20270321T230000Z
+SUMMARY:🎭 Tosca - Sacramento
+TRANSP:TRANSPARENT
+LOCATION:SAFE Credit Union Performing Arts Center\, 1301 L Street\, Sacrame
+ nto
+DESCRIPTION:Opera\n\nTickets: https://seatgeek.com/tosca-tickets/opera/2027
+ -03-21-2-pm/18370202\n\nSource: SeatGeek
+END:VEVENT
+BEGIN:VEVENT
+UID:local-events-mystery-science-theater-3000-live-20270321@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART:20270322T020000Z
+DTEND:20270322T040000Z
+SUMMARY:🎤 Mystery Science Theater 3000 Live!
+TRANSP:TRANSPARENT
+LOCATION:Channel 24 - Sacramento\, 1800 24th St\, Sacramento
+DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/mystery-science-th
+ eater-3000-tickets/comedy/2027-03-21-7-pm/18784964\n\nSource: SeatGeek
+END:VEVENT
+BEGIN:VEVENT
+UID:local-events-ma-20270321@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART:20270322T020000Z
+DTEND:20270322T050000Z
+SUMMARY:🎵 Ma
+TRANSP:TRANSPARENT
+LOCATION:Ace of Spades\, 1417 R Street\, Sacramento
+DESCRIPTION:Concert\n\nTickets: https://seatgeek.com/ma-tickets/sacramento-
+ california-ace-of-spades-2027-03-21-7-pm/concert/18846309\n\nSource: SeatG
+ eek
+END:VEVENT
+BEGIN:VEVENT
+UID:local-events-mya-with-janine-20270321@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART:20270322T030000Z
+DTEND:20270322T060000Z
+SUMMARY:🎵 Mya with Janine
+TRANSP:TRANSPARENT
+LOCATION:Ace of Spades\, 1417 R Street\, Sacramento
+DESCRIPTION:Rnb concert\n\nTickets: https://seatgeek.com/mya-tickets/sacram
+ ento-california-ace-of-spades-2027-03-21-8-pm/concert/18846312\n\nSource: 
  SeatGeek
 END:VEVENT
 END:VCALENDAR

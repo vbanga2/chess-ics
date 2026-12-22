@@ -159,20 +159,6 @@ DESCRIPTION:Pulled back into the fight when the Beekeeper organization goes
  rg/movie/1440769\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
-UID:movies-puella-magi-madoka-magica-the-movie-walpurgisnacht-rising-202701
- 16@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-SUMMARY:🎬 Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-
-TRANSP:TRANSPARENT
-DESCRIPTION:After the events of Rebellion\, the world appears to be in bala
- nce—but that peace is fragile.\n\nIn theaters · 2 hr · Animation\, Dra
- ma\, Mystery\nStarring: Aoi Yuki\, Chiwa Saito\, Eri Kitamura\nDirectors: 
- Yukihiro Miyamoto and Akiyuki Shinbo\n\nMore info: https://www.themoviedb.
- org/movie/822653\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
 UID:movies-ice-age-boiling-point-20270205@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270205
@@ -195,10 +181,36 @@ DTEND;VALUE=DATE:20270213
 SUMMARY:🎬 Narnia: The Magician's Nephew
 TRANSP:TRANSPARENT
 DESCRIPTION:Two children discover a wood full of pools leading to other wor
- lds.\n\nIn theaters · Rated PG · 2 hr · Action\, Fantasy\, Family\nStar
- ring: David McKenna\, Beatrice Campbell\, Daniel Craig\nDirector: Greta Ge
- rwig\n\nMore info: https://www.themoviedb.org/movie/1147572\n\nSource: TMD
- B
+ lds.\n\nIn theaters · Rated PG · Action\, Fantasy\, Family\nStarring: Da
+ vid McKenna\, Beatrice Campbell\, Daniel Craig\nDirector: Greta Gerwig\n\n
+ More info: https://www.themoviedb.org/movie/1147572\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:movies-gatto-20270305@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:🎬 Gatto
+TRANSP:TRANSPARENT
+DESCRIPTION:After years of maneuvering the canal-ridden\, superstitious cit
+ y of Venice\, Italy\, a scrappy black cat named Nero begins to question wh
+ ether he’s lived the right lives.\n\nIn theaters · Animation\, Comedy\,
+  Crime\nStarring: Mark Ruffalo\, Laurence Fishburne\, Enrico Casarosa\nDir
+ ector: Enrico Casarosa\n\nMore info: https://www.themoviedb.org/movie/1497
+ 464\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:movies-the-exorcist-martyrs-20270312@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:🎬 The Exorcist: Martyrs
+TRANSP:TRANSPARENT
+DESCRIPTION:Thirteen years ago\, New York City detective Julie Miller ended
+  the terror reign of satanic serial killer Father Sunday.\n\nIn theaters 
+ · Rated R · Horror\, Thriller\nStarring: Scarlett Johansson\, Sasha Call
+ e\, Chiwetel Ejiofor\nDirector: Mike Flanagan\n\nMore info: https://www.th
+ emoviedb.org/movie/1297467\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-sonic-the-hedgehog-4-20270319@chess-ics
@@ -239,19 +251,6 @@ DESCRIPTION:The emperor gives Jinshi an order: He must grant the final wish
  eland.\n\nIn theaters · 1 hr 59 min · Animation\, Drama\, Mystery\nStarr
  ing: Aoi Yuki\, Takeo Otsuka\, Katsuyuki Konishi\nDirector: Norihiro Nagan
  uma\n\nMore info: https://www.themoviedb.org/movie/1566920\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-how-to-train-your-dragon-2-20270521@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270521
-DTEND;VALUE=DATE:20270522
-SUMMARY:🎬 How to Train Your Dragon 2
-TRANSP:TRANSPARENT
-DESCRIPTION:Two years after Hiccup\, Toothless\, Astrid\, and their friends
-  united Vikings and dragons\, harmony reigns on the island of Berk.\n\nIn 
- theaters · Fantasy\, Family\, Action\nStarring: Mason Thames\, Nico Parke
- r\, Cate Blanchett\nDirector: Dean DeBlois\n\nMore info: https://www.themo
- viedb.org/movie/1458319\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-star-wars-starfighter-20270528@chess-ics
