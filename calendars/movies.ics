@@ -7,6 +7,19 @@ X-WR-CALNAME:Big Movie Releases
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:movies-king-20261223@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:🎬 King
+TRANSP:TRANSPARENT
+DESCRIPTION:Mentor and disciple embark on a perilous journey\, pushing thei
+ r survival skills to the limit against overwhelming odds and unforgiving e
+ nvironments.\n\nIn theaters · 3 hr 18 min · Action\, Thriller\nStarring:
+  Shah Rukh Khan\, Suhana Khan\, Deepika Padukone\nDirector: Siddharth Anan
+ d\n\nMore info: https://www.themoviedb.org/movie/1145110\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
 UID:movies-the-angry-birds-movie-3-20261223@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261223
@@ -18,19 +31,6 @@ DESCRIPTION:Red faces his greatest challenge yet—surviving fatherhood…
  ture\, Animation\, Comedy\nStarring: Jason Sudeikis\, Josh Gad\, Rachel Bl
  oom\nDirector: John Rice\n\nMore info: https://www.themoviedb.org/movie/13
  00926\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-king-20261224@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:🎬 King
-TRANSP:TRANSPARENT
-DESCRIPTION:Mentor and disciple embark on a perilous journey\, pushing thei
- r survival skills to the limit against overwhelming odds and unforgiving e
- nvironments.\n\nIn theaters · 3 hr 17 min · Action\, Thriller\nStarring:
-  Shah Rukh Khan\, Suhana Khan\, Deepika Padukone\nDirector: Siddharth Anan
- d\n\nMore info: https://www.themoviedb.org/movie/1145110\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-coward-20261225@chess-ics
@@ -186,20 +186,6 @@ DESCRIPTION:Two children discover a wood full of pools leading to other wor
  More info: https://www.themoviedb.org/movie/1147572\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
-UID:movies-gatto-20270305@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270305
-DTEND;VALUE=DATE:20270306
-SUMMARY:🎬 Gatto
-TRANSP:TRANSPARENT
-DESCRIPTION:After years of maneuvering the canal-ridden\, superstitious cit
- y of Venice\, Italy\, a scrappy black cat named Nero begins to question wh
- ether he’s lived the right lives.\n\nIn theaters · Animation\, Comedy\,
-  Crime\nStarring: Mark Ruffalo\, Laurence Fishburne\, Enrico Casarosa\nDir
- ector: Enrico Casarosa\n\nMore info: https://www.themoviedb.org/movie/1497
- 464\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
 UID:movies-the-exorcist-martyrs-20270312@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270312
@@ -251,6 +237,18 @@ DESCRIPTION:The emperor gives Jinshi an order: He must grant the final wish
  eland.\n\nIn theaters · 1 hr 59 min · Animation\, Drama\, Mystery\nStarr
  ing: Aoi Yuki\, Takeo Otsuka\, Katsuyuki Konishi\nDirector: Norihiro Nagan
  uma\n\nMore info: https://www.themoviedb.org/movie/1566920\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:movies-the-legend-of-zelda-20270430@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:🎬 The Legend of Zelda
+TRANSP:TRANSPARENT
+DESCRIPTION:A live-action adaptation of Nintendo's Legend of Zelda video ga
+ me series.\n\nIn theaters · Action\, Adventure\, Fantasy\nStarring: Benja
+ min Evan Ainsworth\, Bo Bragason\, Uli Latukefu\nDirector: Wes Ball\n\nMor
+ e info: https://www.themoviedb.org/movie/1177369\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-star-wars-starfighter-20270528@chess-ics

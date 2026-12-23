@@ -66,6 +66,17 @@ DESCRIPTION:PBS' premier science series helps viewers of all ages explore t
  ://www.themoviedb.org/tv/3562\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
+UID:tv-mayday-season-27-premiere-20270131@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:📺 Mayday: Season 27 premiere
+TRANSP:TRANSPARENT
+DESCRIPTION:Major real-life air disasters are depicted in this series.\n\nD
+ iscovery · Documentary\, Drama\, Crime\n\nMore info: https://www.themovie
+ db.org/tv/90\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
 UID:tv-the-voice-season-31-premiere-20270201@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270201
@@ -102,5 +113,17 @@ DESCRIPTION:Bob's Burgers follows a third-generation restaurateur\, Bob\, a
  s he runs Bob's Burgers with the help of his wife and their three kids.\n\
  nFOX · Animation\, Comedy\n\nMore info: https://www.themoviedb.org/tv/327
  26\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-family-guy-season-25-premiere-20270221@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:📺 Family Guy: Season 25 premiere
+TRANSP:TRANSPARENT
+DESCRIPTION:Sick\, twisted\, politically incorrect and Freakin' Sweet anima
+ ted series featuring the adventures of the dysfunctional Griffin family.\n
+ \nFOX · Animation\, Comedy\n\nMore info: https://www.themoviedb.org/tv/14
+ 34\n\nSource: TMDB
 END:VEVENT
 END:VCALENDAR
