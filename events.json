@@ -1773,7 +1773,7 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-23T19:00:17+00:00"
+   "checked_at": "2026-12-24T01:29:29+00:00"
   },
   {
    "tour_id": "TJVFnFcL",
@@ -1863,7 +1863,7 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-23T19:00:17+00:00"
+   "checked_at": "2026-12-24T01:29:29+00:00"
   },
   {
    "tour_id": "ZgU5O7qM",
@@ -1943,7 +1943,7 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-23T19:00:17+00:00"
+   "checked_at": "2026-12-24T01:29:29+00:00"
   },
   {
    "tour_id": "6IfWO9Z4",
@@ -2183,7 +2183,7 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-23T19:00:17+00:00"
+   "checked_at": "2026-12-24T01:29:29+00:00"
   },
   {
    "tour_id": "rsPSCskS",
@@ -2318,7 +2318,7 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-23T19:00:17+00:00"
+   "checked_at": "2026-12-24T01:29:29+00:00"
   },
   {
    "tour_id": "ohoeQnUv",
@@ -2353,11 +2353,10 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-23T19:00:17+00:00"
+   "checked_at": "2026-12-24T01:29:29+00:00"
   }
  ],
  "announcements": {
-  "_checked_at": "2026-12-23T19:00:17+00:00",
   "wcc-2026": {
    "start": "2026-11-22",
    "end": "2026-12-12",
