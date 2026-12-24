@@ -7,32 +7,6 @@ X-WR-CALNAME:Big Movie Releases
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:movies-king-20261223@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:🎬 King
-TRANSP:TRANSPARENT
-DESCRIPTION:Mentor and disciple embark on a perilous journey\, pushing thei
- r survival skills to the limit against overwhelming odds and unforgiving e
- nvironments.\n\nIn theaters · 3 hr 18 min · Action\, Thriller\nStarring:
-  Shah Rukh Khan\, Suhana Khan\, Deepika Padukone\nDirector: Siddharth Anan
- d\n\nMore info: https://www.themoviedb.org/movie/1145110\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-the-angry-birds-movie-3-20261223@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:🎬 The Angry Birds Movie 3
-TRANSP:TRANSPARENT
-DESCRIPTION:Red faces his greatest challenge yet—surviving fatherhood… 
- while saving the world.\n\nIn theaters · Rated PG · 1 hr 36 min · Adven
- ture\, Animation\, Comedy\nStarring: Jason Sudeikis\, Josh Gad\, Rachel Bl
- oom\nDirector: John Rice\n\nMore info: https://www.themoviedb.org/movie/13
- 00926\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
 UID:movies-coward-20261225@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261225
@@ -174,6 +148,21 @@ DESCRIPTION:A dinosaur-and-lava-filled madcap adventure takes Manny\, Sid\,
  ource: TMDB
 END:VEVENT
 BEGIN:VEVENT
+UID:movies-remain-20270205@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:🎬 Remain
+TRANSP:TRANSPARENT
+DESCRIPTION:When reclusive architect Tate Gordon moves to small coastal tow
+ n to complete his latest project\, he encounters an alluring young woman w
+ ho pulls him out of his shell\, and into the center of a deadly mystery th
+ at hangs…\n\nIn theaters · Rated PG-13 · Romance\, Mystery\, Thriller\
+ nStarring: Jake Gyllenhaal\, Phoebe Dynevor\, Ashley Walters\nDirector: M.
+  Night Shyamalan\n\nMore info: https://www.themoviedb.org/movie/1425859\n\
+ nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
 UID:movies-narnia-the-magician-s-nephew-20270212@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270212
@@ -184,6 +173,20 @@ DESCRIPTION:Two children discover a wood full of pools leading to other wor
  lds.\n\nIn theaters · Rated PG · Action\, Fantasy\, Family\nStarring: Da
  vid McKenna\, Beatrice Campbell\, Daniel Craig\nDirector: Greta Gerwig\n\n
  More info: https://www.themoviedb.org/movie/1147572\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:movies-gatto-20270305@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:🎬 Gatto
+TRANSP:TRANSPARENT
+DESCRIPTION:After years of maneuvering the canal-ridden\, superstitious cit
+ y of Venice\, Italy\, a scrappy black cat named Nero begins to question wh
+ ether he’s lived the right lives.\n\nIn theaters · Animation\, Comedy\,
+  Crime\nStarring: Mark Ruffalo\, Laurence Fishburne\, Enrico Casarosa\nDir
+ ector: Enrico Casarosa\n\nMore info: https://www.themoviedb.org/movie/1497
+ 464\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-the-exorcist-martyrs-20270312@chess-ics
@@ -246,23 +249,22 @@ DTEND;VALUE=DATE:20270501
 SUMMARY:🎬 The Legend of Zelda
 TRANSP:TRANSPARENT
 DESCRIPTION:A live-action adaptation of Nintendo's Legend of Zelda video ga
- me series.\n\nIn theaters · Action\, Adventure\, Fantasy\nStarring: Benja
- min Evan Ainsworth\, Bo Bragason\, Uli Latukefu\nDirector: Wes Ball\n\nMor
+ me series.\n\nIn theaters · Action\, Adventure\, Fantasy\nStarring: Bo Br
+ agason\, Benjamin Evan Ainsworth\, Uli Latukefu\nDirector: Wes Ball\n\nMor
  e info: https://www.themoviedb.org/movie/1177369\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
-UID:movies-star-wars-starfighter-20270528@chess-ics
+UID:movies-anything-but-ghosts-20270507@chess-ics
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270528
-DTEND;VALUE=DATE:20270529
-SUMMARY:🎬 Star Wars: Starfighter
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:🎬 Anything but Ghosts
 TRANSP:TRANSPARENT
-DESCRIPTION:When cynical rogue Kade Auberon is confronted by his mysterious
-  past\, he is hurled into a dangerous adventure across the galaxy that put
- s him on a crash course with destiny.\n\nIn theaters · Science Fiction\, 
- Adventure\, Action\nStarring: Ryan Gosling\, Flynn Gray\, Mia Goth\nDirect
- or: Shawn Levy\n\nMore info: https://www.themoviedb.org/movie/1417668\n\nS
- ource: TMDB
+DESCRIPTION:When a group of fame-seeking wannabe "ghosthunters" find themse
+ lves in over their heads\, things spiral wildly and terrifyingly out of co
+ ntrol.\n\nIn theaters · Horror\, Comedy\nStarring: Curry Barker\, Cooper 
+ Tomlinson\, Chris Reinacher\nDirector: Curry Barker\n\nMore info: https://
+ www.themoviedb.org/movie/1540936\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-spider-man-beyond-the-spider-verse-20270618@chess-ics
