@@ -7,17 +7,6 @@ X-WR-CALNAME:Big TV Premieres
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:tv-harry-potter-series-premiere-20261225@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:📺 Harry Potter (series premiere)
-TRANSP:TRANSPARENT
-DESCRIPTION:There is nothing special about Harry Potter - at least that's w
- hat his Aunt Petunia always says.\n\nHBO · Sci-Fi & Fantasy\, Action & Ad
- venture\n\nMore info: https://www.themoviedb.org/tv/224377\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-all-elite-wrestling-dynamite-season-9-premiere-20270101@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270101

@@ -7,77 +7,6 @@ X-WR-CALNAME:Big Movie Releases
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:movies-coward-20261225@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:🎬 Coward
-TRANSP:TRANSPARENT
-DESCRIPTION:Surrounded by brutality but bound by a tender intimacy\, two Wo
- rld War I soldiers find a fragile sanctuary of love and art amid the shado
- ws of the Belgian trenches.\n\nIn theaters · Rated NR · 2 hr 7 min · Dr
- ama\, Romance\, War\nStarring: Emmanuel Macchia\, Valentin Campagne\, Jef 
- Jacobs\nDirector: Lukas Dhont\n\nMore info: https://www.themoviedb.org/mov
- ie/1437981\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-jumanji-open-world-20261225@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:🎬 Jumanji: Open World
-TRANSP:TRANSPARENT
-DESCRIPTION:Our heroes have escaped the ever-changing jungles of Jumanji be
- fore\, but this time\, the game comes home—as Jumanji breaks free of its
-  console\, unleashing its chaos into our world.\n\nIn theaters · Rated PG
- -13 · 2 hr 1 min · Adventure\, Comedy\, Fantasy\nStarring: Dwayne Johnso
- n\, Kevin Hart\, Jack Black\nDirector: Jake Kasdan\n\nMore info: https://w
- ww.themoviedb.org/movie/1260649\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-mr-irrelevant-20261225@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:🎬 Mr. Irrelevant
-TRANSP:TRANSPARENT
-DESCRIPTION:The last player selected in the 1983 NFL draft by the New York 
- Giants\, underdog John Tuggle defies expectations on and off the field for
-  head coach Bill Parcells\, his newfound love\, and his team\, proving tha
- t…\n\nIn theaters · Rated PG-13 · 2 hr 5 min · Drama\nStarring: David
-  Corenswet\, Isabel May\, Michael Shannon\nDirector: Jonathan Levine\n\nMo
- re info: https://www.themoviedb.org/movie/1372443\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-the-debut-20261225@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:🎬 The Debut
-TRANSP:TRANSPARENT
-DESCRIPTION:When Mona Friedman is cast in a bit part at a small community t
- heater\, she transforms from a shy\, unassuming housewife into a zealous m
- ethod actor willing to do anything to protect the artistic integrity of he
- r…\n\nIn theaters · Rated R · 1 hr 45 min · Music\, Comedy\, Drama\nS
- tarring: Julianne Moore\, Paul Giamatti\, Halle Bailey\nDirector: Jesse Ei
- senberg\n\nMore info: https://www.themoviedb.org/movie/1391239\n\nSource: 
- TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-werwulf-20261225@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:🎬 Werwulf
-TRANSP:TRANSPARENT
-DESCRIPTION:In medieval England\, a mute peasant leads a quiet life raising
-  a family on their farm\, but he's cursed to transform into a murderous we
- rewolf with each full moon.\n\nIn theaters · Rated R · 2 hr 1 min · Hor
- ror\nStarring: Aaron Taylor-Johnson\, Lily-Rose Depp\, Willem Dafoe\nDirec
- tor: Robert Eggers\n\nMore info: https://www.themoviedb.org/movie/1421903\
- n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
 UID:movies-artificial-20270108@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270108
@@ -119,6 +48,19 @@ DESCRIPTION:In the world of Orïsha\, a young woman goes on a quest to recl
  d\n\nMore info: https://www.themoviedb.org/movie/621304\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
+UID:movies-sending-spree-20270115@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🎬 Sending Spree
+TRANSP:TRANSPARENT
+DESCRIPTION:Michaela Kiersch goes on a global sending spree\, becoming the 
+ first woman ever to climb both V15 boulders and 5.15 routes.\n\nIn theater
+ s · 20 min · Documentary\nStarring: Michaela Kiersch\nDirector: Brett Lo
+ well\n\nMore info: https://www.themoviedb.org/movie/1804914\n\nSource: TMD
+ B
+END:VEVENT
+BEGIN:VEVENT
 UID:movies-the-beekeeper-2-20270115@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270115
@@ -131,6 +73,20 @@ DESCRIPTION:Pulled back into the fight when the Beekeeper organization goes
  · Action\, Crime\, Thriller\nStarring: Jason Statham\, Jeremy Irons\, Yar
  a Shahidi\nDirector: Timo Tjahjanto\n\nMore info: https://www.themoviedb.o
  rg/movie/1440769\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:movies-puella-magi-madoka-magica-the-movie-walpurgisnacht-rising-202701
+ 16@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:🎬 Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-
+TRANSP:TRANSPARENT
+DESCRIPTION:After the events of Rebellion\, the world appears to be in bala
+ nce—but that peace is fragile.\n\nIn theaters · 2 hr · Animation\, Dra
+ ma\, Mystery\nStarring: Aoi Yuki\, Chiwa Saito\, Eri Kitamura\nDirectors: 
+ Yukihiro Miyamoto and Akiyuki Shinbo\n\nMore info: https://www.themoviedb.
+ org/movie/822653\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-ice-age-boiling-point-20270205@chess-ics
@@ -242,6 +198,21 @@ DESCRIPTION:The emperor gives Jinshi an order: He must grant the final wish
  uma\n\nMore info: https://www.themoviedb.org/movie/1566920\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
+UID:movies-not-alone-20270416@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:🎬 Not Alone
+TRANSP:TRANSPARENT
+DESCRIPTION:While preparing for a revolutionary space launch\, Joe\, an int
+ roverted rocket mechanic\, and Fran\, a brilliant astro-botanist\, spark a
+ n unexpected romance—only for three runaway aliens to crash-land in Joe
+ ’s home\,…\n\nIn theaters · Animation\, Science Fiction\, Comedy\nSta
+ rring: Timothée Chalamet\, Selena Gomez\, Rob Brydon\nDirectors: Eric Gui
+ llon and Claire Dodgson\n\nMore info: https://www.themoviedb.org/movie/171
+ 8699\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
 UID:movies-the-legend-of-zelda-20270430@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270430
@@ -265,6 +236,33 @@ DESCRIPTION:When a group of fame-seeking wannabe "ghosthunters" find themse
  ntrol.\n\nIn theaters · Horror\, Comedy\nStarring: Curry Barker\, Cooper 
  Tomlinson\, Chris Reinacher\nDirector: Curry Barker\n\nMore info: https://
  www.themoviedb.org/movie/1540936\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:movies-star-wars-starfighter-20270528@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:🎬 Star Wars: Starfighter
+TRANSP:TRANSPARENT
+DESCRIPTION:When cynical rogue Kade Auberon is confronted by his mysterious
+  past\, he is hurled into a dangerous adventure across the galaxy that put
+ s him on a crash course with destiny.\n\nIn theaters · Science Fiction\, 
+ Adventure\, Action\nStarring: Ryan Gosling\, Flynn Gray\, Mia Goth\nDirect
+ or: Shawn Levy\n\nMore info: https://www.themoviedb.org/movie/1417668\n\nS
+ ource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:movies-dragon-20270610@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:🎬 Dragon
+TRANSP:TRANSPARENT
+DESCRIPTION:Set in 1967 around International Opium Trade by Afghan Trading 
+ Company and Golden Trading Company\n\nIn theaters · Action\, Crime\, Dram
+ a\nStarring: N.T. Rama Rao Jr.\, Anil Kapoor\, Biju Menon\nDirector: Prash
+ anth Neel\n\nMore info: https://www.themoviedb.org/movie/645708\n\nSource:
+  TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-spider-man-beyond-the-spider-verse-20270618@chess-ics
