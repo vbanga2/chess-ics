@@ -1769,11 +1769,108 @@
      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-1-30/round-13/QPqdheug"
     }
    ],
-   "players": [],
-   "player_count": 0,
+   "players": [
+    {
+     "name": "Carlsen, Magnus",
+     "title": "GM",
+     "rating": 2804,
+     "score": null,
+     "played": 0,
+     "rank": 1
+    },
+    {
+     "name": "Caruana, Fabiano",
+     "title": "GM",
+     "rating": 2792,
+     "score": null,
+     "played": 0,
+     "rank": 2
+    },
+    {
+     "name": "Giri, Anish",
+     "title": "GM",
+     "rating": 2756,
+     "score": null,
+     "played": 0,
+     "rank": 3
+    },
+    {
+     "name": "Abdusattorov, Nodirbek",
+     "title": "GM",
+     "rating": 2751,
+     "score": null,
+     "played": 0,
+     "rank": 4
+    },
+    {
+     "name": "Praggnanandhaa R",
+     "title": "GM",
+     "rating": 2751,
+     "score": null,
+     "played": 0,
+     "rank": 5
+    },
+    {
+     "name": "Keymer, Vincent",
+     "title": "GM",
+     "rating": 2750,
+     "score": null,
+     "played": 0,
+     "rank": 6
+    },
+    {
+     "name": "Duda, Jan-Krzysztof",
+     "title": "GM",
+     "rating": 2740,
+     "score": null,
+     "played": 0,
+     "rank": 7
+    },
+    {
+     "name": "Nepomniachtchi, Ian",
+     "title": "GM",
+     "rating": 2725,
+     "score": null,
+     "played": 0,
+     "rank": 8
+    },
+    {
+     "name": "Erigaisi Arjun",
+     "title": "GM",
+     "rating": 2724,
+     "score": null,
+     "played": 0,
+     "rank": 9
+    },
+    {
+     "name": "Van Foreest, Jorden",
+     "title": "GM",
+     "rating": 2722,
+     "score": null,
+     "played": 0,
+     "rank": 10
+    },
+    {
+     "name": "Aronian, Levon",
+     "title": "GM",
+     "rating": 2720,
+     "score": null,
+     "played": 0,
+     "rank": 11
+    },
+    {
+     "name": "Tabatabaei, M. Amin",
+     "title": "GM",
+     "rating": 2720,
+     "score": null,
+     "played": 0,
+     "rank": 12
+    }
+   ],
+   "player_count": 228,
    "any_played": false,
-   "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-26T01:12:00+00:00"
+   "as_of": "2026-12-26T10:01:29+00:00",
+   "checked_at": "2026-12-26T10:01:29+00:00"
   },
   {
    "tour_id": "TJVFnFcL",
@@ -1859,11 +1956,108 @@
      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-31/round-13/1ZIhM5nO"
     }
    ],
-   "players": [],
-   "player_count": 0,
+   "players": [
+    {
+     "name": "Carlsen, Magnus",
+     "title": "GM",
+     "rating": 2804,
+     "score": null,
+     "played": 0,
+     "rank": 1
+    },
+    {
+     "name": "Caruana, Fabiano",
+     "title": "GM",
+     "rating": 2792,
+     "score": null,
+     "played": 0,
+     "rank": 2
+    },
+    {
+     "name": "Giri, Anish",
+     "title": "GM",
+     "rating": 2756,
+     "score": null,
+     "played": 0,
+     "rank": 3
+    },
+    {
+     "name": "Abdusattorov, Nodirbek",
+     "title": "GM",
+     "rating": 2751,
+     "score": null,
+     "played": 0,
+     "rank": 4
+    },
+    {
+     "name": "Praggnanandhaa R",
+     "title": "GM",
+     "rating": 2751,
+     "score": null,
+     "played": 0,
+     "rank": 5
+    },
+    {
+     "name": "Keymer, Vincent",
+     "title": "GM",
+     "rating": 2750,
+     "score": null,
+     "played": 0,
+     "rank": 6
+    },
+    {
+     "name": "Duda, Jan-Krzysztof",
+     "title": "GM",
+     "rating": 2740,
+     "score": null,
+     "played": 0,
+     "rank": 7
+    },
+    {
+     "name": "Nepomniachtchi, Ian",
+     "title": "GM",
+     "rating": 2725,
+     "score": null,
+     "played": 0,
+     "rank": 8
+    },
+    {
+     "name": "Erigaisi Arjun",
+     "title": "GM",
+     "rating": 2724,
+     "score": null,
+     "played": 0,
+     "rank": 9
+    },
+    {
+     "name": "Van Foreest, Jorden",
+     "title": "GM",
+     "rating": 2722,
+     "score": null,
+     "played": 0,
+     "rank": 10
+    },
+    {
+     "name": "Aronian, Levon",
+     "title": "GM",
+     "rating": 2720,
+     "score": null,
+     "played": 0,
+     "rank": 11
+    },
+    {
+     "name": "Tabatabaei, M. Amin",
+     "title": "GM",
+     "rating": 2720,
+     "score": null,
+     "played": 0,
+     "rank": 12
+    }
+   ],
+   "player_count": 228,
    "any_played": false,
-   "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-26T01:12:00+00:00"
+   "as_of": "2026-12-26T10:01:29+00:00",
+   "checked_at": "2026-12-26T10:01:29+00:00"
   },
   {
    "tour_id": "ZgU5O7qM",
@@ -1939,11 +2133,108 @@
      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-11/3RxG9nCA"
     }
    ],
-   "players": [],
-   "player_count": 0,
+   "players": [
+    {
+     "name": "Zhu, Jiner",
+     "title": "GM",
+     "rating": 2559,
+     "score": null,
+     "played": 0,
+     "rank": 1
+    },
+    {
+     "name": "Goryachkina, Aleksandra",
+     "title": "GM",
+     "rating": 2540,
+     "score": null,
+     "played": 0,
+     "rank": 2
+    },
+    {
+     "name": "Lei, Tingjie",
+     "title": "GM",
+     "rating": 2540,
+     "score": null,
+     "played": 0,
+     "rank": 3
+    },
+    {
+     "name": "Assaubayeva, Bibisara",
+     "title": "GM",
+     "rating": 2537,
+     "score": null,
+     "played": 0,
+     "rank": 4
+    },
+    {
+     "name": "Tan, Zhongyi",
+     "title": "GM",
+     "rating": 2531,
+     "score": null,
+     "played": 0,
+     "rank": 5
+    },
+    {
+     "name": "Shuvalova, Polina",
+     "title": "IM",
+     "rating": 2527,
+     "score": null,
+     "played": 0,
+     "rank": 6
+    },
+    {
+     "name": "Muzychuk, Anna",
+     "title": "GM",
+     "rating": 2524,
+     "score": null,
+     "played": 0,
+     "rank": 7
+    },
+    {
+     "name": "Koneru, Humpy",
+     "title": "GM",
+     "rating": 2520,
+     "score": null,
+     "played": 0,
+     "rank": 8
+    },
+    {
+     "name": "Lagno, Kateryna",
+     "title": "GM",
+     "rating": 2499,
+     "score": null,
+     "played": 0,
+     "rank": 9
+    },
+    {
+     "name": "Kosteniuk, Alexandra",
+     "title": "GM",
+     "rating": 2478,
+     "score": null,
+     "played": 0,
+     "rank": 10
+    },
+    {
+     "name": "Lee, Alice",
+     "title": "IM",
+     "rating": 2473,
+     "score": null,
+     "played": 0,
+     "rank": 11
+    },
+    {
+     "name": "Song, Yuxin",
+     "title": "IM",
+     "rating": 2468,
+     "score": null,
+     "played": 0,
+     "rank": 12
+    }
+   ],
+   "player_count": 150,
    "any_played": false,
-   "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-26T01:12:00+00:00"
+   "as_of": "2026-12-26T10:01:29+00:00",
+   "checked_at": "2026-12-26T10:01:29+00:00"
   },
   {
    "tour_id": "6IfWO9Z4",
@@ -2063,7 +2354,7 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-26T01:12:00+00:00"
+   "checked_at": "2026-12-26T10:01:29+00:00"
   },
   {
    "tour_id": "at3BwiaH",
@@ -2183,7 +2474,7 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-26T01:12:00+00:00"
+   "checked_at": "2026-12-26T10:01:29+00:00"
   },
   {
    "tour_id": "rsPSCskS",
@@ -2283,7 +2574,7 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-26T01:12:00+00:00"
+   "checked_at": "2026-12-26T10:01:29+00:00"
   },
   {
    "tour_id": "PVuyLaQd",
@@ -2318,7 +2609,7 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-26T01:12:00+00:00"
+   "checked_at": "2026-12-26T10:01:29+00:00"
   },
   {
    "tour_id": "ohoeQnUv",
@@ -2353,10 +2644,11 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-26T01:12:00+00:00"
+   "checked_at": "2026-12-26T10:01:29+00:00"
   }
  ],
  "announcements": {
+  "_checked_at": "2026-12-26T10:01:29+00:00",
   "wcc-2026": {
    "start": "2026-11-22",
    "end": "2026-12-12",
