@@ -198,6 +198,19 @@ DESCRIPTION:The emperor gives Jinshi an order: He must grant the final wish
  uma\n\nMore info: https://www.themoviedb.org/movie/1566920\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
+UID:movies-the-unknown-20270326@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:🎬 The Unknown
+TRANSP:TRANSPARENT
+DESCRIPTION:At almost 40\, David Zimmerman is a photographer\, but no one k
+ nows it.\n\nIn theaters · 2 hr 15 min · Drama\, Thriller\, Fantasy\nStar
+ ring: Léa Seydoux\, Niels Schneider\, Valérie Dréville\nDirector: Arthu
+ r Harari\n\nMore info: https://www.themoviedb.org/movie/1182935\n\nSource:
+  TMDB
+END:VEVENT
+BEGIN:VEVENT
 UID:movies-not-alone-20270416@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270416
@@ -229,7 +242,7 @@ UID:movies-anything-but-ghosts-20270507@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
-SUMMARY:🎬 Anything but Ghosts
+SUMMARY:🎬 Anything But Ghosts
 TRANSP:TRANSPARENT
 DESCRIPTION:When a group of fame-seeking wannabe "ghosthunters" find themse
  lves in over their heads\, things spiral wildly and terrifyingly out of co
@@ -250,19 +263,6 @@ DESCRIPTION:When cynical rogue Kade Auberon is confronted by his mysterious
  Adventure\, Action\nStarring: Ryan Gosling\, Flynn Gray\, Mia Goth\nDirect
  or: Shawn Levy\n\nMore info: https://www.themoviedb.org/movie/1417668\n\nS
  ource: TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-dragon-20270610@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270610
-DTEND;VALUE=DATE:20270611
-SUMMARY:🎬 Dragon
-TRANSP:TRANSPARENT
-DESCRIPTION:Set in 1967 around International Opium Trade by Afghan Trading 
- Company and Golden Trading Company\n\nIn theaters · Action\, Crime\, Dram
- a\nStarring: N.T. Rama Rao Jr.\, Anil Kapoor\, Biju Menon\nDirector: Prash
- anth Neel\n\nMore info: https://www.themoviedb.org/movie/645708\n\nSource:
-  TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-spider-man-beyond-the-spider-verse-20270618@chess-ics
