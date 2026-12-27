@@ -1771,106 +1771,106 @@
    ],
    "players": [
     {
-     "name": "Erigaisi Arjun",
-     "title": "GM",
-     "rating": 2741,
-     "score": 6,
-     "played": 7,
-     "rank": 1
-    },
-    {
-     "name": "Praggnanandhaa R",
-     "title": "GM",
-     "rating": 2728,
-     "score": 6,
-     "played": 7,
-     "rank": 2
-    },
-    {
-     "name": "Livaic, Leon",
-     "title": "GM",
-     "rating": 2528,
-     "score": 5.5,
-     "played": 7,
-     "rank": 3
-    },
-    {
      "name": "Ahmad, Khagan",
      "title": "IM",
      "rating": 2437,
-     "score": 5.5,
-     "played": 7,
-     "rank": 4
+     "score": 7,
+     "played": 9,
+     "rank": 1
     },
     {
-     "name": "Sarana, Alexey",
+     "name": "Erigaisi Arjun",
      "title": "GM",
-     "rating": 2681,
-     "score": 5.5,
-     "played": 7,
-     "rank": 5
+     "rating": 2741,
+     "score": 7,
+     "played": 9,
+     "rank": 2
     },
     {
      "name": "Carlsen, Magnus",
      "title": "GM",
      "rating": 2792,
-     "score": 5.5,
-     "played": 7,
+     "score": 7,
+     "played": 9,
+     "rank": 3
+    },
+    {
+     "name": "Praggnanandhaa R",
+     "title": "GM",
+     "rating": 2728,
+     "score": 7,
+     "played": 9,
+     "rank": 4
+    },
+    {
+     "name": "Caruana, Fabiano",
+     "title": "GM",
+     "rating": 2701,
+     "score": 7,
+     "played": 9,
+     "rank": 5
+    },
+    {
+     "name": "Maurizzi, MarcAndria",
+     "title": "GM",
+     "rating": 2591,
+     "score": 7,
+     "played": 9,
      "rank": 6
     },
     {
-     "name": "Chigaev, Maksim",
+     "name": "Sarana, Alexey",
      "title": "GM",
-     "rating": 2587,
-     "score": 5.5,
-     "played": 7,
+     "rating": 2681,
+     "score": 6.5,
+     "played": 9,
      "rank": 7
-    },
-    {
-     "name": "Ansat, Aldiyar",
-     "title": "GM",
-     "rating": 2484,
-     "score": 5,
-     "played": 7,
-     "rank": 8
-    },
-    {
-     "name": "Niemann, Hans Moke",
-     "title": "GM",
-     "rating": 2694,
-     "score": 5,
-     "played": 7,
-     "rank": 9
     },
     {
      "name": "Bu, Xiangzhi",
      "title": "GM",
      "rating": 2581,
-     "score": 5,
-     "played": 7,
+     "score": 6.5,
+     "played": 9,
+     "rank": 8
+    },
+    {
+     "name": "Xiong, Jeffery",
+     "title": "GM",
+     "rating": 2694,
+     "score": 6.5,
+     "played": 9,
+     "rank": 9
+    },
+    {
+     "name": "Abdusattorov, Nodirbek",
+     "title": "GM",
+     "rating": 2701,
+     "score": 6.5,
+     "played": 9,
      "rank": 10
     },
     {
-     "name": "Ponomariov, Ruslan",
+     "name": "Deac, Bogdan-Daniel",
      "title": "GM",
-     "rating": 2666,
-     "score": 5,
-     "played": 7,
+     "rating": 2609,
+     "score": 6.5,
+     "played": 9,
      "rank": 11
     },
     {
-     "name": "Shogdzhiev, Roman",
-     "title": "IM",
-     "rating": 2386,
-     "score": 5,
-     "played": 7,
+     "name": "Pranav, V",
+     "title": "GM",
+     "rating": 2594,
+     "score": 6.5,
+     "played": 9,
      "rank": 12
     }
    ],
    "player_count": 228,
    "any_played": true,
-   "as_of": "2026-12-27T13:20:10+00:00",
-   "checked_at": "2026-12-27T13:20:10+00:00"
+   "as_of": "2026-12-27T19:48:46+00:00",
+   "checked_at": "2026-12-27T19:48:46+00:00"
   },
   {
    "tour_id": "TJVFnFcL",
@@ -1958,106 +1958,106 @@
    ],
    "players": [
     {
-     "name": "Erigaisi Arjun",
-     "title": "GM",
-     "rating": 2741,
-     "score": 6,
-     "played": 7,
-     "rank": 1
-    },
-    {
-     "name": "Praggnanandhaa R",
-     "title": "GM",
-     "rating": 2728,
-     "score": 6,
-     "played": 7,
-     "rank": 2
-    },
-    {
-     "name": "Livaic, Leon",
-     "title": "GM",
-     "rating": 2528,
-     "score": 5.5,
-     "played": 7,
-     "rank": 3
-    },
-    {
      "name": "Ahmad, Khagan",
      "title": "IM",
      "rating": 2437,
-     "score": 5.5,
-     "played": 7,
-     "rank": 4
+     "score": 7,
+     "played": 9,
+     "rank": 1
     },
     {
-     "name": "Sarana, Alexey",
+     "name": "Erigaisi Arjun",
      "title": "GM",
-     "rating": 2681,
-     "score": 5.5,
-     "played": 7,
-     "rank": 5
+     "rating": 2741,
+     "score": 7,
+     "played": 9,
+     "rank": 2
     },
     {
      "name": "Carlsen, Magnus",
      "title": "GM",
      "rating": 2792,
-     "score": 5.5,
-     "played": 7,
+     "score": 7,
+     "played": 9,
+     "rank": 3
+    },
+    {
+     "name": "Praggnanandhaa R",
+     "title": "GM",
+     "rating": 2728,
+     "score": 7,
+     "played": 9,
+     "rank": 4
+    },
+    {
+     "name": "Caruana, Fabiano",
+     "title": "GM",
+     "rating": 2701,
+     "score": 7,
+     "played": 9,
+     "rank": 5
+    },
+    {
+     "name": "Maurizzi, MarcAndria",
+     "title": "GM",
+     "rating": 2591,
+     "score": 7,
+     "played": 9,
      "rank": 6
     },
     {
-     "name": "Chigaev, Maksim",
+     "name": "Sarana, Alexey",
      "title": "GM",
-     "rating": 2587,
-     "score": 5.5,
-     "played": 7,
+     "rating": 2681,
+     "score": 6.5,
+     "played": 9,
      "rank": 7
-    },
-    {
-     "name": "Ansat, Aldiyar",
-     "title": "GM",
-     "rating": 2484,
-     "score": 5,
-     "played": 7,
-     "rank": 8
-    },
-    {
-     "name": "Niemann, Hans Moke",
-     "title": "GM",
-     "rating": 2694,
-     "score": 5,
-     "played": 7,
-     "rank": 9
     },
     {
      "name": "Bu, Xiangzhi",
      "title": "GM",
      "rating": 2581,
-     "score": 5,
-     "played": 7,
+     "score": 6.5,
+     "played": 9,
+     "rank": 8
+    },
+    {
+     "name": "Xiong, Jeffery",
+     "title": "GM",
+     "rating": 2694,
+     "score": 6.5,
+     "played": 9,
+     "rank": 9
+    },
+    {
+     "name": "Abdusattorov, Nodirbek",
+     "title": "GM",
+     "rating": 2701,
+     "score": 6.5,
+     "played": 9,
      "rank": 10
     },
     {
-     "name": "Ponomariov, Ruslan",
+     "name": "Deac, Bogdan-Daniel",
      "title": "GM",
-     "rating": 2666,
-     "score": 5,
-     "played": 7,
+     "rating": 2609,
+     "score": 6.5,
+     "played": 9,
      "rank": 11
     },
     {
-     "name": "Shogdzhiev, Roman",
-     "title": "IM",
-     "rating": 2386,
-     "score": 5,
-     "played": 7,
+     "name": "Pranav, V",
+     "title": "GM",
+     "rating": 2594,
+     "score": 6.5,
+     "played": 9,
      "rank": 12
     }
    ],
    "player_count": 228,
    "any_played": true,
-   "as_of": "2026-12-27T13:20:10+00:00",
-   "checked_at": "2026-12-27T13:20:10+00:00"
+   "as_of": "2026-12-27T19:48:46+00:00",
+   "checked_at": "2026-12-27T19:48:46+00:00"
   },
   {
    "tour_id": "ZgU5O7qM",
@@ -2135,106 +2135,106 @@
    ],
    "players": [
     {
-     "name": "Dzagnidze, Nana",
+     "name": "Lagno, Kateryna",
      "title": "GM",
-     "rating": 2391,
-     "score": 5.5,
-     "played": 6,
+     "rating": 2412,
+     "score": 7,
+     "played": 8,
      "rank": 1
     },
     {
-     "name": "Song, Yuxin",
-     "title": "IM",
-     "rating": 2343,
-     "score": 5,
-     "played": 6,
-     "rank": 2
-    },
-    {
-     "name": "Zhu, Jiner",
+     "name": "Dzagnidze, Nana",
      "title": "GM",
-     "rating": 2444,
-     "score": 5,
-     "played": 6,
-     "rank": 3
+     "rating": 2391,
+     "score": 6.5,
+     "played": 8,
+     "rank": 2
     },
     {
      "name": "Muzychuk, Mariya",
      "title": "GM",
      "rating": 2423,
-     "score": 5,
-     "played": 6,
-     "rank": 4
-    },
-    {
-     "name": "Tsolakidou, Stavroula",
-     "title": "IM",
-     "rating": 2419,
-     "score": 5,
-     "played": 6,
-     "rank": 5
-    },
-    {
-     "name": "Lagno, Kateryna",
-     "title": "GM",
-     "rating": 2412,
-     "score": 5,
-     "played": 6,
-     "rank": 6
+     "score": 6.5,
+     "played": 8,
+     "rank": 3
     },
     {
      "name": "Koneru, Humpy",
      "title": "GM",
      "rating": 2431,
-     "score": 4.5,
-     "played": 6,
+     "score": 6.5,
+     "played": 8,
+     "rank": 4
+    },
+    {
+     "name": "Shuvalova, Polina",
+     "title": "IM",
+     "rating": 2423,
+     "score": 6.5,
+     "played": 8,
+     "rank": 5
+    },
+    {
+     "name": "Tokhirjonova, Gulrukhbegim",
+     "title": "IM",
+     "rating": 2275,
+     "score": 6,
+     "played": 8,
+     "rank": 6
+    },
+    {
+     "name": "Tan, Zhongyi",
+     "title": "GM",
+     "rating": 2502,
+     "score": 6,
+     "played": 8,
      "rank": 7
     },
     {
-     "name": "Mkrtchyan, Mariam",
-     "title": "IM",
-     "rating": 2175,
-     "score": 4.5,
-     "played": 5,
+     "name": "Lei, Tingjie",
+     "title": "GM",
+     "rating": 2488,
+     "score": 6,
+     "played": 8,
      "rank": 8
     },
     {
      "name": "Batsiashvili, Nino",
      "title": "GM",
      "rating": 2409,
-     "score": 4.5,
-     "played": 6,
+     "score": 6,
+     "played": 8,
      "rank": 9
-    },
-    {
-     "name": "Hnatyshyn, Anastasiia",
-     "title": "WFM",
-     "rating": 2133,
-     "score": 4.5,
-     "played": 6,
-     "rank": 10
     },
     {
      "name": "Kosteniuk, Alexandra",
      "title": "GM",
      "rating": 2431,
-     "score": 4.5,
-     "played": 5,
+     "score": 6,
+     "played": 8,
+     "rank": 10
+    },
+    {
+     "name": "Mkrtchyan, Mariam",
+     "title": "IM",
+     "rating": 2175,
+     "score": 5.5,
+     "played": 8,
      "rank": 11
     },
     {
-     "name": "Tokhirjonova, Gulrukhbegim",
+     "name": "Song, Yuxin",
      "title": "IM",
-     "rating": 2275,
-     "score": 4,
-     "played": 6,
+     "rating": 2343,
+     "score": 5.5,
+     "played": 8,
      "rank": 12
     }
    ],
    "player_count": 150,
    "any_played": true,
-   "as_of": "2026-12-27T13:20:10+00:00",
-   "checked_at": "2026-12-27T13:20:10+00:00"
+   "as_of": "2026-12-27T19:48:46+00:00",
+   "checked_at": "2026-12-27T19:48:46+00:00"
   },
   {
    "tour_id": "6IfWO9Z4",
@@ -2354,7 +2354,7 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-27T13:20:10+00:00"
+   "checked_at": "2026-12-27T19:48:46+00:00"
   },
   {
    "tour_id": "at3BwiaH",
@@ -2474,7 +2474,7 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-27T13:20:10+00:00"
+   "checked_at": "2026-12-27T19:48:46+00:00"
   },
   {
    "tour_id": "rsPSCskS",
@@ -2574,7 +2574,7 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-27T13:20:10+00:00"
+   "checked_at": "2026-12-27T19:48:46+00:00"
   },
   {
    "tour_id": "PVuyLaQd",
@@ -2609,7 +2609,7 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-27T13:20:10+00:00"
+   "checked_at": "2026-12-27T19:48:46+00:00"
   },
   {
    "tour_id": "ohoeQnUv",
@@ -2644,11 +2644,10 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-27T13:20:10+00:00"
+   "checked_at": "2026-12-27T19:48:46+00:00"
   }
  ],
  "announcements": {
-  "_checked_at": "2026-12-27T13:20:10+00:00",
   "wcc-2026": {
    "start": "2026-11-22",
    "end": "2026-12-12",
