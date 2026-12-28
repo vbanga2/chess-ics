@@ -1771,12 +1771,28 @@
    ],
    "players": [
     {
-     "name": "Ahmad, Khagan",
-     "title": "IM",
-     "rating": 2437,
-     "score": 7,
-     "played": 9,
+     "name": "Praggnanandhaa R",
+     "title": "GM",
+     "rating": 2728,
+     "score": 7.5,
+     "played": 10,
      "rank": 1
+    },
+    {
+     "name": "Caruana, Fabiano",
+     "title": "GM",
+     "rating": 2701,
+     "score": 7.5,
+     "played": 10,
+     "rank": 2
+    },
+    {
+     "name": "Bu, Xiangzhi",
+     "title": "GM",
+     "rating": 2581,
+     "score": 7.5,
+     "played": 10,
+     "rank": 3
     },
     {
      "name": "Erigaisi Arjun",
@@ -1784,7 +1800,15 @@
      "rating": 2741,
      "score": 7,
      "played": 9,
-     "rank": 2
+     "rank": 4
+    },
+    {
+     "name": "Ahmad, Khagan",
+     "title": "IM",
+     "rating": 2437,
+     "score": 7,
+     "played": 9,
+     "rank": 5
     },
     {
      "name": "Carlsen, Magnus",
@@ -1792,23 +1816,7 @@
      "rating": 2792,
      "score": 7,
      "played": 9,
-     "rank": 3
-    },
-    {
-     "name": "Praggnanandhaa R",
-     "title": "GM",
-     "rating": 2728,
-     "score": 7,
-     "played": 9,
-     "rank": 4
-    },
-    {
-     "name": "Caruana, Fabiano",
-     "title": "GM",
-     "rating": 2701,
-     "score": 7,
-     "played": 9,
-     "rank": 5
+     "rank": 6
     },
     {
      "name": "Maurizzi, MarcAndria",
@@ -1816,20 +1824,12 @@
      "rating": 2591,
      "score": 7,
      "played": 9,
-     "rank": 6
+     "rank": 7
     },
     {
      "name": "Sarana, Alexey",
      "title": "GM",
      "rating": 2681,
-     "score": 6.5,
-     "played": 9,
-     "rank": 7
-    },
-    {
-     "name": "Bu, Xiangzhi",
-     "title": "GM",
-     "rating": 2581,
      "score": 6.5,
      "played": 9,
      "rank": 8
@@ -1869,8 +1869,8 @@
    ],
    "player_count": 228,
    "any_played": true,
-   "as_of": "2026-12-27T19:48:46+00:00",
-   "checked_at": "2026-12-28T01:06:51+00:00"
+   "as_of": "2026-12-28T11:33:01+00:00",
+   "checked_at": "2026-12-28T11:33:01+00:00"
   },
   {
    "tour_id": "TJVFnFcL",
@@ -1958,12 +1958,28 @@
    ],
    "players": [
     {
-     "name": "Ahmad, Khagan",
-     "title": "IM",
-     "rating": 2437,
-     "score": 7,
-     "played": 9,
+     "name": "Praggnanandhaa R",
+     "title": "GM",
+     "rating": 2728,
+     "score": 7.5,
+     "played": 10,
      "rank": 1
+    },
+    {
+     "name": "Caruana, Fabiano",
+     "title": "GM",
+     "rating": 2701,
+     "score": 7.5,
+     "played": 10,
+     "rank": 2
+    },
+    {
+     "name": "Bu, Xiangzhi",
+     "title": "GM",
+     "rating": 2581,
+     "score": 7.5,
+     "played": 10,
+     "rank": 3
     },
     {
      "name": "Erigaisi Arjun",
@@ -1971,7 +1987,15 @@
      "rating": 2741,
      "score": 7,
      "played": 9,
-     "rank": 2
+     "rank": 4
+    },
+    {
+     "name": "Ahmad, Khagan",
+     "title": "IM",
+     "rating": 2437,
+     "score": 7,
+     "played": 9,
+     "rank": 5
     },
     {
      "name": "Carlsen, Magnus",
@@ -1979,23 +2003,7 @@
      "rating": 2792,
      "score": 7,
      "played": 9,
-     "rank": 3
-    },
-    {
-     "name": "Praggnanandhaa R",
-     "title": "GM",
-     "rating": 2728,
-     "score": 7,
-     "played": 9,
-     "rank": 4
-    },
-    {
-     "name": "Caruana, Fabiano",
-     "title": "GM",
-     "rating": 2701,
-     "score": 7,
-     "played": 9,
-     "rank": 5
+     "rank": 6
     },
     {
      "name": "Maurizzi, MarcAndria",
@@ -2003,20 +2011,12 @@
      "rating": 2591,
      "score": 7,
      "played": 9,
-     "rank": 6
+     "rank": 7
     },
     {
      "name": "Sarana, Alexey",
      "title": "GM",
      "rating": 2681,
-     "score": 6.5,
-     "played": 9,
-     "rank": 7
-    },
-    {
-     "name": "Bu, Xiangzhi",
-     "title": "GM",
-     "rating": 2581,
      "score": 6.5,
      "played": 9,
      "rank": 8
@@ -2056,8 +2056,8 @@
    ],
    "player_count": 228,
    "any_played": true,
-   "as_of": "2026-12-27T19:48:46+00:00",
-   "checked_at": "2026-12-28T01:06:51+00:00"
+   "as_of": "2026-12-28T11:33:01+00:00",
+   "checked_at": "2026-12-28T11:33:01+00:00"
   },
   {
    "tour_id": "ZgU5O7qM",
@@ -2138,9 +2138,17 @@
      "name": "Lagno, Kateryna",
      "title": "GM",
      "rating": 2412,
-     "score": 7,
-     "played": 8,
+     "score": 7.5,
+     "played": 9,
      "rank": 1
+    },
+    {
+     "name": "Koneru, Humpy",
+     "title": "GM",
+     "rating": 2431,
+     "score": 7,
+     "played": 9,
+     "rank": 2
     },
     {
      "name": "Dzagnidze, Nana",
@@ -2148,20 +2156,12 @@
      "rating": 2391,
      "score": 6.5,
      "played": 8,
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "Muzychuk, Mariya",
      "title": "GM",
      "rating": 2423,
-     "score": 6.5,
-     "played": 8,
-     "rank": 3
-    },
-    {
-     "name": "Koneru, Humpy",
-     "title": "GM",
-     "rating": 2431,
      "score": 6.5,
      "played": 8,
      "rank": 4
@@ -2233,8 +2233,8 @@
    ],
    "player_count": 150,
    "any_played": true,
-   "as_of": "2026-12-27T19:48:46+00:00",
-   "checked_at": "2026-12-28T01:06:51+00:00"
+   "as_of": "2026-12-28T11:33:01+00:00",
+   "checked_at": "2026-12-28T11:33:01+00:00"
   },
   {
    "tour_id": "6IfWO9Z4",
@@ -2354,7 +2354,7 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-28T01:06:51+00:00"
+   "checked_at": "2026-12-28T11:33:01+00:00"
   },
   {
    "tour_id": "at3BwiaH",
@@ -2474,7 +2474,7 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-28T01:06:51+00:00"
+   "checked_at": "2026-12-28T11:33:01+00:00"
   },
   {
    "tour_id": "rsPSCskS",
@@ -2574,7 +2574,7 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-28T01:06:51+00:00"
+   "checked_at": "2026-12-28T11:33:01+00:00"
   },
   {
    "tour_id": "PVuyLaQd",
@@ -2609,7 +2609,7 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-28T01:06:51+00:00"
+   "checked_at": "2026-12-28T11:33:01+00:00"
   },
   {
    "tour_id": "ohoeQnUv",
@@ -2644,11 +2644,10 @@
    "player_count": 0,
    "any_played": false,
    "as_of": "2026-12-20T12:19:42+00:00",
-   "checked_at": "2026-12-28T01:06:51+00:00"
+   "checked_at": "2026-12-28T11:33:01+00:00"
   }
  ],
  "announcements": {
-  "_checked_at": "2026-12-28T01:06:51+00:00",
   "wcc-2026": {
    "start": "2026-11-22",
    "end": "2026-12-12",
