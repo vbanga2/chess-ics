@@ -7,6 +7,18 @@ X-WR-CALNAME:Big TV Premieres
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:tv-super-wings-season-24-premiere-20261228@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:📺 Super Wings: Season 24 premiere
+TRANSP:TRANSPARENT
+DESCRIPTION:An action-packed preschool series about an adorable jet plane n
+ amed Jett who travels the world delivering packages to children.\n\niQiyi\
+ , Youku · Animation\, Kids\n\nMore info: https://www.themoviedb.org/tv/71
+ 026\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
 UID:tv-all-elite-wrestling-dynamite-season-9-premiere-20270101@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270101
@@ -17,6 +29,18 @@ DESCRIPTION:A world-class roster of diverse male and female wrestlers give
  fans a new wrestling experience for the first time in 20 years.\n\nTNT\, T
  BS · Action & Adventure\, Drama\n\nMore info: https://www.themoviedb.org/
  tv/91555\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-scene-of-the-crime-season-58-premiere-20270101@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:📺 Scene of the Crime: Season 58 premiere
+TRANSP:TRANSPARENT
+DESCRIPTION:Tatort is a long-running German/Austrian/Swiss crime television
+  series set in various parts of these countries.\n\nORF 1\, Das Erste · D
+ rama\, Crime\n\nMore info: https://www.themoviedb.org/tv/3034\n\nSource: T
+ MDB
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-hello-saturday-season-6-premiere-20270102@chess-ics
@@ -90,10 +114,10 @@ DESCRIPTION:PBS' premier science series helps viewers of all ages explore t
  ://www.themoviedb.org/tv/3562\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-mayday-season-27-premiere-20270131@chess-ics
+UID:tv-mayday-season-27-premiere-20270125@chess-ics
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
 SUMMARY:📺 Mayday: Season 27 premiere
 TRANSP:TRANSPARENT
 DESCRIPTION:Major real-life air disasters are depicted in this series.\n\nD

@@ -22,19 +22,6 @@ DESCRIPTION:In November 2023\, amidst the height of a global AI boom\, Open
  \nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
-UID:movies-golmaal-5-20270108@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:🎬 Golmaal 5
-TRANSP:TRANSPARENT
-DESCRIPTION:After 20 years of laughter\, chaos and unforgettable memories\,
-  the iconic Golmaal gang returns with a brand-new adventure.\n\nIn theater
- s · Rated NR · 2 hr 30 min · Action\, Comedy\, Horror\nStarring: Ajay D
- evgn\, Akshay Kumar\, Arshad Warsi\nDirector: Rohit Shetty\n\nMore info: h
- ttps://www.themoviedb.org/movie/1214368\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
 UID:movies-children-of-blood-and-bone-20270115@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270115
@@ -46,6 +33,19 @@ DESCRIPTION:In the world of Orïsha\, a young woman goes on a quest to recl
   Rated PG-13 · 2 hr 26 min · Fantasy\, Action\, Adventure\nStarring: Thu
  so Mbedu\, Damson Idris\, Amandla Stenberg\nDirector: Gina Prince-Bythewoo
  d\n\nMore info: https://www.themoviedb.org/movie/621304\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:movies-river-20270115@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🎬 River
+TRANSP:TRANSPARENT
+DESCRIPTION:After the death of their father\, three siblings take a boat tr
+ ip to spread their dad's ashes.\n\nIn theaters · Rated R · 1 hr 33 min 
+ · Horror\, Thriller\nStarring: Jane Levy\, Jessica Rothe\, Max Mattern\nD
+ irector: Joshua Giuliano\n\nMore info: https://www.themoviedb.org/movie/15
+ 20592\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-sending-spree-20270115@chess-ics
