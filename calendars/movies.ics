@@ -89,6 +89,21 @@ DESCRIPTION:After the events of Rebellion\, the world appears to be in bala
  org/movie/822653\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
+UID:movies-tangles-20270122@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:🎬 Tangles
+TRANSP:TRANSPARENT
+DESCRIPTION:A young San Francisco artist is forced to return to the conserv
+ ative small town where her dysfunctional family lives to take care of her 
+ mother\, having to deal with the cruel reality of her mom's Alzheimer dise
+ ase and…\n\nIn theaters · Rated R · 1 hr 42 min · Animation\, Drama\,
+  Comedy\nStarring: Julia Louis-Dreyfus\, Abbi Jacobson\, Bryan Cranston\nD
+ irector: Leah Nelson\n\nMore info: https://www.themoviedb.org/movie/131699
+ 9\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
 UID:movies-ice-age-boiling-point-20270205@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270205
@@ -129,20 +144,6 @@ DESCRIPTION:Two children discover a wood full of pools leading to other wor
  lds.\n\nIn theaters · Rated PG · Action\, Fantasy\, Family\nStarring: Da
  vid McKenna\, Beatrice Campbell\, Daniel Craig\nDirector: Greta Gerwig\n\n
  More info: https://www.themoviedb.org/movie/1147572\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-gatto-20270305@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270305
-DTEND;VALUE=DATE:20270306
-SUMMARY:🎬 Gatto
-TRANSP:TRANSPARENT
-DESCRIPTION:After years of maneuvering the canal-ridden\, superstitious cit
- y of Venice\, Italy\, a scrappy black cat named Nero begins to question wh
- ether he’s lived the right lives.\n\nIn theaters · Animation\, Comedy\,
-  Crime\nStarring: Mark Ruffalo\, Laurence Fishburne\, Enrico Casarosa\nDir
- ector: Enrico Casarosa\n\nMore info: https://www.themoviedb.org/movie/1497
- 464\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-the-exorcist-martyrs-20270312@chess-ics
@@ -232,10 +233,10 @@ DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:🎬 The Legend of Zelda
 TRANSP:TRANSPARENT
-DESCRIPTION:A live-action adaptation of Nintendo's Legend of Zelda video ga
- me series.\n\nIn theaters · Action\, Adventure\, Fantasy\nStarring: Benja
- min Evan Ainsworth\, Bo Bragason\, Uli Latukefu\nDirector: Wes Ball\n\nMor
- e info: https://www.themoviedb.org/movie/1177369\n\nSource: TMDB
+DESCRIPTION:A live-action adaptation of the video game franchise.\n\nIn the
+ aters · Action\, Adventure\, Fantasy\nStarring: Benjamin Evan Ainsworth\,
+  Bo Bragason\, Uli Latukefu\nDirector: Wes Ball\n\nMore info: https://www.
+ themoviedb.org/movie/1177369\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-anything-but-ghosts-20270507@chess-ics

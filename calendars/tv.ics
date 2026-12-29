@@ -7,18 +7,6 @@ X-WR-CALNAME:Big TV Premieres
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:tv-super-wings-season-24-premiere-20261228@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:📺 Super Wings: Season 24 premiere
-TRANSP:TRANSPARENT
-DESCRIPTION:An action-packed preschool series about an adorable jet plane n
- amed Jett who travels the world delivering packages to children.\n\niQiyi\
- , Youku · Animation\, Kids\n\nMore info: https://www.themoviedb.org/tv/71
- 026\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-all-elite-wrestling-dynamite-season-9-premiere-20270101@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270101
@@ -53,6 +41,17 @@ DESCRIPTION:"Hello\, Saturday" is the rebranding of the popular Chinese sho
  w "Happy Camp"\, hosted by He Jiong and with a fixed group of regular cele
  brity members.\n\nHunan Television\, Mango TV · Reality\n\nMore info: htt
  ps://www.themoviedb.org/tv/154770\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-raw-season-35-premiere-20270104@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:📺 Raw: Season 35 premiere
+TRANSP:TRANSPARENT
+DESCRIPTION:A regularly scheduled\, live\, year-round program featuring som
+ e of the biggest WWE Superstars.\n\nUSA Network\, Spike · Reality\n\nMore
+  info: https://www.themoviedb.org/tv/4656\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-will-trent-season-5-premiere-20270105@chess-ics

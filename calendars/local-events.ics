@@ -123,18 +123,6 @@ DESCRIPTION:Comedy show\nMore showtimes: 9:15 PM\n\nTickets: https://seatge
  ek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-cozy-worldwide-21-20261231@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART:20270101T040000Z
-DTEND:20270101T070000Z
-SUMMARY:🎵 Cozy Worldwide (21+)
-TRANSP:TRANSPARENT
-LOCATION:Ace of Spades\, 1417 R Street\, Sacramento
-DESCRIPTION:Concert\n\nTickets: https://seatgeek.com/cozy-worldwide-tickets
- /sacramento-california-ace-of-spades-2026-12-31-8-pm/concert/18996409\n\nS
- ource: SeatGeek
-END:VEVENT
-BEGIN:VEVENT
 UID:local-events-nye-masquerade-ball-roseville-20261231@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20270101T043000Z
@@ -144,6 +132,17 @@ TRANSP:TRANSPARENT
 LOCATION:Opera House Saloon\, 411 Lincoln St\, Roseville
 DESCRIPTION:Theater\n\nTickets: https://seatgeek.com/a-masquerade-ball-tick
  ets/theater/2026-12-31-8-30-pm/19041549\n\nSource: SeatGeek
+END:VEVENT
+BEGIN:VEVENT
+UID:local-events-it-s-a-2000-s-party-roseville-20261231@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART:20270101T050000Z
+DTEND:20270101T070000Z
+SUMMARY:🎭 It's A 2000's Party - Roseville
+TRANSP:TRANSPARENT
+LOCATION:Goldfield Trading Post - Roseville\, 238 Vernon St\, Roseville
+DESCRIPTION:Theater\n\nTickets: https://seatgeek.com/it-s-a-2000-s-party-ti
+ ckets/entertainment/2026-12-31-9-pm/18858110\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-francisco-ramos-20270101@chess-ics
@@ -374,16 +373,18 @@ DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/jay-phillips-ticke
  ts/comedy/2027-01-07-7-pm/18775454\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-high-plains-drifters-20270107@chess-ics
+UID:local-events-the-lord-of-the-rings-the-fellowship-of-the-ring-film-sacr
+ am-20270107@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20270108T030000Z
 DTEND:20270108T060000Z
-SUMMARY:🎵 High Plains Drifters
+SUMMARY:🎬 The Lord of the Rings: The Fellowship of the Ring - Film - Sac
+ ramento
 TRANSP:TRANSPARENT
 LOCATION:Crest Theatre\, 1013 K Street\, Sacramento
-DESCRIPTION:Concert\n\nTickets: https://seatgeek.com/high-plains-drifters-t
- ickets/sacramento-california-crest-theatre-2027-01-07-7-pm/concert/1912660
- 8\n\nSource: SeatGeek
+DESCRIPTION:Film\n\nTickets: https://seatgeek.com/the-lord-of-the-rings-the
+ -fellowship-of-the-ring-film-tickets/film/2027-01-07-7-pm/19077475\n\nSour
+ ce: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-learnmore-jonasi-20270107@chess-ics
@@ -633,15 +634,15 @@ DESCRIPTION:Theater\n\nTickets: https://seatgeek.com/beetlejuice-the-musica
  l-tickets/broadway/2027-01-12-7-30-pm/18690783\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-open-mic-night-20270113@chess-ics
+UID:local-events-marcus-mangham-20270113@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20270114T023000Z
 DTEND:20270114T043000Z
-SUMMARY:🎤 Open Mic Night
+SUMMARY:🎤 Marcus Mangham
 TRANSP:TRANSPARENT
 LOCATION:Punch Line Sacramento\, 2100 Arden Way\, Sacramento
-DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/open-mic-night-tic
- kets/comedy/2027-01-13-6-30-pm/18690283\n\nSource: SeatGeek
+DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/marcus-mangham-tic
+ kets/comedy/2027-01-13-6-30-pm/19084149\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-beetlejuice-the-musical-folsom-20270113@chess-ics
@@ -1572,18 +1573,6 @@ DESCRIPTION:Theater\n\nTickets: https://seatgeek.com/earlybirds-club-ticket
  s/entertainment/2027-02-05-6-pm/18846311\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-ballyhoo-20270205@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART:20270206T023000Z
-DTEND:20270206T053000Z
-SUMMARY:🎵 Ballyhoo!
-TRANSP:TRANSPARENT
-LOCATION:Goldfield Trading Post - Roseville\, 238 Vernon St\, Roseville
-DESCRIPTION:Pop concert\n\nTickets: https://seatgeek.com/ballyhoo-tickets/r
- oseville-california-goldfield-trading-post-roseville-2027-02-05-6-30-pm/co
- ncert/18691350\n\nSource: SeatGeek
-END:VEVENT
-BEGIN:VEVENT
 UID:local-events-emily-catalano-20270205@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20270206T030000Z
@@ -1607,6 +1596,17 @@ LOCATION:The Venue at Thunder Valley Casino Resort\, 1200 Athens Avenue\, L
 DESCRIPTION:Indie concert\n\nTickets: https://seatgeek.com/fitz-and-the-tan
  trums-tickets/lincoln-california-the-venue-at-thunder-valley-casino-resort
  -2027-02-05-7-pm/concert/19006018\n\nSource: SeatGeek
+END:VEVENT
+BEGIN:VEVENT
+UID:local-events-comedy-allstars-20270205@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART:20270206T033000Z
+DTEND:20270206T053000Z
+SUMMARY:🎤 Comedy Allstars
+TRANSP:TRANSPARENT
+LOCATION:Punch Line Sacramento\, 2100 Arden Way\, Sacramento
+DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/comedy-allstars-ti
+ ckets/comedy/2027-02-05-7-30-pm/19091991\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-don-omar-20270205@chess-ics
@@ -2112,17 +2112,17 @@ DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/there-goes-the-nei
  ghborhood-tickets/comedy/2027-02-18-7-30-pm/18743623\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-jazz-at-lincoln-center-orchestra-with-wynton-marsalis-2027
- 0218@chess-ics
+UID:local-events-charlie-hunter-trio-20270218@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20270219T033000Z
 DTEND:20270219T063000Z
-SUMMARY:🎵 Jazz at Lincoln Center Orchestra with Wynton Marsalis
+SUMMARY:🎵 Charlie Hunter Trio
 TRANSP:TRANSPARENT
 LOCATION:Mondavi Center UC Davis\, 9399 Old Davis Rd\, Davis
-DESCRIPTION:Blues concert\n\nTickets: https://seatgeek.com/wynton-marsalis-
- tickets/davis-california-mondavi-center-uc-davis-1-2027-02-18-7-30-pm/conc
- ert/18740069\n\nSource: SeatGeek
+DESCRIPTION:Blues concert\nLineup: Wynton Marsalis\, Jazz at Lincoln Center
+  Orchestra\n\nTickets: https://seatgeek.com/charlie-hunter-trio-tickets/da
+ vis-california-mondavi-center-uc-davis-1-2027-02-18-7-30-pm/concert/187513
+ 29\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-bungalow-collect-20270218@chess-ics
@@ -2587,17 +2587,17 @@ DESCRIPTION:Country concert\n\nTickets: https://seatgeek.com/midland-ticket
  7-pm/concert/19006009\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-los-inquietos-del-norte-with-gerardo-ortiz-20270227@chess-
- ics
+UID:local-events-viva-el-jaripeo-20270227@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20270228T040000Z
 DTEND:20270228T070000Z
-SUMMARY:🎵 Los Inquietos Del Norte with Gerardo Ortiz
+SUMMARY:🎵 Viva El Jaripeo
 TRANSP:TRANSPARENT
 LOCATION:Golden 1 Center\, 500 David J Stern Walk\, Sacramento
-DESCRIPTION:Latin concert\n\nTickets: https://seatgeek.com/los-inquietos-de
- l-norte-tickets/sacramento-california-golden-1-center-2027-02-27-8-pm/conc
- ert/18424636\n\nSource: SeatGeek
+DESCRIPTION:Music festival\nLineup: Los Inquietos Del Norte\, Gerardo Ortiz
+ \n\nTickets: https://seatgeek.com/viva-el-jaripeo-tickets/sacramento-calif
+ ornia-golden-1-center-2027-02-27-8-pm/music-festival/18688559\n\nSource: S
+ eatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-peter-pan-folsom-20270228@chess-ics
@@ -3551,16 +3551,15 @@ DESCRIPTION:Opera\n\nTickets: https://seatgeek.com/tosca-tickets/opera/2027
  -03-19-7-30-pm/18370200\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
-UID:local-events-mario-adrion-with-comedy-allstars-20270320@chess-ics
+UID:local-events-comedy-allstars-20270320@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART:20270321T023000Z
 DTEND:20270321T043000Z
-SUMMARY:🎤 Mario Adrion with Comedy Allstars
+SUMMARY:🎤 Comedy Allstars
 TRANSP:TRANSPARENT
 LOCATION:Punch Line Sacramento\, 2100 Arden Way\, Sacramento
-DESCRIPTION:Comedy show\nMore showtimes: 9:15 PM\n\nTickets: https://seatge
- ek.com/mario-adrion-tickets/comedy/2027-03-20-7-30-pm/18515316\n\nSource: 
- SeatGeek
+DESCRIPTION:Comedy show\n\nTickets: https://seatgeek.com/comedy-allstars-ti
+ ckets/comedy/2027-03-20-7-30-pm/19102741\n\nSource: SeatGeek
 END:VEVENT
 BEGIN:VEVENT
 UID:local-events-liquid-stranger-with-sully-18-20270320@chess-ics
@@ -3913,5 +3912,17 @@ LOCATION:Goldfield Trading Post - Roseville\, 238 Vernon St\, Roseville
 DESCRIPTION:Reggae concert\n\nTickets: https://seatgeek.com/kash-d-out-tick
  ets/roseville-california-goldfield-trading-post-roseville-2027-03-27-8-pm/
  concert/18830410\n\nSource: SeatGeek
+END:VEVENT
+BEGIN:VEVENT
+UID:local-events-shen-yun-sacramento-20270328@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART:20270328T220000Z
+DTEND:20270329T000000Z
+SUMMARY:🎭 Shen Yun - Sacramento
+TRANSP:TRANSPARENT
+LOCATION:SAFE Credit Union Performing Arts Center\, 1301 L Street\, Sacrame
+ nto
+DESCRIPTION:Theater\n\nTickets: https://seatgeek.com/shen-yun-tickets/dance
+ /2027-03-28-3-pm/18652947\n\nSource: SeatGeek
 END:VEVENT
 END:VCALENDAR

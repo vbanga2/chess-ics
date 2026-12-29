@@ -76,19 +76,6 @@ DESCRIPTION:Ready to die for likes?\n\nPS5 · Adventure\nDeveloper: Firespr
  GDB
 END:VEVENT
 BEGIN:VEVENT
-UID:games-warhammer-40-000-dark-heresy-20270128@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
-SUMMARY:🎮 Warhammer 40\,000: Dark Heresy
-TRANSP:TRANSPARENT
-DESCRIPTION:Become an acolyte of the Inquisition in this grim dark\, party-
- based\, story-driven cRPG.\n\nSeries X|S\, Switch 2\, PC\, PS5\, Mac · Ro
- le-playing (RPG)\, Strategy\, Turn-based strategy (TBS)\nDeveloper: Owlcat
-  Games\n\nMore info: https://www.igdb.com/games/warhammer-40000-dark-heres
- y\n\nSource: IGDB
-END:VEVENT
-BEGIN:VEVENT
 UID:games-witchbrook-20270128@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270128
@@ -124,6 +111,19 @@ DESCRIPTION:Become the Hero you want to be in an immersive open-world actio
  nd fairytale endings are never guaranteed.\n\nSeries X|S\, PC\, PS5 · Rol
  e-playing (RPG)\, Adventure\nDeveloper: Playground Games\n\nMore info: htt
  ps://www.igdb.com/games/fable--1\n\nSource: IGDB
+END:VEVENT
+BEGIN:VEVENT
+UID:games-warhammer-40-000-dark-heresy-20270225@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:🎮 Warhammer 40\,000: Dark Heresy
+TRANSP:TRANSPARENT
+DESCRIPTION:Become an acolyte of the Inquisition in this grim dark\, party-
+ based\, story-driven cRPG.\n\nSeries X|S\, Switch 2\, PC\, PS5\, Mac · Ro
+ le-playing (RPG)\, Strategy\, Turn-based strategy (TBS)\nDeveloper: Owlcat
+  Games\n\nMore info: https://www.igdb.com/games/warhammer-40000-dark-heres
+ y\n\nSource: IGDB
 END:VEVENT
 BEGIN:VEVENT
 UID:games-wo-long-2-wings-of-ember-20270304@chess-ics
