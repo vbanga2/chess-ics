@@ -1476,67 +1476,26 @@ DESCRIPTION:Score after 13 games\nGM Sindarov\, Javokhir (2782) 7½ – 5½
  rld-chess-championship-2026/game-13/S4C6oJ1k
 END:VEVENT
 BEGIN:VEVENT
-UID:chess-6ad469e43fdfd780-20261229@chess-ics
-DTSTAMP:20261230T000000Z
-DTSTART:20261229T110200Z
-DTEND:20261229T173200Z
-SUMMARY:♟ FIDE World Rapid & Blitz Championships 2026: Blitz | Stage 1 | 
- Open | Boards 1-30\, Rounds 1–13
-TRANSP:TRANSPARENT
-LOCATION:Istanbul\, Türkiye
-DESCRIPTION:Blitz | Stage 1 | Open | Boards 1-30 – Standings (points / ga
- mes played)\n1. GM Niemann\, Hans Moke (2712): 10½/13\n2. GM Xiong\, Jeff
- ery (2703): 10/13\n3. GM Gurel\, Ediz (2599): 10/13\n4. GM Carlsen\, Magnu
- s (2867): 9½/13\n5. GM Erigaisi Arjun (2788): 9½/13\n…and 228 more\n\n
- Blitz | Stage 1 | Open | Boards 31+ – Standings (points / games played)\
- n1. GM Niemann\, Hans Moke (2712): 10½/13\n2. GM Xiong\, Jeffery (2703): 
- 10/13\n3. GM Gurel\, Ediz (2599): 10/13\n4. GM Carlsen\, Magnus (2867): 9
- ½/13\n5. GM Erigaisi Arjun (2788): 9½/13\n…and 228 more\n\nBlitz | Sta
- ge 1 | Women – Standings (points / games played)\n1. IM Song\, Yuxin (24
- 07): 9/10\n2. IM Sivanandan\, Bodhana (2343): 8½/10\n3. IM Lu\, Miaoyi (2
- 197): 8/10\n4. GM Lei\, Tingjie (2430): 7½/10\n5. GM Tan\, Zhongyi (2424)
- : 7½/10\n…and 147 more\nUpdated Dec 29\, 9:16 AM PST\n\nAlso today: Bli
- tz | Stage 1 | Open | Boards 31+ Rounds 1–13\; Blitz | Stage 1 | Women R
- ounds 1–10\n\nFIDE's world championships in faster chess (rapid: about 1
- 5 minutes per player\, blitz: about 3)\, held each December.\n\nWatch Roun
- d 1 live: https://lichess.org/broadcast/fide-world-rapid-blitz-championshi
- ps-2026-blitz-stage-1-open-boards-1-30/round-1/vHMreyUz\nWatch Round 2 liv
- e: https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026
- -blitz-stage-1-open-boards-1-30/round-2/KFNzpmDg\nWatch Round 3 live: http
- s://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-
- stage-1-open-boards-1-30/round-3/yQmeM0qv
-END:VEVENT
-BEGIN:VEVENT
 UID:chess-6ad469e43fdfd780-20261230@chess-ics
 DTSTAMP:20261230T000000Z
-DTSTART:20261230T110200Z
-DTEND:20261230T140200Z
-SUMMARY:♟ FIDE World Rapid & Blitz Championships 2026: Blitz | Stage 1 | 
- Open | Boards 1-30\, Rounds 14–19
+DTSTART:20261230T143200Z
+DTEND:20261230T164700Z
+SUMMARY:♟ FIDE World Rapid & Blitz Championships 2026: Blitz | Stage 2 | 
+ Open\, Semifinals\, Finals
 TRANSP:TRANSPARENT
 LOCATION:Istanbul\, Türkiye
-DESCRIPTION:Blitz | Stage 1 | Open | Boards 1-30 – Standings (points / ga
- mes played)\n1. GM Niemann\, Hans Moke (2712): 10½/13\n2. GM Xiong\, Jeff
- ery (2703): 10/13\n3. GM Gurel\, Ediz (2599): 10/13\n4. GM Carlsen\, Magnu
- s (2867): 9½/13\n5. GM Erigaisi Arjun (2788): 9½/13\n…and 228 more\n\n
- Blitz | Stage 1 | Open | Boards 31+ – Standings (points / games played)\
- n1. GM Niemann\, Hans Moke (2712): 10½/13\n2. GM Xiong\, Jeffery (2703): 
- 10/13\n3. GM Gurel\, Ediz (2599): 10/13\n4. GM Carlsen\, Magnus (2867): 9
- ½/13\n5. GM Erigaisi Arjun (2788): 9½/13\n…and 228 more\n\nBlitz | Sta
- ge 1 | Women – Standings (points / games played)\n1. IM Song\, Yuxin (24
- 07): 9/10\n2. IM Sivanandan\, Bodhana (2343): 8½/10\n3. IM Lu\, Miaoyi (2
- 197): 8/10\n4. GM Lei\, Tingjie (2430): 7½/10\n5. GM Tan\, Zhongyi (2424)
- : 7½/10\n…and 147 more\nUpdated Dec 29\, 9:16 AM PST\n\nAlso today: Bli
- tz | Stage 1 | Open | Boards 31+ Rounds 14–19\; Blitz | Stage 2 | Open S
- emifinals | Game 1\, Finals | Game 1\; Blitz | Stage 1 | Women Rounds 11
- –15\; Blitz | Stage 2 | Women Semifinals | Game 1\, Finals | Game 1\n\nF
- IDE's world championships in faster chess (rapid: about 15 minutes per pla
- yer\, blitz: about 3)\, held each December.\n\nWatch Round 14 live: https:
- //lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-st
- age-1-open-boards-1-30/round-14/YiFS46J5\nWatch Round 15 live: https://lic
- hess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1
- -open-boards-1-30/round-15/brufqsFR\nWatch Round 16 live: https://lichess.
- org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open
- -boards-1-30/round-16/MrstmtYP
+DESCRIPTION:Blitz | Stage 2 | Open – Standings (points / games played)\n1
+ . GM Carlsen\, Magnus (2867): 4/6\n2. GM Gurel\, Ediz (2599): 2½/4\n3. GM
+  Yu\, Yangyi (2722): 2/5\n4. GM Niemann\, Hans Moke (2712): ½/3\n\nBlitz 
+ | Stage 2 | Women – Standings (points / games played)\n1. GM Zhu\, Jiner
+  (2408): 4/6\n2. IM Sivanandan\, Bodhana (2343): 3/5\n3. GM Tan\, Zhongyi 
+ (2424): 1½/4\n4. IM Lu\, Miaoyi (2197): ½/3\nUpdated Dec 30\, 9:01 AM PS
+ T\n\nAlso today: Blitz | Stage 2 | Women Semifinals\, Finals\n\nFIDE's wor
+ ld championships in faster chess (rapid: about 15 minutes per player\, bli
+ tz: about 3)\, held each December.\n\nWatch Semifinals live: https://liche
+ ss.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-2-o
+ pen/semi-finals/CovD9SWa\nWatch Finals live: https://lichess.org/broadcast
+ /fide-world-rapid-blitz-championships-2026-blitz-stage-2-open/finals/dYHvK
+ Hhl
 END:VEVENT
 END:VCALENDAR
