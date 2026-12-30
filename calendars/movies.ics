@@ -13,13 +13,25 @@ DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:🎬 Artificial
 TRANSP:TRANSPARENT
-DESCRIPTION:In November 2023\, amidst the height of a global AI boom\, Open
- AI co-founder Ilya Sutskever teamed with the company board to make one of 
- the defining decisions that has drastically reshaped the company as we kno
- w it\, the…\n\nIn theaters · Rated PG-13 · 2 hr 21 min · Drama\, Come
- dy\nStarring: Andrew Garfield\, Yura Borisov\, Jason Schwartzman\nDirector
- : Luca Guadagnino\n\nMore info: https://www.themoviedb.org/movie/1492198\n
- \nSource: TMDB
+DESCRIPTION:The story of Ilya Sutskever\, who confounded OpenAi alongside S
+ am Altman in 2015.\n\nIn theaters · Rated PG-13 · 2 hr 21 min · Drama\,
+  Comedy\nStarring: Andrew Garfield\, Yura Borisov\, Jason Schwartzman\nDir
+ ector: Luca Guadagnino\n\nMore info: https://www.themoviedb.org/movie/1492
+ 198\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:movies-bunker-20270115@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🎬 Bunker
+TRANSP:TRANSPARENT
+DESCRIPTION:When an architect accepts a morally ambiguous project — build
+ ing a survivalist bunker for a tech billionaire — his wife of 17 years b
+ egins to question their relationship.\n\nIn theaters · Rated R · 1 hr 58
+  min · Drama\, Thriller\nStarring: Javier Bardem\, Penélope Cruz\, Steph
+ en Graham\nDirector: Florian Zeller\n\nMore info: https://www.themoviedb.o
+ rg/movie/1473784\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-children-of-blood-and-bone-20270115@chess-ics
@@ -75,35 +87,6 @@ DESCRIPTION:Pulled back into the fight when the Beekeeper organization goes
  rg/movie/1440769\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
-UID:movies-puella-magi-madoka-magica-the-movie-walpurgisnacht-rising-202701
- 16@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-SUMMARY:🎬 Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-
-TRANSP:TRANSPARENT
-DESCRIPTION:After the events of Rebellion\, the world appears to be in bala
- nce—but that peace is fragile.\n\nIn theaters · 2 hr · Animation\, Dra
- ma\, Mystery\nStarring: Aoi Yuki\, Chiwa Saito\, Eri Kitamura\nDirectors: 
- Yukihiro Miyamoto and Akiyuki Shinbo\n\nMore info: https://www.themoviedb.
- org/movie/822653\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-tangles-20270122@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
-SUMMARY:🎬 Tangles
-TRANSP:TRANSPARENT
-DESCRIPTION:A young San Francisco artist is forced to return to the conserv
- ative small town where her dysfunctional family lives to take care of her 
- mother\, having to deal with the cruel reality of her mom's Alzheimer dise
- ase and…\n\nIn theaters · Rated R · 1 hr 42 min · Animation\, Drama\,
-  Comedy\nStarring: Julia Louis-Dreyfus\, Abbi Jacobson\, Bryan Cranston\nD
- irector: Leah Nelson\n\nMore info: https://www.themoviedb.org/movie/131699
- 9\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
 UID:movies-ice-age-boiling-point-20270205@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270205
@@ -144,6 +127,20 @@ DESCRIPTION:Two children discover a wood full of pools leading to other wor
  lds.\n\nIn theaters · Rated PG · Action\, Fantasy\, Family\nStarring: Da
  vid McKenna\, Beatrice Campbell\, Daniel Craig\nDirector: Greta Gerwig\n\n
  More info: https://www.themoviedb.org/movie/1147572\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:movies-gatto-20270305@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:🎬 Gatto
+TRANSP:TRANSPARENT
+DESCRIPTION:After years of maneuvering the canal-ridden\, superstitious cit
+ y of Venice\, Italy\, a scrappy black cat named Nero begins to question wh
+ ether he’s lived the right lives.\n\nIn theaters · Animation\, Comedy\,
+  Crime\nStarring: Mark Ruffalo\, Laurence Fishburne\, Enrico Casarosa\nDir
+ ector: Enrico Casarosa\n\nMore info: https://www.themoviedb.org/movie/1497
+ 464\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-the-exorcist-martyrs-20270312@chess-ics
