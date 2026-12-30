@@ -1719,16 +1719,16 @@
      "name": "Carlsen, Magnus",
      "title": "GM",
      "rating": 2867,
-     "score": 4,
-     "played": 6,
+     "score": 5.5,
+     "played": 8,
      "rank": 1
     },
     {
      "name": "Gurel, Ediz",
      "title": "GM",
      "rating": 2599,
-     "score": 2.5,
-     "played": 4,
+     "score": 3,
+     "played": 6,
      "rank": 2
     },
     {
@@ -1750,79 +1750,12 @@
    ],
    "player_count": 4,
    "any_played": true,
-   "as_of": "2026-12-30T17:01:22+00:00",
-   "checked_at": "2026-12-30T17:01:22+00:00"
-  },
-  {
-   "tour_id": "ohoeQnUv",
-   "group": "FIDE World Rapid & Blitz Championships 2026",
-   "section": "Blitz | Stage 2 | Women",
-   "women": true,
-   "tier": 5,
-   "start": "2026-12-30",
-   "end": "2026-12-30",
-   "tz": "Asia/Istanbul",
-   "pace": "blitz",
-   "location": "Istanbul, Türkiye",
-   "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-2-women/ohoeQnUv",
-   "details": [
-    "Format: Knockout",
-    "Time control: 3 min + 2 sec / move",
-    "Official site: https://worldrapidandblitz.fide.com/"
-   ],
-   "rounds": [
-    {
-     "name": "Semifinals",
-     "starts_at": 1798640220000,
-     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-2-women/semi-finals/v940WbYd"
-    },
-    {
-     "name": "Finals",
-     "starts_at": 1798646520000,
-     "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-2-women/finals/R6IKIOM5"
-    }
-   ],
-   "players": [
-    {
-     "name": "Zhu, Jiner",
-     "title": "GM",
-     "rating": 2408,
-     "score": 4,
-     "played": 6,
-     "rank": 1
-    },
-    {
-     "name": "Sivanandan, Bodhana",
-     "title": "IM",
-     "rating": 2343,
-     "score": 3,
-     "played": 5,
-     "rank": 2
-    },
-    {
-     "name": "Tan, Zhongyi",
-     "title": "GM",
-     "rating": 2424,
-     "score": 1.5,
-     "played": 4,
-     "rank": 3
-    },
-    {
-     "name": "Lu, Miaoyi",
-     "title": "IM",
-     "rating": 2197,
-     "score": 0.5,
-     "played": 3,
-     "rank": 4
-    }
-   ],
-   "player_count": 4,
-   "any_played": true,
-   "as_of": "2026-12-30T17:01:22+00:00",
-   "checked_at": "2026-12-30T17:01:22+00:00"
+   "as_of": "2026-12-30T23:38:44+00:00",
+   "checked_at": "2026-12-30T23:38:44+00:00"
   }
  ],
  "announcements": {
+  "_checked_at": "2026-12-30T23:38:44+00:00",
   "wcc-2026": {
    "start": "2026-11-22",
    "end": "2026-12-12",
