@@ -13,25 +13,12 @@ DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:🎬 Artificial
 TRANSP:TRANSPARENT
-DESCRIPTION:The story of Ilya Sutskever\, who confounded OpenAi alongside S
- am Altman in 2015.\n\nIn theaters · Rated PG-13 · 2 hr 21 min · Drama\,
-  Comedy\nStarring: Andrew Garfield\, Yura Borisov\, Jason Schwartzman\nDir
- ector: Luca Guadagnino\n\nMore info: https://www.themoviedb.org/movie/1492
- 198\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-bunker-20270115@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:🎬 Bunker
-TRANSP:TRANSPARENT
-DESCRIPTION:When an architect accepts a morally ambiguous project — build
- ing a survivalist bunker for a tech billionaire — his wife of 17 years b
- egins to question their relationship.\n\nIn theaters · Rated R · 1 hr 58
-  min · Drama\, Thriller\nStarring: Javier Bardem\, Penélope Cruz\, Steph
- en Graham\nDirector: Florian Zeller\n\nMore info: https://www.themoviedb.o
- rg/movie/1473784\n\nSource: TMDB
+DESCRIPTION:When a brilliant computer scientist makes an historic breakthro
+ ugh\, he partners with tech entrepreneur Sam Altman\, which kicks off an A
+ I arms race.\n\nIn theaters · Rated PG-13 · 2 hr 21 min · Drama\, Comed
+ y\nStarring: Andrew Garfield\, Yura Borisov\, Jason Schwartzman\nDirector:
+  Luca Guadagnino\n\nMore info: https://www.themoviedb.org/movie/1492198\n\
+ nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-children-of-blood-and-bone-20270115@chess-ics
@@ -45,6 +32,19 @@ DESCRIPTION:In the world of Orïsha\, a young woman goes on a quest to recl
   Rated PG-13 · 2 hr 26 min · Fantasy\, Action\, Adventure\nStarring: Thu
  so Mbedu\, Damson Idris\, Amandla Stenberg\nDirector: Gina Prince-Bythewoo
  d\n\nMore info: https://www.themoviedb.org/movie/621304\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:movies-look-back-20270115@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🎬 Look Back
+TRANSP:TRANSPARENT
+DESCRIPTION:Popular\, outgoing Fujino is celebrated by her classmates for h
+ er funny comics in the class newspaper.\n\nIn theaters · Rated PG-13 · 1
+  hr 40 min · Drama\nStarring: Natsuki Deguchi\, Aju Makita\, Fuuri Nanase
+ \nDirector: Hirokazu Kore-eda\n\nMore info: https://www.themoviedb.org/mov
+ ie/1591675\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-river-20270115@chess-ics
@@ -85,6 +85,21 @@ DESCRIPTION:Pulled back into the fight when the Beekeeper organization goes
  · Action\, Crime\, Thriller\nStarring: Jason Statham\, Jeremy Irons\, Yar
  a Shahidi\nDirector: Timo Tjahjanto\n\nMore info: https://www.themoviedb.o
  rg/movie/1440769\n\nSource: TMDB
+END:VEVENT
+BEGIN:VEVENT
+UID:movies-tangles-20270122@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:🎬 Tangles
+TRANSP:TRANSPARENT
+DESCRIPTION:A young San Francisco artist is forced to return to the conserv
+ ative small town where her dysfunctional family lives to take care of her 
+ mother\, having to deal with the cruel reality of her mom's Alzheimer dise
+ ase and…\n\nIn theaters · Rated R · 1 hr 42 min · Animation\, Drama\,
+  Comedy\nStarring: Julia Louis-Dreyfus\, Abbi Jacobson\, Bryan Cranston\nD
+ irector: Leah Nelson\n\nMore info: https://www.themoviedb.org/movie/131699
+ 9\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-ice-age-boiling-point-20270205@chess-ics
@@ -209,21 +224,6 @@ DESCRIPTION:At almost 40\, David Zimmerman is a photographer\, but no one k
   TMDB
 END:VEVENT
 BEGIN:VEVENT
-UID:movies-not-alone-20270416@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270416
-DTEND;VALUE=DATE:20270417
-SUMMARY:🎬 Not Alone
-TRANSP:TRANSPARENT
-DESCRIPTION:While preparing for a revolutionary space launch\, Joe\, an int
- roverted rocket mechanic\, and Fran\, a brilliant astro-botanist\, spark a
- n unexpected romance—only for three runaway aliens to crash-land in Joe
- ’s home\,…\n\nIn theaters · Animation\, Science Fiction\, Comedy\nSta
- rring: Timothée Chalamet\, Selena Gomez\, Rob Brydon\nDirectors: Eric Gui
- llon and Claire Dodgson\n\nMore info: https://www.themoviedb.org/movie/171
- 8699\n\nSource: TMDB
-END:VEVENT
-BEGIN:VEVENT
 UID:movies-the-legend-of-zelda-20270430@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270430
@@ -231,8 +231,8 @@ DTEND;VALUE=DATE:20270501
 SUMMARY:🎬 The Legend of Zelda
 TRANSP:TRANSPARENT
 DESCRIPTION:A live-action adaptation of the video game franchise.\n\nIn the
- aters · Action\, Adventure\, Fantasy\nStarring: Benjamin Evan Ainsworth\,
-  Bo Bragason\, Uli Latukefu\nDirector: Wes Ball\n\nMore info: https://www.
+ aters · Action\, Adventure\, Fantasy\nStarring: Bo Bragason\, Benjamin Ev
+ an Ainsworth\, Uli Latukefu\nDirector: Wes Ball\n\nMore info: https://www.
  themoviedb.org/movie/1177369\n\nSource: TMDB
 END:VEVENT
 BEGIN:VEVENT
