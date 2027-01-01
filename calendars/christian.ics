@@ -7,146 +7,6 @@ X-WR-CALNAME:Christian Observances
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:christian-epiphany-20250106@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250106
-DTEND;VALUE=DATE:20250107
-SUMMARY:✝ Epiphany
-TRANSP:TRANSPARENT
-DESCRIPTION:Celebrates the Magi's visit to the infant Jesus (and\, in Easte
- rn churches\, his baptism)\, ending the 12 days of Christmas.\n\nTradition
- s include king cake and blessing homes.\n\nLearn more: https://en.wikipedi
- a.org/w/index.php?search=Epiphany&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:christian-orthodox-christmas-20250107@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250107
-DTEND;VALUE=DATE:20250108
-SUMMARY:✝ Orthodox Christmas
-TRANSP:TRANSPARENT
-DESCRIPTION:Christmas for churches that follow the Julian calendar\, such a
- s the Russian\, Serbian\, Coptic and Ethiopian churches.\n\nOften preceded
-  by a fast and marked with a night liturgy and a festive meal.\n\nLearn mo
- re: https://en.wikipedia.org/w/index.php?search=Orthodox+Christmas&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:christian-mardi-gras-shrove-tuesday-20250304@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250304
-DTEND;VALUE=DATE:20250305
-SUMMARY:✝ Mardi Gras (Shrove Tuesday)
-TRANSP:TRANSPARENT
-DESCRIPTION:Last day before the Lenten fast.\n\nCelebrated with feasting\, 
- parades and carnival (New Orleans\, Rio) or with pancakes in the British t
- radition.\n\nLearn more: https://en.wikipedia.org/w/index.php?search=Mardi
- +Gras&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:christian-ash-wednesday-20250305@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250305
-DTEND;VALUE=DATE:20250306
-SUMMARY:✝ Ash Wednesday
-TRANSP:TRANSPARENT
-DESCRIPTION:Start of Lent\, about 40 days of prayer\, fasting and repentanc
- e before Easter.\n\nMany Christians receive a cross of ashes on the forehe
- ad.\n\nTiming: Lent begins.\n\nLearn more: https://en.wikipedia.org/w/inde
- x.php?search=Ash+Wednesday&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:christian-palm-sunday-20250413@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250413
-DTEND;VALUE=DATE:20250414
-SUMMARY:✝ Palm Sunday
-TRANSP:TRANSPARENT
-DESCRIPTION:Recalls Jesus' entry into Jerusalem as crowds waved palm branch
- es\, and begins Holy Week.\n\nChurches hand out palms.\n\nLearn more: http
- s://en.wikipedia.org/w/index.php?search=Palm+Sunday&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:christian-maundy-thursday-20250417@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250417
-DTEND;VALUE=DATE:20250418
-SUMMARY:✝ Maundy Thursday
-TRANSP:TRANSPARENT
-DESCRIPTION:Commemorates the Last Supper\, when Jesus washed his disciples'
-  feet and shared bread and wine.\n\nMany churches hold evening services wi
- th foot washing.\n\nLearn more: https://en.wikipedia.org/w/index.php?searc
- h=Maundy+Thursday&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:christian-good-friday-20250418@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250418
-DTEND;VALUE=DATE:20250419
-SUMMARY:✝ Good Friday
-TRANSP:TRANSPARENT
-DESCRIPTION:Marks the crucifixion and death of Jesus.\n\nA solemn day of fa
- sting and services\, often around 3 p.m.\n\nLearn more: https://en.wikiped
- ia.org/w/index.php?search=Good+Friday&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:christian-ascension-day-20250529@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250529
-DTEND;VALUE=DATE:20250530
-SUMMARY:✝ Ascension Day
-TRANSP:TRANSPARENT
-DESCRIPTION:Marks Jesus' ascension into heaven\, 40 days after Easter.\n\nO
- bserved with church services\, especially in Catholic and European traditi
- ons.\n\nLearn more: https://en.wikipedia.org/w/index.php?search=Ascension+
- Day&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:christian-pentecost-20250608@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250608
-DTEND;VALUE=DATE:20250609
-SUMMARY:✝ Pentecost
-TRANSP:TRANSPARENT
-DESCRIPTION:Celebrates the Holy Spirit coming to the apostles 50 days after
-  Easter\, often called the Church's birthday.\n\nChurches often decorate i
- n red.\n\nLearn more: https://en.wikipedia.org/w/index.php?search=Pentecos
- t&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:christian-all-saints-day-20251101@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20251101
-DTEND;VALUE=DATE:20251102
-SUMMARY:✝ All Saints' Day
-TRANSP:TRANSPARENT
-DESCRIPTION:Honors all saints\, known and unknown.\n\nMany Catholics attend
-  Mass\; in Latin America it overlaps with Día de los Muertos.\n\nLearn mo
- re: https://en.wikipedia.org/w/index.php?search=All+Saints%27+Day&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:christian-first-sunday-of-advent-20251130@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20251130
-DTEND;VALUE=DATE:20251201
-SUMMARY:✝ First Sunday of Advent
-TRANSP:TRANSPARENT
-DESCRIPTION:Start of Advent\, four weeks of preparing for Christmas\, and o
- f the church year.\n\nFamilies light the first candle of an Advent wreath.
- \n\nLearn more: https://en.wikipedia.org/w/index.php?search=First+Sunday+o
- f+Advent&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:christian-christmas-eve-20251224@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20251224
-DTEND;VALUE=DATE:20251225
-SUMMARY:✝ Christmas Eve
-TRANSP:TRANSPARENT
-DESCRIPTION:Night before Christmas.\n\nMany attend candlelight or midnight 
- services\, share a family dinner\, or open one gift early.\n\nLearn more: 
- https://en.wikipedia.org/w/index.php?search=Christmas+Eve&go=Go
-END:VEVENT
-BEGIN:VEVENT
 UID:christian-epiphany-20260106@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260106
@@ -736,6 +596,158 @@ UID:christian-christmas-eve-20291224@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20291224
 DTEND;VALUE=DATE:20291225
+SUMMARY:✝ Christmas Eve
+TRANSP:TRANSPARENT
+DESCRIPTION:Night before Christmas.\n\nMany attend candlelight or midnight 
+ services\, share a family dinner\, or open one gift early.\n\nLearn more: 
+ https://en.wikipedia.org/w/index.php?search=Christmas+Eve&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:christian-epiphany-20300106@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300106
+DTEND;VALUE=DATE:20300107
+SUMMARY:✝ Epiphany
+TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates the Magi's visit to the infant Jesus (and\, in Easte
+ rn churches\, his baptism)\, ending the 12 days of Christmas.\n\nTradition
+ s include king cake and blessing homes.\n\nLearn more: https://en.wikipedi
+ a.org/w/index.php?search=Epiphany&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:christian-orthodox-christmas-20300107@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300107
+DTEND;VALUE=DATE:20300108
+SUMMARY:✝ Orthodox Christmas
+TRANSP:TRANSPARENT
+DESCRIPTION:Christmas for churches that follow the Julian calendar\, such a
+ s the Russian\, Serbian\, Coptic and Ethiopian churches.\n\nOften preceded
+  by a fast and marked with a night liturgy and a festive meal.\n\nLearn mo
+ re: https://en.wikipedia.org/w/index.php?search=Orthodox+Christmas&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:christian-mardi-gras-shrove-tuesday-20300305@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300305
+DTEND;VALUE=DATE:20300306
+SUMMARY:✝ Mardi Gras (Shrove Tuesday)
+TRANSP:TRANSPARENT
+DESCRIPTION:Last day before the Lenten fast.\n\nCelebrated with feasting\, 
+ parades and carnival (New Orleans\, Rio) or with pancakes in the British t
+ radition.\n\nLearn more: https://en.wikipedia.org/w/index.php?search=Mardi
+ +Gras&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:christian-ash-wednesday-20300306@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300306
+DTEND;VALUE=DATE:20300307
+SUMMARY:✝ Ash Wednesday
+TRANSP:TRANSPARENT
+DESCRIPTION:Start of Lent\, about 40 days of prayer\, fasting and repentanc
+ e before Easter.\n\nMany Christians receive a cross of ashes on the forehe
+ ad.\n\nTiming: Lent begins.\n\nLearn more: https://en.wikipedia.org/w/inde
+ x.php?search=Ash+Wednesday&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:christian-palm-sunday-20300414@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300414
+DTEND;VALUE=DATE:20300415
+SUMMARY:✝ Palm Sunday
+TRANSP:TRANSPARENT
+DESCRIPTION:Recalls Jesus' entry into Jerusalem as crowds waved palm branch
+ es\, and begins Holy Week.\n\nChurches hand out palms.\n\nLearn more: http
+ s://en.wikipedia.org/w/index.php?search=Palm+Sunday&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:christian-maundy-thursday-20300418@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300418
+DTEND;VALUE=DATE:20300419
+SUMMARY:✝ Maundy Thursday
+TRANSP:TRANSPARENT
+DESCRIPTION:Commemorates the Last Supper\, when Jesus washed his disciples'
+  feet and shared bread and wine.\n\nMany churches hold evening services wi
+ th foot washing.\n\nLearn more: https://en.wikipedia.org/w/index.php?searc
+ h=Maundy+Thursday&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:christian-good-friday-20300419@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300419
+DTEND;VALUE=DATE:20300420
+SUMMARY:✝ Good Friday
+TRANSP:TRANSPARENT
+DESCRIPTION:Marks the crucifixion and death of Jesus.\n\nA solemn day of fa
+ sting and services\, often around 3 p.m.\n\nLearn more: https://en.wikiped
+ ia.org/w/index.php?search=Good+Friday&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:christian-orthodox-easter-20300428@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300428
+DTEND;VALUE=DATE:20300429
+SUMMARY:✝ Orthodox Easter
+TRANSP:TRANSPARENT
+DESCRIPTION:Easter (Pascha) for Orthodox churches\, dated by the Julian cal
+ endar.\n\nMarked with a midnight candlelight service\, red-dyed eggs and t
+ he end of the Lenten fast.\n\nLearn more: https://en.wikipedia.org/w/index
+ .php?search=Orthodox+Easter&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:christian-ascension-day-20300530@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300530
+DTEND;VALUE=DATE:20300531
+SUMMARY:✝ Ascension Day
+TRANSP:TRANSPARENT
+DESCRIPTION:Marks Jesus' ascension into heaven\, 40 days after Easter.\n\nO
+ bserved with church services\, especially in Catholic and European traditi
+ ons.\n\nLearn more: https://en.wikipedia.org/w/index.php?search=Ascension+
+ Day&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:christian-pentecost-20300609@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300609
+DTEND;VALUE=DATE:20300610
+SUMMARY:✝ Pentecost
+TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates the Holy Spirit coming to the apostles 50 days after
+  Easter\, often called the Church's birthday.\n\nChurches often decorate i
+ n red.\n\nLearn more: https://en.wikipedia.org/w/index.php?search=Pentecos
+ t&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:christian-all-saints-day-20301101@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301101
+DTEND;VALUE=DATE:20301102
+SUMMARY:✝ All Saints' Day
+TRANSP:TRANSPARENT
+DESCRIPTION:Honors all saints\, known and unknown.\n\nMany Catholics attend
+  Mass\; in Latin America it overlaps with Día de los Muertos.\n\nLearn mo
+ re: https://en.wikipedia.org/w/index.php?search=All+Saints%27+Day&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:christian-first-sunday-of-advent-20301201@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301201
+DTEND;VALUE=DATE:20301202
+SUMMARY:✝ First Sunday of Advent
+TRANSP:TRANSPARENT
+DESCRIPTION:Start of Advent\, four weeks of preparing for Christmas\, and o
+ f the church year.\n\nFamilies light the first candle of an Advent wreath.
+ \n\nLearn more: https://en.wikipedia.org/w/index.php?search=First+Sunday+o
+ f+Advent&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:christian-christmas-eve-20301224@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301224
+DTEND;VALUE=DATE:20301225
 SUMMARY:✝ Christmas Eve
 TRANSP:TRANSPARENT
 DESCRIPTION:Night before Christmas.\n\nMany attend candlelight or midnight 

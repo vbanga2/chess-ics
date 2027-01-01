@@ -210,18 +210,6 @@ DESCRIPTION:Step forward into Exodus — a cinematic\, single-player action
  ore info: https://www.igdb.com/games/exodus--5\n\nSource: IGDB
 END:VEVENT
 BEGIN:VEVENT
-UID:games-mega-man-dual-override-20270423@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270423
-DTEND;VALUE=DATE:20270424
-SUMMARY:🎮 Mega Man: Dual Override
-TRANSP:TRANSPARENT
-DESCRIPTION:Mega Man returns in 2027 with a brand-new entry in the classic 
- action platforming series!\n\nSeries X|S\, PS4\, Switch 2\, PC\, PS5\, XON
- E + 1 more · Platform\nDeveloper: Capcom\n\nMore info: https://www.igdb.c
- om/games/mega-man-dual-override\n\nSource: IGDB
-END:VEVENT
-BEGIN:VEVENT
 UID:games-lords-of-the-fallen-ii-20270429@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270429
@@ -244,5 +232,17 @@ DESCRIPTION:God of War: Laufey is an upcoming action-adventure game develop
  ed by Santa Monica Studio for PlayStation 5.\n\nPS5 · Role-playing (RPG)\
  , Hack and slash/Beat 'em up\, Adventure\nDeveloper: Santa Monica Studio\n
  \nMore info: https://www.igdb.com/games/god-of-war-laufey\n\nSource: IGDB
+END:VEVENT
+BEGIN:VEVENT
+UID:games-squadron-42-20270630@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:🎮 Squadron 42
+TRANSP:TRANSPARENT
+DESCRIPTION:Take the role of a rookie UEE Navy combat pilot in a cinematic 
+ single-player epic adventure set in the Star Citizen universe.\n\nPC · Sh
+ ooter\, Simulator\, Adventure\nDeveloper: Cloud Imperium Games Corporation
+ \n\nMore info: https://www.igdb.com/games/squadron-42\n\nSource: IGDB
 END:VEVENT
 END:VCALENDAR

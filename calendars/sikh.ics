@@ -7,114 +7,6 @@ X-WR-CALNAME:Sikh Observances
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:sikh-guru-gobind-singh-jayanti-prakash-purab-20250106@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250106
-DTEND;VALUE=DATE:20250107
-SUMMARY:☬ Guru Gobind Singh Jayanti (Prakash Purab)
-TRANSP:TRANSPARENT
-DESCRIPTION:Birth anniversary of Guru Gobind Singh\, the tenth Sikh Guru\, 
- who founded the Khalsa.\n\nGurdwaras hold scripture readings\, kirtan\, pr
- ocessions and langar.\n\nTiming: Date from India's official holiday list\;
-  some communities observe it a day earlier or later. The Nanakshahi calend
- ar used by some gurdwaras can differ.\n\nLearn more: https://en.wikipedia.
- org/w/index.php?search=Guru+Gobind+Singh+Jayanti&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:sikh-guru-ravidas-jayanti-20250212@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250212
-DTEND;VALUE=DATE:20250213
-SUMMARY:☬ Guru Ravidas Jayanti
-TRANSP:TRANSPARENT
-DESCRIPTION:Birth anniversary of the poet-saint Guru Ravidas\, who taught e
- quality\; his hymns are in the Guru Granth Sahib.\n\nMarked with kirtan\, 
- processions and langar.\n\nTiming: Date from India's official holiday list
- \; some communities observe it a day earlier or later. The Nanakshahi cale
- ndar used by some gurdwaras can differ.\n\nLearn more: https://en.wikipedi
- a.org/w/index.php?search=Guru+Ravidas+Jayanti&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:sikh-hola-mohalla-20250315@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250315
-DTEND;VALUE=DATE:20250316
-SUMMARY:☬ Hola Mohalla
-TRANSP:TRANSPARENT
-DESCRIPTION:Festival begun by Guru Gobind Singh\, held at Anandpur Sahib af
- ter Holi.\n\nFeatures martial arts (gatka)\, poetry\, processions and lang
- ar.\n\nTiming: Begins the day after Holi.\n\nLearn more: https://en.wikipe
- dia.org/w/index.php?search=Hola+Mohalla&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:sikh-vaisakhi-20250413@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250413
-DTEND;VALUE=DATE:20250414
-SUMMARY:☬ Vaisakhi
-TRANSP:TRANSPARENT
-DESCRIPTION:Spring harvest festival and the day in 1699 Guru Gobind Singh f
- ounded the Khalsa.\n\nCelebrated with gurdwara services\, Nagar Kirtan pro
- cessions\, bhangra and langar.\n\nTiming: Date from India's official holid
- ay list\; some communities observe it a day earlier or later. The Nanaksha
- hi calendar used by some gurdwaras can differ.\n\nLearn more: https://en.w
- ikipedia.org/w/index.php?search=Vaisakhi&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:sikh-bandi-chhor-divas-20251020@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20251020
-DTEND;VALUE=DATE:20251021
-SUMMARY:☬ Bandi Chhor Divas
-TRANSP:TRANSPARENT
-DESCRIPTION:Celebrates Guru Hargobind's release from Gwalior Fort along wit
- h 52 imprisoned princes.\n\nSikhs light lamps and fireworks\, especially a
- t the Golden Temple.\n\nTiming: Observed on Diwali.\n\nLearn more: https:/
- /en.wikipedia.org/w/index.php?search=Bandi+Chhor+Divas&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:sikh-guru-nanak-jayanti-gurpurab-20251105@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20251105
-DTEND;VALUE=DATE:20251106
-SUMMARY:☬ Guru Nanak Jayanti (Gurpurab)
-TRANSP:TRANSPARENT
-DESCRIPTION:Birth anniversary of Guru Nanak\, founder of Sikhism.\n\nGurdwa
- ras hold a 48-hour reading of the Guru Granth Sahib\, dawn processions\, k
- irtan and langar.\n\nTiming: Date from India's official holiday list\; som
- e communities observe it a day earlier or later. The Nanakshahi calendar u
- sed by some gurdwaras can differ.\n\nLearn more: https://en.wikipedia.org/
- w/index.php?search=Guru+Nanak+Gurpurab&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:sikh-guru-tegh-bahadur-shaheedi-divas-20251124@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20251124
-DTEND;VALUE=DATE:20251125
-SUMMARY:☬ Guru Tegh Bahadur Shaheedi Divas
-TRANSP:TRANSPARENT
-DESCRIPTION:Remembers the martyrdom of Guru Tegh Bahadur\, the ninth Guru\,
-  executed in Delhi in 1675 for defending religious freedom.\n\nObserved wi
- th prayers and kirtan.\n\nTiming: Date from India's official holiday list\
- ; some communities observe it a day earlier or later. The Nanakshahi calen
- dar used by some gurdwaras can differ.\n\nLearn more: https://en.wikipedia
- .org/w/index.php?search=Guru+Tegh+Bahadur&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:sikh-guru-gobind-singh-jayanti-prakash-purab-20251227@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20251227
-DTEND;VALUE=DATE:20251228
-SUMMARY:☬ Guru Gobind Singh Jayanti (Prakash Purab)
-TRANSP:TRANSPARENT
-DESCRIPTION:Birth anniversary of Guru Gobind Singh\, the tenth Sikh Guru\, 
- who founded the Khalsa.\n\nGurdwaras hold scripture readings\, kirtan\, pr
- ocessions and langar.\n\nTiming: Date from India's official holiday list\;
-  some communities observe it a day earlier or later. The Nanakshahi calend
- ar used by some gurdwaras can differ.\n\nLearn more: https://en.wikipedia.
- org/w/index.php?search=Guru+Gobind+Singh+Jayanti&go=Go
-END:VEVENT
-BEGIN:VEVENT
 UID:sikh-guru-ravidas-jayanti-20260201@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260201
@@ -475,5 +367,113 @@ DESCRIPTION:Remembers the martyrdom of Guru Tegh Bahadur\, the ninth Guru\,
  ; some communities observe it a day earlier or later. The Nanakshahi calen
  dar used by some gurdwaras can differ.\n\nLearn more: https://en.wikipedia
  .org/w/index.php?search=Guru+Tegh+Bahadur&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-gobind-singh-jayanti-prakash-purab-20300110@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300110
+DTEND;VALUE=DATE:20300111
+SUMMARY:☬ Guru Gobind Singh Jayanti (Prakash Purab)
+TRANSP:TRANSPARENT
+DESCRIPTION:Birth anniversary of Guru Gobind Singh\, the tenth Sikh Guru\, 
+ who founded the Khalsa.\n\nGurdwaras hold scripture readings\, kirtan\, pr
+ ocessions and langar.\n\nTiming: Date from India's official holiday list\;
+  some communities observe it a day earlier or later. The Nanakshahi calend
+ ar used by some gurdwaras can differ.\n\nLearn more: https://en.wikipedia.
+ org/w/index.php?search=Guru+Gobind+Singh+Jayanti&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-ravidas-jayanti-20300218@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300218
+DTEND;VALUE=DATE:20300219
+SUMMARY:☬ Guru Ravidas Jayanti
+TRANSP:TRANSPARENT
+DESCRIPTION:Birth anniversary of the poet-saint Guru Ravidas\, who taught e
+ quality\; his hymns are in the Guru Granth Sahib.\n\nMarked with kirtan\, 
+ processions and langar.\n\nTiming: Date from India's official holiday list
+ \; some communities observe it a day earlier or later. The Nanakshahi cale
+ ndar used by some gurdwaras can differ.\n\nLearn more: https://en.wikipedi
+ a.org/w/index.php?search=Guru+Ravidas+Jayanti&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-hola-mohalla-20300321@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300321
+DTEND;VALUE=DATE:20300322
+SUMMARY:☬ Hola Mohalla
+TRANSP:TRANSPARENT
+DESCRIPTION:Festival begun by Guru Gobind Singh\, held at Anandpur Sahib af
+ ter Holi.\n\nFeatures martial arts (gatka)\, poetry\, processions and lang
+ ar.\n\nTiming: Begins the day after Holi.\n\nLearn more: https://en.wikipe
+ dia.org/w/index.php?search=Hola+Mohalla&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-vaisakhi-20300414@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300414
+DTEND;VALUE=DATE:20300415
+SUMMARY:☬ Vaisakhi
+TRANSP:TRANSPARENT
+DESCRIPTION:Spring harvest festival and the day in 1699 Guru Gobind Singh f
+ ounded the Khalsa.\n\nCelebrated with gurdwara services\, Nagar Kirtan pro
+ cessions\, bhangra and langar.\n\nTiming: Date from India's official holid
+ ay list\; some communities observe it a day earlier or later. The Nanaksha
+ hi calendar used by some gurdwaras can differ.\n\nLearn more: https://en.w
+ ikipedia.org/w/index.php?search=Vaisakhi&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-bandi-chhor-divas-20301026@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301026
+DTEND;VALUE=DATE:20301027
+SUMMARY:☬ Bandi Chhor Divas
+TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates Guru Hargobind's release from Gwalior Fort along wit
+ h 52 imprisoned princes.\n\nSikhs light lamps and fireworks\, especially a
+ t the Golden Temple.\n\nTiming: Observed on Diwali.\n\nLearn more: https:/
+ /en.wikipedia.org/w/index.php?search=Bandi+Chhor+Divas&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-nanak-jayanti-gurpurab-20301110@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301110
+DTEND;VALUE=DATE:20301111
+SUMMARY:☬ Guru Nanak Jayanti (Gurpurab)
+TRANSP:TRANSPARENT
+DESCRIPTION:Birth anniversary of Guru Nanak\, founder of Sikhism.\n\nGurdwa
+ ras hold a 48-hour reading of the Guru Granth Sahib\, dawn processions\, k
+ irtan and langar.\n\nTiming: Date from India's official holiday list\; som
+ e communities observe it a day earlier or later. The Nanakshahi calendar u
+ sed by some gurdwaras can differ.\n\nLearn more: https://en.wikipedia.org/
+ w/index.php?search=Guru+Nanak+Gurpurab&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-tegh-bahadur-shaheedi-divas-20301124@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301124
+DTEND;VALUE=DATE:20301125
+SUMMARY:☬ Guru Tegh Bahadur Shaheedi Divas
+TRANSP:TRANSPARENT
+DESCRIPTION:Remembers the martyrdom of Guru Tegh Bahadur\, the ninth Guru\,
+  executed in Delhi in 1675 for defending religious freedom.\n\nObserved wi
+ th prayers and kirtan.\n\nTiming: Date from India's official holiday list\
+ ; some communities observe it a day earlier or later. The Nanakshahi calen
+ dar used by some gurdwaras can differ.\n\nLearn more: https://en.wikipedia
+ .org/w/index.php?search=Guru+Tegh+Bahadur&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:sikh-guru-gobind-singh-jayanti-prakash-purab-20301231@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301231
+DTEND;VALUE=DATE:20310101
+SUMMARY:☬ Guru Gobind Singh Jayanti (Prakash Purab)
+TRANSP:TRANSPARENT
+DESCRIPTION:Birth anniversary of Guru Gobind Singh\, the tenth Sikh Guru\, 
+ who founded the Khalsa.\n\nGurdwaras hold scripture readings\, kirtan\, pr
+ ocessions and langar.\n\nTiming: Date from India's official holiday list\;
+  some communities observe it a day earlier or later. The Nanakshahi calend
+ ar used by some gurdwaras can differ.\n\nLearn more: https://en.wikipedia.
+ org/w/index.php?search=Guru+Gobind+Singh+Jayanti&go=Go
 END:VEVENT
 END:VCALENDAR

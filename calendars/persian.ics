@@ -7,57 +7,6 @@ X-WR-CALNAME:Persian Celebrations
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:persian-chaharshanbe-suri-20250318@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250318
-DTEND;VALUE=DATE:20250319
-SUMMARY:🌱 Chaharshanbe Suri
-TRANSP:TRANSPARENT
-DESCRIPTION:Fire festival on the eve of the year's last Wednesday.\n\nPeopl
- e jump over bonfires to leave the past year's troubles behind.\n\nTiming: 
- Celebrated this evening\, the eve of the last Wednesday before Nowruz.\n\n
- Learn more: https://en.wikipedia.org/w/index.php?search=Chaharshanbe+Suri&
- go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:persian-nowruz-persian-new-year-20250321@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250321
-DTEND;VALUE=DATE:20250322
-SUMMARY:🌱 Nowruz (Persian New Year)
-TRANSP:TRANSPARENT
-DESCRIPTION:New Year at the spring equinox\, celebrated for over 3\,000 yea
- rs by Iranians\, Kurds\, Afghans\, Central Asians and others.\n\nFamilies 
- set a haft-sin table of seven symbolic items\, visit relatives and give gi
- fts.\n\nLearn more: https://en.wikipedia.org/w/index.php?search=Nowruz&go=
- Go
-END:VEVENT
-BEGIN:VEVENT
-UID:persian-sizdah-bedar-20250402@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250402
-DTEND;VALUE=DATE:20250403
-SUMMARY:🌱 Sizdah Bedar
-TRANSP:TRANSPARENT
-DESCRIPTION:13th day of the new year\, ending Nowruz.\n\nFamilies picnic ou
- tdoors and toss their sprouted greens (sabzeh) into running water to cast 
- away bad luck.\n\nTiming: 13th day of the new year\, spent outdoors.\n\nLe
- arn more: https://en.wikipedia.org/w/index.php?search=Sizdah+Bedar&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:persian-shab-e-yalda-20251221@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20251221
-DTEND;VALUE=DATE:20251222
-SUMMARY:🌱 Shab-e Yalda
-TRANSP:TRANSPARENT
-DESCRIPTION:Winter-solstice night celebrating the return of the light.\n\nF
- amilies stay up late with pomegranates\, watermelon\, nuts and poetry by H
- afez.\n\nTiming: Celebrated this evening\, the longest night of the year.\
- n\nLearn more: https://en.wikipedia.org/w/index.php?search=Shab-e+Yalda&go
- =Go
-END:VEVENT
-BEGIN:VEVENT
 UID:persian-chaharshanbe-suri-20260317@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260317
@@ -253,6 +202,57 @@ UID:persian-shab-e-yalda-20291220@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20291220
 DTEND;VALUE=DATE:20291221
+SUMMARY:🌱 Shab-e Yalda
+TRANSP:TRANSPARENT
+DESCRIPTION:Winter-solstice night celebrating the return of the light.\n\nF
+ amilies stay up late with pomegranates\, watermelon\, nuts and poetry by H
+ afez.\n\nTiming: Celebrated this evening\, the longest night of the year.\
+ n\nLearn more: https://en.wikipedia.org/w/index.php?search=Shab-e+Yalda&go
+ =Go
+END:VEVENT
+BEGIN:VEVENT
+UID:persian-chaharshanbe-suri-20300319@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300319
+DTEND;VALUE=DATE:20300320
+SUMMARY:🌱 Chaharshanbe Suri
+TRANSP:TRANSPARENT
+DESCRIPTION:Fire festival on the eve of the year's last Wednesday.\n\nPeopl
+ e jump over bonfires to leave the past year's troubles behind.\n\nTiming: 
+ Celebrated this evening\, the eve of the last Wednesday before Nowruz.\n\n
+ Learn more: https://en.wikipedia.org/w/index.php?search=Chaharshanbe+Suri&
+ go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:persian-nowruz-persian-new-year-20300321@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300321
+DTEND;VALUE=DATE:20300322
+SUMMARY:🌱 Nowruz (Persian New Year)
+TRANSP:TRANSPARENT
+DESCRIPTION:New Year at the spring equinox\, celebrated for over 3\,000 yea
+ rs by Iranians\, Kurds\, Afghans\, Central Asians and others.\n\nFamilies 
+ set a haft-sin table of seven symbolic items\, visit relatives and give gi
+ fts.\n\nLearn more: https://en.wikipedia.org/w/index.php?search=Nowruz&go=
+ Go
+END:VEVENT
+BEGIN:VEVENT
+UID:persian-sizdah-bedar-20300402@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300402
+DTEND;VALUE=DATE:20300403
+SUMMARY:🌱 Sizdah Bedar
+TRANSP:TRANSPARENT
+DESCRIPTION:13th day of the new year\, ending Nowruz.\n\nFamilies picnic ou
+ tdoors and toss their sprouted greens (sabzeh) into running water to cast 
+ away bad luck.\n\nTiming: 13th day of the new year\, spent outdoors.\n\nLe
+ arn more: https://en.wikipedia.org/w/index.php?search=Sizdah+Bedar&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:persian-shab-e-yalda-20301221@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301221
+DTEND;VALUE=DATE:20301222
 SUMMARY:🌱 Shab-e Yalda
 TRANSP:TRANSPARENT
 DESCRIPTION:Winter-solstice night celebrating the return of the light.\n\nF

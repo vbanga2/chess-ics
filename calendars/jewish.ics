@@ -7,142 +7,6 @@ X-WR-CALNAME:Jewish Holidays
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:jewish-tu-bishvat-20250213@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250213
-DTEND;VALUE=DATE:20250214
-SUMMARY:✡ Tu BiShvat
-TRANSP:TRANSPARENT
-DESCRIPTION:New Year of the Trees.\n\nMarked by eating fruits\, especially 
- those of Israel\, and planting trees\; some hold a Tu BiShvat seder.\n\nTi
- ming: Begins at sundown the evening before.\n\nLearn more: https://en.wiki
- pedia.org/w/index.php?search=Tu+BiShvat&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:jewish-purim-20250314@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250314
-DTEND;VALUE=DATE:20250315
-SUMMARY:✡ Purim
-TRANSP:TRANSPARENT
-DESCRIPTION:Celebrates Queen Esther saving the Jews of ancient Persia.\n\nP
- eople hear the Book of Esther read\, wear costumes\, give food gifts and c
- harity\, and share a festive meal.\n\nTiming: Begins at sundown the evenin
- g before.\n\nLearn more: https://en.wikipedia.org/w/index.php?search=Purim
- &go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:jewish-passover-20250413@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250413
-DTEND;VALUE=DATE:20250421
-SUMMARY:✡ Passover
-TRANSP:TRANSPARENT
-DESCRIPTION:Commemorates the Exodus from slavery in Egypt.\n\nBegins with t
- he Seder meal retelling the story\; for the week\, leavened bread is avoid
- ed and matzah is eaten.\n\nTiming: Begins at sundown the evening before. T
- he first Seder is that evening.\n\nLearn more: https://en.wikipedia.org/w/
- index.php?search=Passover&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:jewish-shavuot-20250602@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250602
-DTEND;VALUE=DATE:20250604
-SUMMARY:✡ Shavuot
-TRANSP:TRANSPARENT
-DESCRIPTION:Marks the giving of the Torah at Mount Sinai and the wheat harv
- est.\n\nCustoms include all-night Torah study and dairy foods like cheesec
- ake and blintzes.\n\nTiming: Begins at sundown the evening before.\n\nLear
- n more: https://en.wikipedia.org/w/index.php?search=Shavuot&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:jewish-tisha-b-av-20250803@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250803
-DTEND;VALUE=DATE:20250804
-SUMMARY:✡ Tisha B'Av
-TRANSP:TRANSPARENT
-DESCRIPTION:Day of mourning for the destruction of both Temples in Jerusale
- m and other tragedies.\n\nObserved with a 25-hour fast and the reading of 
- Lamentations.\n\nTiming: Begins at sundown the evening before.\n\nLearn mo
- re: https://en.wikipedia.org/w/index.php?search=Tisha+B%27Av&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:jewish-rosh-hashanah-20250923@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20250923
-DTEND;VALUE=DATE:20250925
-SUMMARY:✡ Rosh Hashanah
-TRANSP:TRANSPARENT
-DESCRIPTION:Jewish New Year and start of the High Holy Days\, a time of ref
- lection.\n\nThe shofar (ram's horn) is blown\, and apples dipped in honey 
- wish for a sweet year.\n\nTiming: Begins at sundown the evening before.\n\
- nLearn more: https://en.wikipedia.org/w/index.php?search=Rosh+Hashanah&go=
- Go
-END:VEVENT
-BEGIN:VEVENT
-UID:jewish-yom-kippur-20251002@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20251002
-DTEND;VALUE=DATE:20251003
-SUMMARY:✡ Yom Kippur
-TRANSP:TRANSPARENT
-DESCRIPTION:Day of Atonement\, the holiest day of the Jewish year.\n\nObser
- ved with a 25-hour fast and prayers for forgiveness\, ending with a break-
- fast meal.\n\nTiming: Begins at sundown the evening before.\n\nLearn more:
-  https://en.wikipedia.org/w/index.php?search=Yom+Kippur&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:jewish-sukkot-20251007@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20251007
-DTEND;VALUE=DATE:20251014
-SUMMARY:✡ Sukkot
-TRANSP:TRANSPARENT
-DESCRIPTION:Harvest festival recalling the Israelites' years in the desert.
- \n\nFamilies build and eat in a sukkah (temporary hut) and wave the lulav 
- and etrog.\n\nTiming: Begins at sundown the evening before.\n\nLearn more:
-  https://en.wikipedia.org/w/index.php?search=Sukkot&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:jewish-shemini-atzeret-20251014@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20251014
-DTEND;VALUE=DATE:20251015
-SUMMARY:✡ Shemini Atzeret
-TRANSP:TRANSPARENT
-DESCRIPTION:Festival right after Sukkot\, when the prayer for rain in Israe
- l's coming season is added.\n\nTiming: Begins at sundown the evening befor
- e.\n\nLearn more: https://en.wikipedia.org/w/index.php?search=Shemini+Atze
- ret&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:jewish-simchat-torah-20251015@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20251015
-DTEND;VALUE=DATE:20251016
-SUMMARY:✡ Simchat Torah
-TRANSP:TRANSPARENT
-DESCRIPTION:Celebrates finishing and restarting the yearly cycle of Torah r
- eadings\, with singing and dancing with the Torah scrolls.\n\nTiming: Begi
- ns at sundown the evening before.\n\nLearn more: https://en.wikipedia.org/
- w/index.php?search=Simchat+Torah&go=Go
-END:VEVENT
-BEGIN:VEVENT
-UID:jewish-hanukkah-20251215@chess-ics
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20251215
-DTEND;VALUE=DATE:20251223
-SUMMARY:✡ Hanukkah
-TRANSP:TRANSPARENT
-DESCRIPTION:Festival of Lights recalling the rededication of the Temple in 
- Jerusalem and the oil that lasted eight nights.\n\nFamilies light the meno
- rah\, play dreidel and eat latkes and jelly doughnuts.\n\nTiming: First ca
- ndle is lit the evening before.\n\nLearn more: https://en.wikipedia.org/w/
- index.php?search=Hanukkah&go=Go
-END:VEVENT
-BEGIN:VEVENT
 UID:jewish-tu-bishvat-20260202@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260202
@@ -678,6 +542,142 @@ UID:jewish-hanukkah-20291202@chess-ics
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20291202
 DTEND;VALUE=DATE:20291210
+SUMMARY:✡ Hanukkah
+TRANSP:TRANSPARENT
+DESCRIPTION:Festival of Lights recalling the rededication of the Temple in 
+ Jerusalem and the oil that lasted eight nights.\n\nFamilies light the meno
+ rah\, play dreidel and eat latkes and jelly doughnuts.\n\nTiming: First ca
+ ndle is lit the evening before.\n\nLearn more: https://en.wikipedia.org/w/
+ index.php?search=Hanukkah&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:jewish-tu-bishvat-20300119@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300119
+DTEND;VALUE=DATE:20300120
+SUMMARY:✡ Tu BiShvat
+TRANSP:TRANSPARENT
+DESCRIPTION:New Year of the Trees.\n\nMarked by eating fruits\, especially 
+ those of Israel\, and planting trees\; some hold a Tu BiShvat seder.\n\nTi
+ ming: Begins at sundown the evening before.\n\nLearn more: https://en.wiki
+ pedia.org/w/index.php?search=Tu+BiShvat&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:jewish-purim-20300319@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300319
+DTEND;VALUE=DATE:20300320
+SUMMARY:✡ Purim
+TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates Queen Esther saving the Jews of ancient Persia.\n\nP
+ eople hear the Book of Esther read\, wear costumes\, give food gifts and c
+ harity\, and share a festive meal.\n\nTiming: Begins at sundown the evenin
+ g before.\n\nLearn more: https://en.wikipedia.org/w/index.php?search=Purim
+ &go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:jewish-passover-20300418@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300418
+DTEND;VALUE=DATE:20300426
+SUMMARY:✡ Passover
+TRANSP:TRANSPARENT
+DESCRIPTION:Commemorates the Exodus from slavery in Egypt.\n\nBegins with t
+ he Seder meal retelling the story\; for the week\, leavened bread is avoid
+ ed and matzah is eaten.\n\nTiming: Begins at sundown the evening before. T
+ he first Seder is that evening.\n\nLearn more: https://en.wikipedia.org/w/
+ index.php?search=Passover&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:jewish-shavuot-20300607@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300607
+DTEND;VALUE=DATE:20300609
+SUMMARY:✡ Shavuot
+TRANSP:TRANSPARENT
+DESCRIPTION:Marks the giving of the Torah at Mount Sinai and the wheat harv
+ est.\n\nCustoms include all-night Torah study and dairy foods like cheesec
+ ake and blintzes.\n\nTiming: Begins at sundown the evening before.\n\nLear
+ n more: https://en.wikipedia.org/w/index.php?search=Shavuot&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:jewish-tisha-b-av-20300808@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300808
+DTEND;VALUE=DATE:20300809
+SUMMARY:✡ Tisha B'Av
+TRANSP:TRANSPARENT
+DESCRIPTION:Day of mourning for the destruction of both Temples in Jerusale
+ m and other tragedies.\n\nObserved with a 25-hour fast and the reading of 
+ Lamentations.\n\nTiming: Begins at sundown the evening before.\n\nLearn mo
+ re: https://en.wikipedia.org/w/index.php?search=Tisha+B%27Av&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:jewish-rosh-hashanah-20300928@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300928
+DTEND;VALUE=DATE:20300930
+SUMMARY:✡ Rosh Hashanah
+TRANSP:TRANSPARENT
+DESCRIPTION:Jewish New Year and start of the High Holy Days\, a time of ref
+ lection.\n\nThe shofar (ram's horn) is blown\, and apples dipped in honey 
+ wish for a sweet year.\n\nTiming: Begins at sundown the evening before.\n\
+ nLearn more: https://en.wikipedia.org/w/index.php?search=Rosh+Hashanah&go=
+ Go
+END:VEVENT
+BEGIN:VEVENT
+UID:jewish-yom-kippur-20301007@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301007
+DTEND;VALUE=DATE:20301008
+SUMMARY:✡ Yom Kippur
+TRANSP:TRANSPARENT
+DESCRIPTION:Day of Atonement\, the holiest day of the Jewish year.\n\nObser
+ ved with a 25-hour fast and prayers for forgiveness\, ending with a break-
+ fast meal.\n\nTiming: Begins at sundown the evening before.\n\nLearn more:
+  https://en.wikipedia.org/w/index.php?search=Yom+Kippur&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:jewish-sukkot-20301012@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301012
+DTEND;VALUE=DATE:20301019
+SUMMARY:✡ Sukkot
+TRANSP:TRANSPARENT
+DESCRIPTION:Harvest festival recalling the Israelites' years in the desert.
+ \n\nFamilies build and eat in a sukkah (temporary hut) and wave the lulav 
+ and etrog.\n\nTiming: Begins at sundown the evening before.\n\nLearn more:
+  https://en.wikipedia.org/w/index.php?search=Sukkot&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:jewish-shemini-atzeret-20301019@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301019
+DTEND;VALUE=DATE:20301020
+SUMMARY:✡ Shemini Atzeret
+TRANSP:TRANSPARENT
+DESCRIPTION:Festival right after Sukkot\, when the prayer for rain in Israe
+ l's coming season is added.\n\nTiming: Begins at sundown the evening befor
+ e.\n\nLearn more: https://en.wikipedia.org/w/index.php?search=Shemini+Atze
+ ret&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:jewish-simchat-torah-20301020@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301020
+DTEND;VALUE=DATE:20301021
+SUMMARY:✡ Simchat Torah
+TRANSP:TRANSPARENT
+DESCRIPTION:Celebrates finishing and restarting the yearly cycle of Torah r
+ eadings\, with singing and dancing with the Torah scrolls.\n\nTiming: Begi
+ ns at sundown the evening before.\n\nLearn more: https://en.wikipedia.org/
+ w/index.php?search=Simchat+Torah&go=Go
+END:VEVENT
+BEGIN:VEVENT
+UID:jewish-hanukkah-20301221@chess-ics
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301221
+DTEND;VALUE=DATE:20301229
 SUMMARY:✡ Hanukkah
 TRANSP:TRANSPARENT
 DESCRIPTION:Festival of Lights recalling the rededication of the Temple in 
