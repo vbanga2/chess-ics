@@ -1751,29 +1751,10 @@
    "player_count": 4,
    "any_played": true,
    "as_of": "2026-12-30T23:38:44+00:00",
-   "checked_at": "2026-12-31T23:38:27+00:00"
+   "checked_at": "2027-01-01T06:56:50+00:00"
   }
  ],
  "announcements": {
-  "wcc-2026": {
-   "start": "2026-11-22",
-   "end": "2026-12-12",
-   "location": "Geneva, Switzerland",
-   "source": "FIDE",
-   "source_url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-a-new-chapter-in-chess-history-closes-under-the-sign-of-science/",
-   "label": "World Championship",
-   "year": 2026,
-   "title": "World Chess Championship 2026"
-  },
-  "candidates-2026": {
-   "start": "2026-03-28",
-   "end": "2026-04-16",
-   "location": "Pegeia, Cyprus",
-   "source": "Wikipedia",
-   "source_url": "https://en.wikipedia.org/wiki/Candidates_Tournament_2026",
-   "label": "Candidates Tournament",
-   "year": 2026,
-   "title": "FIDE Candidates Tournament 2026"
-  }
+  "_checked_at": "2027-01-01T06:56:50+00:00"
  }
 }
